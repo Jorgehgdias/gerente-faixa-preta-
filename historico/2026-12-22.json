@@ -1,18 +1,18 @@
 {
- "abre": "Terça-feira, 22/12. O último pregão foi positivo no Brasil (+1,41%), com dólar a R$ 5,68 e S&P 500 em +0,66%. A agenda de hoje tem 2 eventos no radar.",
+ "abre": "Terça-feira, 22/12. O último pregão foi positivo no Brasil (+1,41%), com dólar a R$ 5,66 e S&P 500 em +0,66%. A agenda de hoje tem 2 eventos no radar.",
  "ref": "2026-12-21",
  "inv": [
   [
    "Bolsa brasileira",
-   "O Ibovespa subiu 1,41% e fechou em 167.388 pontos no pregão de 21/12. No ano acumula +3,89%. Entre as 30 maiores empresas, destaque de alta para Axia (Eletrobras) (+3,20%) e Petrobras (+2,16%); na ponta de baixo, Bradsaúde (-2,22%) e Banco do Brasil (-1,32%)."
+   "O Ibovespa subiu 1,41% e fechou em 167.388 pontos no pregão de 21/12. No ano acumula +2,99%. Entre as 30 maiores empresas, destaque de alta para Santander (+2,20%) e Prio (+1,61%); na ponta de baixo, Banco do Brasil (-2,88%) e Cemig (-2,47%)."
   ],
   [
    "Bolsas globais",
-   "Em Nova York, o S&P 500 subiu 0,66%, o Nasdaq subiu 0,52% e o Dow Jones subiu 0,45%. Na Ásia e na Europa, os números mais recentes: Xangai Composto -0,59%, Hang Seng +0,07%, Nikkei 225 -0,69%, Euro Stoxx 50 +0,11%."
+   "Em Nova York, o S&P 500 subiu 0,66%, o Nasdaq subiu 0,52% e o Dow Jones subiu 0,45%. Na Ásia e na Europa, os números mais recentes: Xangai Composto +0,12%, Hang Seng +0,95%, Nikkei 225 +1,58%, Euro Stoxx 50 +0,21%."
   ],
   [
    "Câmbio",
-   "O dólar PTAX, taxa oficial do Banco Central, caiu 0,08% em 21/12, a R$ 5,6759, e o euro está em R$ 6,053. No mês, o dólar acumula +2,27%; no ano, +3,15%."
+   "O dólar PTAX, taxa oficial do Banco Central, caiu 0,22% em 22/12, a R$ 5,6635, e o euro está em R$ 6,053. No mês, o dólar acumula +2,04%; no ano, +2,93%."
   ],
   [
    "Commodities",
@@ -30,13 +30,13 @@
  "fin": [
   [
    "Bancos na bolsa",
-   "Itaú +2,03%, BTG Pactual +1,94%, Santander +1,42%, Bradesco 0,00%, Nubank -0,49%, Inter -0,82%, Banco do Brasil -1,32%. No mês, o melhor desempenho é de Nubank (-0,25%)."
+   "Nubank +2,63%, Santander +2,20%, Itaú -0,79%, Inter -0,82%, Bradesco -0,99%, BTG Pactual -1,72%, Banco do Brasil -2,88%. No mês, o melhor desempenho é de Nubank (+2,38%)."
   ]
  ],
  "emp": [
   [
    "Setores na bolsa neste mês",
-   "Melhor desempenho: Transporte e infraestrutura (-0,9%), Telecomunicações (-1,2%), Alimentos e bebidas (-3,4%). Pior desempenho: Financeiro (-10,0%), Mineração e siderurgia (-8,3%), Saúde (-6,4%). A conta é a média das 50 maiores empresas da B3 em cada setor."
+   "Melhor desempenho: Telecomunicações (-1,4%), Transporte e infraestrutura (-1,8%), Alimentos e bebidas (-5,9%). Pior desempenho: Financeiro (-10,7%), Mineração e siderurgia (-9,5%), Saúde (-7,7%). A conta é a média das 50 maiores empresas da B3 em cada setor."
   ]
  ],
  "ganchos": [
@@ -86,24 +86,52 @@
  "dest": {
   "geral": [
    {
-    "t": "Alta das custas judicias, vaivém da reforma tributária, dólar, Ibovespa, mais agenda e pílulas da economia 22.12",
-    "f": "GZH",
-    "u": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOLWF3T3l0czdfUEpaYW41U3dMUVhHckpOREo0TVVGckpzWEs2QWhzSVVpSnQ3NU5FNDdhQUlUU1p4bHFHeVZpMUU5ZFoya2JHZGNVVnFCRUFuVkpqWEpwYUZSUENOWkVpeE5OUF91MEVNUEFFejdIbzEyeWRrMllWM2hGZWdOUi1zUGU4U0pPazh3NmhLN0NLbXFFQ1V1WHJNcV9YVUIzeW9CcUNZRi1FWlJsdmViRDdRekJoWHNnTTE1bFlWamhJTG1FbTl3WkppRWNfSFdidlNPa2J3cldUWUdib0NueTc0MlhuOWU2TjEwYVNHbFlWTXUwT0pfclYwYWhJNWJnX1hJeUNnM2Jtd3IxNldmdVhLTVBlcTdJRjNOX2FSanZpekJ3NEk1b2llMHJWNDlB?oc=5",
-    "d": "2026-12-22T08:26-03:00",
+    "t": "Bolsas da Europa sobem apesar de pressão sobre tecnologia após aprovação de lei nos EUA",
+    "f": "Times Brasil | CNBC",
+    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVFRiN2doZ0lsamRSam5HbjdlMTdqUDNVVHl5YkpTM09pTWxmTm9SRENMd2Uzb3hPMkZSU0RoSFFKWHNBRm9EY3VyREZrZ0p1emRxYTdNZGstMF92TkMwWXd6dFVwS09iN1ZtdGxrbGowaDZodmZkOTJOUkdKaTJmWXZSZ1BKRnVfRTNSSXBSa2F3X3ptSlNsdTlkYjU3XzFGQ0l6am1XMWRIeXE0ZDZlYmM3RnFJX2ZvR0dQZXdB?oc=5",
+    "d": "2026-12-22T15:12-03:00",
     "n": 3
    },
    {
-    "t": "Bancos terão horários especiais de funcionamento no fim do ano",
-    "f": "Agência Brasil",
-    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM3pUWloyN1pOLVU4dmQ3UE1KM2hrbGtVRk9ESE1pM2tJV2hXQjRwZ1htZ2F5VWt3dGhLWjktRmk3VG0yelVmdU5DZUw1Y2Rmck5jdnFraG5xMFNpS201eUZjdFc2VE5hQnc0QW42dmFsS1NhMHFxLUcwb1RqVzRVVFU0X2w5ZUtoRlpBUmRONEVvNzUxN1FhU0JWUGlZUTM3TWo5M0kwTktMTVg4RGQzVThlaVBFY3lN?oc=5",
-    "d": "2026-12-22T08:23-03:00",
+    "t": "Bancos funcionam em horário reduzido na véspera de Natal",
+    "f": "Belém.com.br",
+    "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTnNnWVJSbEU1T21qTDluclFIeXRPQ0JMTFRMSDBjOXF5R0VyOFB4bEVVdnE0QjBnaTZVSWZXRGxRc0g3MTZYbnh2bjR6b3pwOXRwM1ZMY3g4X3ZqRjFURVd0NXpXekZZZkpmU1J0dkNudERUVXpwdGJJa0tXWUFEbmtVX1BNM3Rhd0hmQXVFUmNiNkJST1E?oc=5",
+    "d": "2026-12-22T05:51-03:00",
     "n": 3
    },
    {
-    "t": "Bolsas da Europa operam perto da máxima em meio à pressão no setor tecnológico",
-    "f": "CNN Brasil",
-    "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZFROOWc3dDlkRmR3aW02TDNZT0ZnTlhfQjByUDl0WUFkZmJRdHFvcktDeVZmMFU0SHhvYVpqN2FXNWJ1ZVRrSk9fXzh1eXc3RUl3UHJUTVU5UW1QbTdsZlROVGt3YjBIVnBfcVZWZ1pHUEdLV1E3aTU2OEw4ZmxsY3BRMkpNWF8tMVQ4Z1lMRnNiU1ZNWjVBcC1VWTdQNzNFN0JfVl9RTHBOVnhMakQ0cUd0bHA3RG1KZUQyYkIzVzJVMzgtcWdCNmpxMA?oc=5",
-    "d": "2026-12-22T09:03-03:00",
+    "t": "Bolsas de NY interrompem sequência de ganhos e fecham em queda com pressão de chips; Nasdaq cai 1%",
+    "f": "Money Times",
+    "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVUFVLV29uRTU1V1ZueWNMcHhMMmxwNmk2eE9Nc0c1NWRkazhyUVkxQnN3YVlQeUM0NGNsckw1dzktZHBiMURHa1hNVng2NVpheTVZN3NYVm9LUDB2TjNISnNkbFF4dXM?oc=5",
+    "d": "2026-12-22T18:04-03:00",
+    "n": 2
+   },
+   {
+    "t": "Quem é Samuel Pessôa, economista convidado por Trabuco para integrar a Fazenda",
+    "f": "InfoMoney",
+    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVmtjVy1iaGw2eFZzR2dUakJwYU1SczV2TkMxeEV2bVdidWcxd1hXOEZiQnJ4WFg2TXZPNWVwNHJiZ0VfRHJsaE5uNVRwM1ZqSkxZNVE1MXBMb0ZCeUtnN3c4UV81c0NyYi1tM2U0WXlPRVRsWVhQc29sdk1SN2VJbDRmSlU2UVVIeFZldlFsS0lUc0FVTlRWSktJcERhUDUtVWtxVDRVYVFGc2FiTmJGUjhkQWs1bFXSAbwBQVVfeXFMT2dvOVdQVFg2b1l0T21CWlNSd3hYZ0NJelphdkFFREFsSXBSTTFtMVBkZ21GSlRuZkFzeTVBUGczQzdtaGFDelp3dmMzY2oxd19tSHFteld4WlVUMlh1VmRsdXNIeTNqOE5yQ0NiZlJsbG5CMlhSMTNucGRZTXBqSkxoOV9Tci1pd3VtdjBTSm1vdi1jSnhpaFpEaW5BeGJZck9pMy1GcDExTXY0dC01THlCZmZaeEdDWVBOd00?oc=5",
+    "d": "2026-12-22T17:19-03:00",
+    "n": 2
+   },
+   {
+    "t": "Pix vai ter limite de valor para transferências durante a noite e nos fins de semana",
+    "f": "URB News",
+    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaFg5WkdNaUk1MkpUZ1Y4R3ZPcWdJY2E0TG9SNlFVcy1EamFYMnpHUkdXNExZdF92S3hNUVRLVkZYNmU1Q0o4Y1pQUlY2M1dSRGNNOTlUT1NoSnotc1JqYTZFdHFSaDNod0NOc29MOGNHNmJCZHp4V3FwVFRkMnFxMGpIVDRTTXZ4bDNySi0xbU9WbldxOUF2WUJ1Q1k3VkxSYUFVc3dwcVhwZ0Q4aVZncl9FQ2FMWGJRd1RJ?oc=5",
+    "d": "2026-12-22T12:48-03:00",
+    "n": 2
+   },
+   {
+    "t": "Bancos terão expediente especial de atendimento ao público no final de ano",
+    "f": "Monitor Mercantil",
+    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONzZrSV9lSVdid0lLYmhBSTVmMGVlMVBkaWx4ZnhXNjgtTkQ5WFZvcU5RNmpfNktnUHZvVVB2czJjV0F1SGNZbHVkeWtIdF80RGdQRzhueXR5RUZ6RWJXcHgxczFtaE9ydHNkYmRpa1p0WEdQenllazNFVmdnZXhVN0pYbFVEdE5rR2phNU14RVltN2tXd2V4RUVyRE9yUXJCV3hjcXFBVFdzTjh3Rnc?oc=5",
+    "d": "2026-12-22T11:20-03:00",
+    "n": 2
+   },
+   {
+    "t": "Bolsas operam com viés incerto após EUA restringirem exportação de chips",
+    "f": "UOL Economia",
+    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWXh1YmN4Q3FoZDNtdXRnX1UxMG5lMjd2djJWZndiWmJsX1A0SUN3NDEtME1HbGVYUFRQZDd2dllqUzZyZFRDNVRVXzhnVGt2M0JId2tlWkZ1QTI4Ukd2X1p3cUpiMEdGUUVqLUtuYkRfZnNvUWlla2piWUlfRHFSOUFjbFpFRkRidmZKV0ZkX2M2UXZZUUtaUnE3aFJrSUVlVTN0ck5fOWdIQXM?oc=5",
+    "d": "2026-12-22T07:26-03:00",
     "n": 2
    },
    {
@@ -112,71 +140,43 @@
     "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMjcwTmI5aWNsOTVKYk0ta0VRbWstWEVMNHVIWnU2U2RZTVdVZ1VPUHZwQXhWLTBCVldfbURPSXluMjJJVnBEWjVueWVpbmFoTHQwM0sya0JYWFVGMV9WQlRBSGNGSG5KcElUMGhMeFdaQ1JfMy1YY0tNYmViTGxMZE1jb1NUb2g2QnlRaW9vZ1RiX2kyUno0TVhmZU01bzRMeEhENzlHQzVhWTBlYTljUkFDbXFvZkpfd3NieGRsM2JzQ0Jjei1RN1RfR0lHc0lrV0VkVkFtd1VjSzNDUW9zREZMcUFraVVhTmdlTUVCcHZNdw?oc=5",
     "d": "2026-12-22T06:30-03:00",
     "n": 2
-   },
-   {
-    "t": "Fechamento (21/12) | Ibovespa começa semana do Natal com alta de 1,41%, aos 167.388 pontos",
-    "f": "InvesTalk",
-    "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96TG1fc2FSRktFQzkyNWVicWdzcVhaTlk4Qk9xaE5oRHdnTDlfeTl5VjdaczhwWXZkRXdGdnNwY2ZJbW1udE84SG9EMWlzbU9aOTJwLWV3aUk1Y3lSaVp3cmdnc0hoTkZpZ3FLdFlHSG85aExISVE?oc=5",
-    "d": "2026-12-21T18:37-03:00",
-    "n": 2
-   },
-   {
-    "t": "Wall Street fecha em alta com impulso da tecnologia",
-    "f": "ativovirtual.com.br",
-    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNGlGRng1WUdjdTJZYm8yc0ZpZ1pTT1pnb3l4bU5TYWpqWFZ3ZURlTHF0TTl2M2tPdFY5cTJSNExBNU5nN0x2RU1mMTNSdG9tUXoycTVudzNoZWdEOVRtSFY2dC1wTU1oQWF0VFpMWE1aaWdRUHZDZjgzMjZkMDN1SEllNHY4dHBFU0ZyaFViLVdWR011Y0hUR0hkb3FQUDQ?oc=5",
-    "d": "2026-12-21T18:18-03:00",
-    "n": 2
-   },
-   {
-    "t": "Bolsas da Europa sobem com otimismo sobre IA antes do Natal",
-    "f": "ISTOÉ DINHEIRO",
-    "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YMzhsY2xzRHBkWkdIZFVtR1V3T3ZpTnctWE9jbDM5NDlvR0lJV0JhTUs4b1RfbE9lOHVBTWh2OHNjT01qdHo2XzItZlF5OVN6aEdPcS1aOTBiUkFjaFZxTGc5MF9VZHQySGYwZnl5TjhGWmMxeVE?oc=5",
-    "d": "2026-12-21T16:17-03:00",
-    "n": 2
-   },
-   {
-    "t": "Saiba o funcionamento de bancos e repartições públicas na véspera de Natal",
-    "f": "amazonas atual",
-    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONjNucHpSWVcxR3FIMWIxLVliZnlEOHltYW1Ea1dNOS1vYTB6TkFGU0J4UnNnX0k4OFZ6OE5aLUJkQ1FpOFQxYzhlNGF4dXk2WkdlbVREdXRXYzByc2F6dVY3MmtqcWFSWnlRZXZOdnpieUNiRF9ybWIyMVhuUklCZkdnc3FKUVhnRUJFekVrM2xKUFVrLVNOTEotUUx4c1ZmV2phckpJbw?oc=5",
-    "d": "2026-12-21T16:13-03:00",
-    "n": 2
    }
   ],
   "inv": [
    {
-    "t": "Alta das custas judicias, vaivém da reforma tributária, dólar, Ibovespa, mais agenda e pílulas da economia 22.12",
-    "f": "GZH",
-    "u": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOLWF3T3l0czdfUEpaYW41U3dMUVhHckpOREo0TVVGckpzWEs2QWhzSVVpSnQ3NU5FNDdhQUlUU1p4bHFHeVZpMUU5ZFoya2JHZGNVVnFCRUFuVkpqWEpwYUZSUENOWkVpeE5OUF91MEVNUEFFejdIbzEyeWRrMllWM2hGZWdOUi1zUGU4U0pPazh3NmhLN0NLbXFFQ1V1WHJNcV9YVUIzeW9CcUNZRi1FWlJsdmViRDdRekJoWHNnTTE1bFlWamhJTG1FbTl3WkppRWNfSFdidlNPa2J3cldUWUdib0NueTc0MlhuOWU2TjEwYVNHbFlWTXUwT0pfclYwYWhJNWJnX1hJeUNnM2Jtd3IxNldmdVhLTVBlcTdJRjNOX2FSanZpekJ3NEk1b2llMHJWNDlB?oc=5",
-    "d": "2026-12-22T08:26-03:00",
+    "t": "Bolsas da Europa sobem apesar de pressão sobre tecnologia após aprovação de lei nos EUA",
+    "f": "Times Brasil | CNBC",
+    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVFRiN2doZ0lsamRSam5HbjdlMTdqUDNVVHl5YkpTM09pTWxmTm9SRENMd2Uzb3hPMkZSU0RoSFFKWHNBRm9EY3VyREZrZ0p1emRxYTdNZGstMF92TkMwWXd6dFVwS09iN1ZtdGxrbGowaDZodmZkOTJOUkdKaTJmWXZSZ1BKRnVfRTNSSXBSa2F3X3ptSlNsdTlkYjU3XzFGQ0l6am1XMWRIeXE0ZDZlYmM3RnFJX2ZvR0dQZXdB?oc=5",
+    "d": "2026-12-22T15:12-03:00",
     "n": 3
    },
    {
-    "t": "Fechamento (21/12) | Ibovespa começa semana do Natal com alta de 1,41%, aos 167.388 pontos",
-    "f": "InvesTalk",
-    "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96TG1fc2FSRktFQzkyNWVicWdzcVhaTlk4Qk9xaE5oRHdnTDlfeTl5VjdaczhwWXZkRXdGdnNwY2ZJbW1udE84SG9EMWlzbU9aOTJwLWV3aUk1Y3lSaVp3cmdnc0hoTkZpZ3FLdFlHSG85aExISVE?oc=5",
-    "d": "2026-12-21T18:37-03:00",
-    "n": 3
-   },
-   {
-    "t": "Bolsas da Europa operam perto da máxima em meio à pressão no setor tecnológico",
-    "f": "CNN Brasil",
-    "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZFROOWc3dDlkRmR3aW02TDNZT0ZnTlhfQjByUDl0WUFkZmJRdHFvcktDeVZmMFU0SHhvYVpqN2FXNWJ1ZVRrSk9fXzh1eXc3RUl3UHJUTVU5UW1QbTdsZlROVGt3YjBIVnBfcVZWZ1pHUEdLV1E3aTU2OEw4ZmxsY3BRMkpNWF8tMVQ4Z1lMRnNiU1ZNWjVBcC1VWTdQNzNFN0JfVl9RTHBOVnhMakQ0cUd0bHA3RG1KZUQyYkIzVzJVMzgtcWdCNmpxMA?oc=5",
-    "d": "2026-12-22T09:03-03:00",
+    "t": "Bolsas de NY interrompem sequência de ganhos e fecham em queda com pressão de chips; Nasdaq cai 1%",
+    "f": "Money Times",
+    "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVUFVLV29uRTU1V1ZueWNMcHhMMmxwNmk2eE9Nc0c1NWRkazhyUVkxQnN3YVlQeUM0NGNsckw1dzktZHBiMURHa1hNVng2NVpheTVZN3NYVm9LUDB2TjNISnNkbFF4dXM?oc=5",
+    "d": "2026-12-22T18:04-03:00",
     "n": 2
    },
    {
-    "t": "Wall Street fecha em alta com impulso da tecnologia",
-    "f": "ativovirtual.com.br",
-    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNGlGRng1WUdjdTJZYm8yc0ZpZ1pTT1pnb3l4bU5TYWpqWFZ3ZURlTHF0TTl2M2tPdFY5cTJSNExBNU5nN0x2RU1mMTNSdG9tUXoycTVudzNoZWdEOVRtSFY2dC1wTU1oQWF0VFpMWE1aaWdRUHZDZjgzMjZkMDN1SEllNHY4dHBFU0ZyaFViLVdWR011Y0hUR0hkb3FQUDQ?oc=5",
-    "d": "2026-12-21T18:18-03:00",
+    "t": "Ibovespa recua com tombo das ações de tecnologia e incerteza fiscal",
+    "f": "Exame",
+    "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jcWhVdWtvMFkxaHZtQjRxWFJseGtZandUZVZCQ1d0TnRSRnhiSVdpZWNTbzh6UUtMMWM4akZDT21DSGZnbmpEZnhrRGVPNGNNQ1lUWEZJNDJDdnhyVHgzbmVKdlNqby1lRjZZ?oc=5",
+    "d": "2026-12-22T12:07-03:00",
     "n": 2
    },
    {
-    "t": "Bolsas da Europa sobem com otimismo sobre IA antes do Natal",
-    "f": "ISTOÉ DINHEIRO",
-    "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YMzhsY2xzRHBkWkdIZFVtR1V3T3ZpTnctWE9jbDM5NDlvR0lJV0JhTUs4b1RfbE9lOHVBTWh2OHNjT01qdHo2XzItZlF5OVN6aEdPcS1aOTBiUkFjaFZxTGc5MF9VZHQySGYwZnl5TjhGWmMxeVE?oc=5",
-    "d": "2026-12-21T16:17-03:00",
+    "t": "Bolsas operam com viés incerto após EUA restringirem exportação de chips",
+    "f": "UOL Economia",
+    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWXh1YmN4Q3FoZDNtdXRnX1UxMG5lMjd2djJWZndiWmJsX1A0SUN3NDEtME1HbGVYUFRQZDd2dllqUzZyZFRDNVRVXzhnVGt2M0JId2tlWkZ1QTI4Ukd2X1p3cUpiMEdGUUVqLUtuYkRfZnNvUWlla2piWUlfRHFSOUFjbFpFRkRidmZKV0ZkX2M2UXZZUUtaUnE3aFJrSUVlVTN0ck5fOWdIQXM?oc=5",
+    "d": "2026-12-22T07:26-03:00",
     "n": 2
+   },
+   {
+    "t": "Ibovespa recua, mas reduz perdas com possível indicação de Samuel Pessôa à Fazenda",
+    "f": "Valor Econômico",
+    "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWmtsWHliWURKV1V2YjNlb1c2c1NWNGktUF9UeHRVclJOazhSVHd5cWgwQnRFX2ZoSnFjbFBZR3RDek1jcHZFNHNRYmxhMHZseTJ0aHdQOWtPbVZRZEtUaWRnaXdoUnVWbjk3dUhfSnFYSDdyb3VJUzAxWlpKUnhRUWdhM05tV0RrRnVLWGFPTFNYVWNHNjV6M1I3UGtkTWgyYnVEenFSdUFXa0k0UUhaTTFKWmJLVmJ4Sjg2ZjlSVnFRTGhRMlE1dlViT1NOLTJBbGNCc3N30gHkAUFVX3lxTFBsb0lVN3d6eV9kOW5KUmF6VlRYVXZQWjM2QVF6RHpRYzBwQklWOVJYUTAxa0pVWDF0NzIzeG9IT0tFeU51VGRqWGk1TmtoWjlUT2kzVlpLOFRreGJiVTlRdnByTlk4V2dXQXJ3VnFET2VISXN0MkdCWE4xbGtqM29nekVDUjdsMGlyLWxyeGUxeFBUS2JJS1ppZmc0QXB0TDM2SldiWTJaQnNWejNzZnd6NUFNTU1UeHZLWi1pb1FwQjdhdjktVV9KOXh3WmQwVjhKT0s4OFpzUjhwUDAxS2twVThQZg?oc=5",
+    "d": "2026-12-22T18:20-03:00",
+    "n": 1
    }
   ],
   "emp": [
@@ -188,41 +188,62 @@
     "n": 2
    },
    {
-    "t": "Negócio 'escondido' no interior do RS fatura R$ 210 milhões vendendo livros em mercados e farmácias",
+    "t": "CNPJ técnico pode alterar custos e competitividade das pequenas e médias empresas em 2027",
+    "f": "Consultor Jurídico",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLXotN0E5WHBKcTBmakFLY25Na1hmaE83WmdwMzJ1Y2FQdWtKazZJMUpXdWlIcFB2SlJLQ3BTQlNCNF9VRVZ2REpsRXBramNmcnA3YnFtVFkxNGFOUU01aWNfU0N2ZFNEak5nNVlCM0lucXY1MkVhYWVXYWZzcDlSTmc3aWNNTk9IeHk4UTFnWUtWMzZWU2psRWlyelUwTEdfeE0xS1ktd2tNUVJzVTFqcmxqUjhBYkRJeVBWU2xEVXBnQQ?oc=5",
+    "d": "2026-12-22T17:30-03:00",
+    "n": 1
+   },
+   {
+    "t": "Aos 68 anos, fábrica gaúcha faz 44 mil garrafas térmicas por dia e fatura R$ 350 milhões",
     "f": "Exame",
-    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQ1BVYk95eUE5SE9tZnk1ZlU4cF8yUXNDLWpiaTZmeURMZndNZXgxV2s4VDgxeVVEY0xBTktoZ25Hd2RYeFlLQ1BhSWp5U3Zhck9UZVdFWC11Wmc5eGpyV3Q5SjJXS29hTmc3QTJNMS1BLVl6bVY4eEI4VzVReVhwdk9QTWZaQ2FxRTI0ZS1NS0RickJjamhXQWdLdFFWWjc3THRNQUZWQkdPaFZjNWdlV1VRanZrRUxuLTREZU85Uzh5Zw?oc=5",
-    "d": "2026-12-22T08:06-03:00",
+    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV2x3cmtjeFRGNzEzYXZmaUlEVEtTNGhIcDctOEd0WHZqRnEtQUg4UnB1MmVLd1pQQmk4Y1FBTWM1OTBTY0YzeTh3UjM5b2lnNm1VTGt0ZG1HXzJPS09SSWhWNFhXTU5BWWJJd3pGd2xUX2VWLVFxOWpyNWlFaWZkR1NIbXQzTFdNaHI2T1VhcHlrSjJIU08yaVU1bjFSeEZ2YUhGM2FzYk5RaUhwTUlERFBOZ3c?oc=5",
+    "d": "2026-12-22T16:33-03:00",
     "n": 1
    },
    {
-    "t": "Canetinha emagrecedora e 12 milhões de panetones vão ajudar Cacau Show a faturar R$ 1,8 bi no Natal",
-    "f": "Exame",
-    "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM3dzTTdtTmV3R1I4ZDVIYU1NTlNwMW41cExqdnMxRU1FOUJacTVvbUoyNWY2QzFNVDI0c05xSy0tUUxfN0NWM3dGYW1ERndsWTBOT245LWNCczFjcG1xTUlnVmdCY3oxeWhIRE5TTDRoRHJJMXdDTFdEcmJhU19LMWNhUTFYd2dsd2RzT3lwYzN1cWx0T3NUenROZnhUTVBKdlJNdUEzVjBKNGdyX0lsa2EtUVBfUThFV0oyQ0ZKZU1FeEdHZUE?oc=5",
-    "d": "2026-12-22T06:07-03:00",
+    "t": "Grupo Bigfer investe R$ 55 milhões em expansão industrial em Farroupilha",
+    "f": "Jornal do Comércio",
+    "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQ1J1NmE1dlA3S3lxUmlIWG9zVGstQjFKUHAzcEZWVnkwNm1jV2NHUUhTMG5XQWdjSVEwZGFxQ1RGeHg5a1R6dUVpNV9MVzl5b0UxcU9BUzUyQjdDWmRXbjNmdzdkVU83RDVndjhZRXQzcF8yWVluZkkwSFVmVU1saGZqNm8wNG5oVS10U3RSVTFUb3cyYUhBb1E4Wkg5ak9TVVJoZWl4eHhVTGx3TzVsdDRDSFVzYS1wODdDRFJwX0hONTkxY0tIU3B5QWZBMEZIQTJpeENBaFJwYVhLU051U08wcTVlaW0xNUpYYW9KM3pCSmM?oc=5",
+    "d": "2026-12-22T16:07-03:00",
     "n": 1
    },
    {
-    "t": "O que aconteceu com o Giraffas? Sumiu da moda e bateu recorde",
-    "f": "Investidor Sardinha",
-    "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tb1hSZGZrT2NYN2hSNFBGbFFpUWljX3VUU0RhVk5TTWJPdUF0X05ZQTZKek00VTBzbHlDSHdBbVR6Y0NjU2Z2cWoxU1RsNXNvZEpyQ1dlZDNDVmxKTlJLWE1mM08zQUdYdFNlNXJkMmQyUHJpRE1wdFhWRTYxVFk?oc=5",
-    "d": "2026-12-22T02:30-03:00",
-    "n": 1
-   },
-   {
-    "t": "Agência de Comunicação - Como preparar pequenas empresas para os desafios do crescimento",
-    "f": "Estadão Blue Studio",
-    "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSTBkNzhnblcxaGlwRlRpZUE5WDJxNkdvNXJFUWVOeDh3RGowYW5nSjllN1dWUTlMOHZBOEhpY0hzcHp3RHB6aEI0NDNmSkdCTWZSM2k4Mk9GR3RIMkdnWWF5S3c3SGE4aUhTSEdMVkg1ODFXZzNLVm45MEtScWoyNnljWVBNRlZRZkRYWGxDRVMzemRhNnVfZGtxT0gtX2lKemcxZG1uNEpCUkxLUTV5a0FiUUE0Sm9LNjdrU3lNckhLcnhfd1Q1QjBwTTRrV25Jd2FHSHlOeHpudm5RWmdVUHBn?oc=5",
-    "d": "2026-12-21T21:15-03:00",
+    "t": "Pequenas e médias empresas são mais vulneráveis a ataques cibernéticos, diz executivo",
+    "f": "Times Brasil | CNBC",
+    "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRW1DOGwwT3pERTFKRUtfQ0E1TWZYU0p4QVNzUzlMVkhodFpwZW04bEEtWW1zZzdOMVVyVG9tT2FiM0gwbW8wUThRdzVVYXMxVFVVS243RW4zTEZDdGlUeW45TXh4QmpsRVc4MjI5QjlxZW4zcFVsZ1dpbkQtVGdVM0llTi1mY0I4dG44WU5MY2RIMTBlWVBIbQ?oc=5",
+    "d": "2026-12-22T16:00-03:00",
     "n": 1
    }
   ],
   "fin": [
    {
-    "t": "Bancos terão horários especiais de funcionamento no fim do ano",
-    "f": "Agência Brasil",
-    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM3pUWloyN1pOLVU4dmQ3UE1KM2hrbGtVRk9ESE1pM2tJV2hXQjRwZ1htZ2F5VWt3dGhLWjktRmk3VG0yelVmdU5DZUw1Y2Rmck5jdnFraG5xMFNpS201eUZjdFc2VE5hQnc0QW42dmFsS1NhMHFxLUcwb1RqVzRVVFU0X2w5ZUtoRlpBUmRONEVvNzUxN1FhU0JWUGlZUTM3TWo5M0kwTktMTVg4RGQzVThlaVBFY3lN?oc=5",
-    "d": "2026-12-22T08:23-03:00",
+    "t": "Bancos funcionam em horário reduzido na véspera de Natal",
+    "f": "Belém.com.br",
+    "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTnNnWVJSbEU1T21qTDluclFIeXRPQ0JMTFRMSDBjOXF5R0VyOFB4bEVVdnE0QjBnaTZVSWZXRGxRc0g3MTZYbnh2bjR6b3pwOXRwM1ZMY3g4X3ZqRjFURVd0NXpXekZZZkpmU1J0dkNudERUVXpwdGJJa0tXWUFEbmtVX1BNM3Rhd0hmQXVFUmNiNkJST1E?oc=5",
+    "d": "2026-12-22T05:51-03:00",
     "n": 3
+   },
+   {
+    "t": "Pix vai ter limite de valor para transferências durante a noite e nos fins de semana",
+    "f": "URB News",
+    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaFg5WkdNaUk1MkpUZ1Y4R3ZPcWdJY2E0TG9SNlFVcy1EamFYMnpHUkdXNExZdF92S3hNUVRLVkZYNmU1Q0o4Y1pQUlY2M1dSRGNNOTlUT1NoSnotc1JqYTZFdHFSaDNod0NOc29MOGNHNmJCZHp4V3FwVFRkMnFxMGpIVDRTTXZ4bDNySi0xbU9WbldxOUF2WUJ1Q1k3VkxSYUFVc3dwcVhwZ0Q4aVZncl9FQ2FMWGJRd1RJ?oc=5",
+    "d": "2026-12-22T12:48-03:00",
+    "n": 2
+   },
+   {
+    "t": "Bancos terão expediente especial de atendimento ao público no final de ano",
+    "f": "Monitor Mercantil",
+    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONzZrSV9lSVdid0lLYmhBSTVmMGVlMVBkaWx4ZnhXNjgtTkQ5WFZvcU5RNmpfNktnUHZvVVB2czJjV0F1SGNZbHVkeWtIdF80RGdQRzhueXR5RUZ6RWJXcHgxczFtaE9ydHNkYmRpa1p0WEdQenllazNFVmdnZXhVN0pYbFVEdE5rR2phNU14RVltN2tXd2V4RUVyRE9yUXJCV3hjcXFBVFdzTjh3Rnc?oc=5",
+    "d": "2026-12-22T11:20-03:00",
+    "n": 2
+   },
+   {
+    "t": "Dólar em alta, e juro também: como aproveitar a renda fixa global em 2027",
+    "f": "InfoMoney",
+    "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQTRDdWtGYXFQbVJqYXNRcVhwbF9VczRPRjZVYVdBWjRQTE16bXpMNXpCMHMwU01qSWwzSEg2MmxtVzhheHl1eTZkUXRONmZGMEhoWVlkMzQzTGpHLXJQemQ1R2pmYkp4SzJYQjdweGFWajk4T1Rackd5Q0hQRklUczF0SVNfN082anZDYTh2VjlXTE5oRld2VnBTeFFIZmZvbVNpY2YtdnN4MEZjbHp2OFBSNjFzZ9IBuwFBVV95cUxOOXhiMUl1X2ZyZHJJY3lFTENJU2RkVkpfNW5iX2g3amg1LW5xRFotMUNCbjlNakpuZnZnMmdBaTNrYXJFZk9odkZLTXlSTldaWmNpbWo2SUIxRTVrcHNTUDhnRG92MUsxT0JUczRRXzlES1hoWEEtWndzdHl1aFZGTUIwdnhEQm1kcFNUNVVCZGh3TWJST3I3TURMNFRvQzdndkI4bGdIVm5QeHFzazhWMWg3THpUcEJ0NDM4?oc=5",
+    "d": "2026-12-22T11:00-03:00",
+    "n": 2
    },
    {
     "t": "Conheça o novo chairman do Bradesco, Alexandre Glüher, ex-escriturário que fez toda a carreira no banco em cinco décadas",
@@ -237,30 +258,9 @@
     "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRGE5QVBrNU05VXNpYW1TS0tITl95U0g0Qkxlbms5TTZHTHJrZzV0ZmlHYWxObUFabmx5Njg4a25JZHozMXFyMFAtc3d4Z2VsdVNPT0xkN211a25YWW1Da1hGTVl3VThxT3E1RU9fTDlEZGtYUWxXNURLVDctZmNBWXA5ZzFUczd3Ykt4S09nVjRFOTRBOHhfSmdkWWdwellFMmVKRk5UVnpGM3V0Q0szb0ZqX25wWmtWT2o5MzJUQUhTVGdw?oc=5",
     "d": "2026-12-21T17:44-03:00",
     "n": 2
-   },
-   {
-    "t": "Saiba o funcionamento de bancos e repartições públicas na véspera de Natal",
-    "f": "amazonas atual",
-    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONjNucHpSWVcxR3FIMWIxLVliZnlEOHltYW1Ea1dNOS1vYTB6TkFGU0J4UnNnX0k4OFZ6OE5aLUJkQ1FpOFQxYzhlNGF4dXk2WkdlbVREdXRXYzByc2F6dVY3MmtqcWFSWnlRZXZOdnpieUNiRF9ybWIyMVhuUklCZkdnc3FKUVhnRUJFekVrM2xKUFVrLVNOTEotUUx4c1ZmV2phckpJbw?oc=5",
-    "d": "2026-12-21T16:13-03:00",
-    "n": 2
-   },
-   {
-    "t": "Bancos brasileiros devem enfrentar 2027 difícil, mas JPMorgan aponta ações favoritas",
-    "f": "InfoMoney",
-    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQN1ZTTlJuNnp1cXNKQk14YzB2M2stX0FaMjlqanJob1JLOE5LQng4NUtxZTEyYXpWOHNpQVE5bDJkZmItSjgzTGZBVWYtX1NCaG94Y2tUeXlESEdFbW56NF9sLWNreUlIVVNjSWkyV0x1ZGpsSFZfelNEYjhkYlA5dmFvVTZZdWR0MTE5N2cwZHMzNWpnRXBjVVhjZnd4dHppdWVnalBhVUc0ZDFrLUJRLTdFaEpWRHp6T0dIb1Z6NNIBxAFBVV95cUxQS1FZbk1pSGNuZTBVZWI5VkptQTVsdlVwNE13ck5hZ3d1ekFIRmhmRTNMX3kwM29tQVZiNkdOOEJBbmlZN2tpQ2kzZlc1bnNXSG0zZG5QY0ZpeGJnSVB0bGlCWDhVYjV0RVV0QzQtXzFOamZ1dUxFdkp0NTUybVBlXzQtdVRhVDBIcTZ2U3dPWGZsNElFQkFDcUxsenRWXzBVeElMUWo4LUlHejkyQWV5NEpwVmZpa3pnOENWRFpkUWVKejVn?oc=5",
-    "d": "2026-12-21T12:00-03:00",
-    "n": 2
-   },
-   {
-    "t": "Nova regra do BC limita transferências via Pix? Saiba o que muda para transações à noite e aos fins de semana",
-    "f": "VEJA",
-    "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNFkxRFBFWktzY1dkYlgwNXNnNWJ6NUtTay1tcl9MVXR1cTBkaXpMSmVjNmlDR2NsLUw5OVZnU3E3MG83TVQyTGNLdDdVRE9jc0VvRWNvMEtxcENSbmQ4UnlwSFREZjE2MVRURDBxNmF6SHJEUnhYSGdNYy1Bd2U3YXpVRlcyVlhTYW1jUWFWTFV1VEJoUnpOQWZJdW14WWV5X0J4OU95UEkwenhFNkJqaHVHbmFiSHhFaExudlhwaGRhZ1dVcGc?oc=5",
-    "d": "2026-12-21T10:26-03:00",
-    "n": 2
    }
   ]
  },
  "dia": "2026-12-22",
- "atualizado": "2026-12-22T10:14-03:00"
+ "atualizado": "2026-12-22T18:34-03:00"
 }
