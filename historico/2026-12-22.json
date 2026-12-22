@@ -4,7 +4,7 @@
  "inv": [
   [
    "Bolsa brasileira",
-   "O Ibovespa subiu 1,41% e fechou em 167.388 pontos no pregão de 21/12. No ano acumula +2,99%. Entre as 30 maiores empresas, destaque de alta para Santander (+2,20%) e Prio (+1,61%); na ponta de baixo, Banco do Brasil (-2,88%) e Cemig (-2,47%)."
+   "O Ibovespa subiu 1,41% e fechou em 167.388 pontos no pregão de 21/12. No ano acumula +2,99%. Entre as 30 maiores empresas, destaque de alta para Axia (Eletrobras) (+3,20%) e Petrobras (+2,16%); na ponta de baixo, Bradsaúde (-2,22%) e Banco do Brasil (-1,32%)."
   ],
   [
    "Bolsas globais",
@@ -30,7 +30,7 @@
  "fin": [
   [
    "Bancos na bolsa",
-   "Nubank +2,63%, Santander +2,20%, Itaú -0,79%, Inter -0,82%, Bradesco -0,99%, BTG Pactual -1,72%, Banco do Brasil -2,88%. No mês, o melhor desempenho é de Nubank (+2,38%)."
+   "Itaú +2,03%, BTG Pactual +1,94%, Santander +1,42%, Bradesco 0,00%, Nubank -0,49%, Inter -0,82%, Banco do Brasil -1,32%. No mês, o melhor desempenho é de Nubank (+2,38%)."
   ]
  ],
  "emp": [
@@ -86,6 +86,13 @@
  "dest": {
   "geral": [
    {
+    "t": "Ibovespa cede à pressão de NY e fecha em queda na véspera de IPCA-15; dólar cai a R$ 5,65",
+    "f": "Money Times",
+    "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBNR2RjSmJQUXFybE1TNDJtVkJTTFlyZXNyX2w4STZXOEZwNWxnZUN6ODRCbnc4dmszdUtfcFkwYVdYT1oxT3l0aWo0NWpXOTBXM09NakJDUXE1MUF5VUF2WVlsaw?oc=5",
+    "d": "2026-12-22T18:28-03:00",
+    "n": 3
+   },
+   {
     "t": "Bolsas da Europa sobem apesar de pressão sobre tecnologia após aprovação de lei nos EUA",
     "f": "Times Brasil | CNBC",
     "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVFRiN2doZ0lsamRSam5HbjdlMTdqUDNVVHl5YkpTM09pTWxmTm9SRENMd2Uzb3hPMkZSU0RoSFFKWHNBRm9EY3VyREZrZ0p1emRxYTdNZGstMF92TkMwWXd6dFVwS09iN1ZtdGxrbGowaDZodmZkOTJOUkdKaTJmWXZSZ1BKRnVfRTNSSXBSa2F3X3ptSlNsdTlkYjU3XzFGQ0l6am1XMWRIeXE0ZDZlYmM3RnFJX2ZvR0dQZXdB?oc=5",
@@ -104,13 +111,6 @@
     "f": "Money Times",
     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVUFVLV29uRTU1V1ZueWNMcHhMMmxwNmk2eE9Nc0c1NWRkazhyUVkxQnN3YVlQeUM0NGNsckw1dzktZHBiMURHa1hNVng2NVpheTVZN3NYVm9LUDB2TjNISnNkbFF4dXM?oc=5",
     "d": "2026-12-22T18:04-03:00",
-    "n": 2
-   },
-   {
-    "t": "Quem é Samuel Pessôa, economista convidado por Trabuco para integrar a Fazenda",
-    "f": "InfoMoney",
-    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVmtjVy1iaGw2eFZzR2dUakJwYU1SczV2TkMxeEV2bVdidWcxd1hXOEZiQnJ4WFg2TXZPNWVwNHJiZ0VfRHJsaE5uNVRwM1ZqSkxZNVE1MXBMb0ZCeUtnN3c4UV81c0NyYi1tM2U0WXlPRVRsWVhQc29sdk1SN2VJbDRmSlU2UVVIeFZldlFsS0lUc0FVTlRWSktJcERhUDUtVWtxVDRVYVFGc2FiTmJGUjhkQWs1bFXSAbwBQVVfeXFMT2dvOVdQVFg2b1l0T21CWlNSd3hYZ0NJelphdkFFREFsSXBSTTFtMVBkZ21GSlRuZkFzeTVBUGczQzdtaGFDelp3dmMzY2oxd19tSHFteld4WlVUMlh1VmRsdXNIeTNqOE5yQ0NiZlJsbG5CMlhSMTNucGRZTXBqSkxoOV9Tci1pd3VtdjBTSm1vdi1jSnhpaFpEaW5BeGJZck9pMy1GcDExTXY0dC01THlCZmZaeEdDWVBOd00?oc=5",
-    "d": "2026-12-22T17:19-03:00",
     "n": 2
    },
    {
@@ -144,6 +144,13 @@
   ],
   "inv": [
    {
+    "t": "Ibovespa cede à pressão de NY e fecha em queda na véspera de IPCA-15; dólar cai a R$ 5,65",
+    "f": "Money Times",
+    "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBNR2RjSmJQUXFybE1TNDJtVkJTTFlyZXNyX2w4STZXOEZwNWxnZUN6ODRCbnc4dmszdUtfcFkwYVdYT1oxT3l0aWo0NWpXOTBXM09NakJDUXE1MUF5VUF2WVlsaw?oc=5",
+    "d": "2026-12-22T18:28-03:00",
+    "n": 4
+   },
+   {
     "t": "Bolsas da Europa sobem apesar de pressão sobre tecnologia após aprovação de lei nos EUA",
     "f": "Times Brasil | CNBC",
     "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVFRiN2doZ0lsamRSam5HbjdlMTdqUDNVVHl5YkpTM09pTWxmTm9SRENMd2Uzb3hPMkZSU0RoSFFKWHNBRm9EY3VyREZrZ0p1emRxYTdNZGstMF92TkMwWXd6dFVwS09iN1ZtdGxrbGowaDZodmZkOTJOUkdKaTJmWXZSZ1BKRnVfRTNSSXBSa2F3X3ptSlNsdTlkYjU3XzFGQ0l6am1XMWRIeXE0ZDZlYmM3RnFJX2ZvR0dQZXdB?oc=5",
@@ -170,13 +177,6 @@
     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWXh1YmN4Q3FoZDNtdXRnX1UxMG5lMjd2djJWZndiWmJsX1A0SUN3NDEtME1HbGVYUFRQZDd2dllqUzZyZFRDNVRVXzhnVGt2M0JId2tlWkZ1QTI4Ukd2X1p3cUpiMEdGUUVqLUtuYkRfZnNvUWlla2piWUlfRHFSOUFjbFpFRkRidmZKV0ZkX2M2UXZZUUtaUnE3aFJrSUVlVTN0ck5fOWdIQXM?oc=5",
     "d": "2026-12-22T07:26-03:00",
     "n": 2
-   },
-   {
-    "t": "Ibovespa recua, mas reduz perdas com possível indicação de Samuel Pessôa à Fazenda",
-    "f": "Valor Econômico",
-    "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWmtsWHliWURKV1V2YjNlb1c2c1NWNGktUF9UeHRVclJOazhSVHd5cWgwQnRFX2ZoSnFjbFBZR3RDek1jcHZFNHNRYmxhMHZseTJ0aHdQOWtPbVZRZEtUaWRnaXdoUnVWbjk3dUhfSnFYSDdyb3VJUzAxWlpKUnhRUWdhM05tV0RrRnVLWGFPTFNYVWNHNjV6M1I3UGtkTWgyYnVEenFSdUFXa0k0UUhaTTFKWmJLVmJ4Sjg2ZjlSVnFRTGhRMlE1dlViT1NOLTJBbGNCc3N30gHkAUFVX3lxTFBsb0lVN3d6eV9kOW5KUmF6VlRYVXZQWjM2QVF6RHpRYzBwQklWOVJYUTAxa0pVWDF0NzIzeG9IT0tFeU51VGRqWGk1TmtoWjlUT2kzVlpLOFRreGJiVTlRdnByTlk4V2dXQXJ3VnFET2VISXN0MkdCWE4xbGtqM29nekVDUjdsMGlyLWxyeGUxeFBUS2JJS1ppZmc0QXB0TDM2SldiWTJaQnNWejNzZnd6NUFNTU1UeHZLWi1pb1FwQjdhdjktVV9KOXh3WmQwVjhKT0s4OFpzUjhwUDAxS2twVThQZg?oc=5",
-    "d": "2026-12-22T18:20-03:00",
-    "n": 1
    }
   ],
   "emp": [
@@ -188,17 +188,17 @@
     "n": 2
    },
    {
+    "t": "Weg faz aposta alta no novo negócio de fabricação de baterias para armazenar energia",
+    "f": "Estadão",
+    "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZUFFNTNpOFl6M1hUQnhPSXZEVDJpNG4tc01DMVF3b01EeFpTWUNqWDNpaDNKUkdFaUlobFpheXB0LUduYm1teVRCUl9kQW41eVRnVVBlMjNJSlgzbGp4YUdHcDhoV3FNQkxGV0ZYSW52UEp0ZFNVcEMxNmNidWtTMkZEME9GUkhzODlkVTgxdVpkdXNwdnfSAZsBQVVfeXFMT3ZwM2FKUWw0QzRrYWsteTkzeUZOZDFLLWEyTDk4X0JPY2ItWXJNZGlqbC12NEFqVW12M3NQbEk1a2RQMHNvR2sya19wdHdGSzhSY3hwM2I4VW4wSHh4aVNGSlpuVzN3aTV1NDBrNThyeG4yRGtxVW93RWRLTm1LbzV5Q1gzRlA1WnFwSXExZkRTYjRBV1hFaUlBa28?oc=5",
+    "d": "2026-12-22T18:00-03:00",
+    "n": 1
+   },
+   {
     "t": "CNPJ técnico pode alterar custos e competitividade das pequenas e médias empresas em 2027",
     "f": "Consultor Jurídico",
     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLXotN0E5WHBKcTBmakFLY25Na1hmaE83WmdwMzJ1Y2FQdWtKazZJMUpXdWlIcFB2SlJLQ3BTQlNCNF9VRVZ2REpsRXBramNmcnA3YnFtVFkxNGFOUU01aWNfU0N2ZFNEak5nNVlCM0lucXY1MkVhYWVXYWZzcDlSTmc3aWNNTk9IeHk4UTFnWUtWMzZWU2psRWlyelUwTEdfeE0xS1ktd2tNUVJzVTFqcmxqUjhBYkRJeVBWU2xEVXBnQQ?oc=5",
     "d": "2026-12-22T17:30-03:00",
-    "n": 1
-   },
-   {
-    "t": "Aos 68 anos, fábrica gaúcha faz 44 mil garrafas térmicas por dia e fatura R$ 350 milhões",
-    "f": "Exame",
-    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV2x3cmtjeFRGNzEzYXZmaUlEVEtTNGhIcDctOEd0WHZqRnEtQUg4UnB1MmVLd1pQQmk4Y1FBTWM1OTBTY0YzeTh3UjM5b2lnNm1VTGt0ZG1HXzJPS09SSWhWNFhXTU5BWWJJd3pGd2xUX2VWLVFxOWpyNWlFaWZkR1NIbXQzTFdNaHI2T1VhcHlrSjJIU08yaVU1bjFSeEZ2YUhGM2FzYk5RaUhwTUlERFBOZ3c?oc=5",
-    "d": "2026-12-22T16:33-03:00",
     "n": 1
    },
    {
@@ -262,5 +262,5 @@
   ]
  },
  "dia": "2026-12-22",
- "atualizado": "2026-12-22T18:34-03:00"
+ "atualizado": "2026-12-22T18:40-03:00"
 }
