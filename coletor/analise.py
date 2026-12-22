@@ -17,7 +17,7 @@ def guia(m,rf,fc,ac,ag,dest,setores,bk):
     if rf and rf.get("ptax",{}).get("dia") is not None and us:
         t=rf["ptax"]; us=dict(us,ptax=1,p=t["v"],dia=t["dia"],mes=t["mes"],ano=t["ano"],dt=t["data"])
     ptax=bool(us and us.get("ptax"))
-    P=[]; top=sorted([a for a in ac["br"][:30] if a.get("dia") is not None],key=lambda a:a["dia"])
+    P=[]; bk=[fechado(x) for x in bk or []]; top=sorted([fechado(a) for a in ac["br"][:30] if a.get("dia") is not None],key=lambda a:a["dia"])
     if ib:
         t=f"O Ibovespa {mov(ib['dia'])} e fechou em {br(ib['p'],0)} pontos no pregão de {dma(ib['dt'])}. No ano acumula {pc(ib['ano'])}."
         if top: t+=f" Entre as 30 maiores empresas, destaque de alta para {top[-1]['nc']} ({pc(top[-1]['dia'])}) e {top[-2]['nc']} ({pc(top[-2]['dia'])}); na ponta de baixo, {top[0]['nc']} ({pc(top[0]['dia'])}) e {top[1]['nc']} ({pc(top[1]['dia'])})."
