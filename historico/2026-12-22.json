@@ -7,6 +7,10 @@
    "O Ibovespa subiu 1,41% e fechou em 167.388 pontos no pregão de 21/12. No ano acumula +2,99%. Entre as 30 maiores empresas, destaque de alta para Axia (Eletrobras) (+3,20%) e Petrobras (+2,16%); na ponta de baixo, Bradsaúde (-2,22%) e Banco do Brasil (-1,32%)."
   ],
   [
+   "Bolsas globais",
+   "Em Nova York, o S&P 500 subiu 0,66%, o Nasdaq subiu 0,52% e o Dow Jones subiu 0,45%. Na Ásia e na Europa, os números mais recentes: Xangai Composto +0,12%, Hang Seng +0,95%, Nikkei 225 +1,58%, Euro Stoxx 50 +0,21%."
+  ],
+  [
    "Câmbio",
    "O dólar PTAX, taxa oficial do Banco Central, caiu 0,22% em 22/12, a R$ 5,6635, e o euro está em R$ 6,053. No mês, o dólar acumula +2,04%; no ano, +2,93%."
   ],
@@ -96,6 +100,13 @@
     "n": 3
    },
    {
+    "t": "Ibovespa recua com incertezas fiscais e restrições à exportação de chips pelos EUA",
+    "f": "TradeMap",
+    "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKV0FjeU9pZjFwZlBlcmNfUWxHRWhZY3Y1UkJoamlvNFZOc25wXy1HRW54RVdCOTRtWDN2amNjNkJlRkhLZlE0NFVGV3U5UDhvOUk2TmhCUnk?oc=5",
+    "d": "2026-12-22T18:32-03:00",
+    "n": 2
+   },
+   {
     "t": "Bolsas de NY interrompem sequência de ganhos e fecham em queda com pressão de chips; Nasdaq cai 1%",
     "f": "Money Times",
     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVUFVLV29uRTU1V1ZueWNMcHhMMmxwNmk2eE9Nc0c1NWRkazhyUVkxQnN3YVlQeUM0NGNsckw1dzktZHBiMURHa1hNVng2NVpheTVZN3NYVm9LUDB2TjNISnNkbFF4dXM?oc=5",
@@ -129,13 +140,6 @@
     "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZ3BtcDhIeGRJT3VfR2FwODBBRkhOekVuTGZINGl2eDRfeVJZVk1KR2tvMXZPSWFSb3lPaXQyX2tJcm5qY1ZFbjVtd1ZnRWhDUFdsem1PZzR6Mm5ielJmazBNT3UzYlVHR19JMXJMRmI2Q19qMC1DQjVNR0JxZWtUVzMzaU9lalBRSlVxLWZqeUNtM1BrZ0VhTjRsWDNBYWFsUk93OXE4TzRJOGNGLW9zbWJYWlhJcjhNQjFNQjhkYjVJb1VqZ1RvWWhHc0FpY1lLdFgwanA4RXhkQWsxNl9iSzZNbEw0WWxlZzcwNFQxX2xaUVhUTFE?oc=5",
     "d": "2026-12-21T15:43-03:00",
     "n": 2
-   },
-   {
-    "t": "Fernando Simões vê cenário de ajustes na economia, mas com oportunidades de negócios",
-    "f": "Bloomberg Línea Brasil",
-    "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOWhKa3BOUDdnNlUxLTUxejUzaWlCbmtuRG1CaFFkSWc5bVlFS1JpRUY2X1VtWVRmUHpsVUtXRVdTWUE1b3prOWowQjh5Q3lKdXllbEhCNzRHOTBiR3VuSWJjdjRzSXFIMlNiOGpRdlhjNXNwc2xoZGhiVHl4UXBVb1NkY0xIYlZTSll3SGVXUFlzREVDUklVdUlKZzNEUXFLekpvbnVEWldxdFhsb2ROMHk1NERyLUhRRGtfNmdNMzF3bnlQR2fSAdoBQVVfeXFMTXlZZ2dvVE5KeGpreHpwRjJVU21HVEx1NlpOSGhRNEk4LUJ5d0xPaEE4blpRS29xNmY3NlprdWt4NEVMZlE3OWNsSEdCODhDYlhmSVhSWW94RFNubERXQmw3UXM5SlVoT3NJR19KeWVUc05jX0d3OXU3N0JueVZUbXBKMzEzRnQtbGVhQjVqS0hMUUlIc0plR3NXSVBVdUt0SGNaVUMxd1ZzVnVQdVdNY0tXc0c5dlplc2MwTGZ5ZkFrdHEzT0FhZWhrZW9KejNWUEZKeWN5QjNwaGc?oc=5",
-    "d": "2026-12-22T19:03-03:00",
-    "n": 1
    }
   ],
   "inv": [
@@ -147,17 +151,17 @@
     "n": 3
    },
    {
-    "t": "Ibovespa desvaloriza 0,86% com baixa liquidez na semana do Natal",
-    "f": "VEJA",
-    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVWpXNTJaQkxsencxMThaOEpCQzFkeGdLNjdCaTJsQlJ0ZFVKZjFVX0ZuOS1RYnVab0c2STQwczFNTVhzRnA5ZkpqZm5oR2ZHU2M4bG5KLXVhMjhXQng0OU5nTWUzMVNOYjZ3VkhvRlZsWTJJZEVBaDBHYmJyelpCVW9DcEdkUFY2aGphZDhIUloyRm9NUWctZF82Y0N5Xzg?oc=5",
-    "d": "2026-12-22T18:43-03:00",
-    "n": 2
-   },
-   {
     "t": "Ibovespa B3 cai 0,86%, pressionado por Vale, bancos e exterior; dólar fica em R$ 5,65",
     "f": "Bora Investir",
     "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWWFYYUFWazFHTzY0N2t3a3VqS0RLTldLRFU5UnJQVlNVbmVieEQxXzF4c2NuTXFOX0lRZzUzQ1ZKZHNMZ29DUEo1WHIyYmdMMkVvLV83dk4tdHJ2R0NhdlVTNU93bDNCVDUyNUVxeGw1SnRkcWlKTEpySnIyS3RqSzZJR2ExbElOQjY0aGd1cXlRdWRHVkhsa3NPcFpfQkJOZ3RmVm4xc0dsUV96YmhId1BYLWZOU2xSbGZsb28yMGtNeDFKeWc?oc=5",
     "d": "2026-12-22T18:41-03:00",
+    "n": 2
+   },
+   {
+    "t": "Ibovespa recua com incertezas fiscais e restrições à exportação de chips pelos EUA",
+    "f": "TradeMap",
+    "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKV0FjeU9pZjFwZlBlcmNfUWxHRWhZY3Y1UkJoamlvNFZOc25wXy1HRW54RVdCOTRtWDN2amNjNkJlRkhLZlE0NFVGV3U5UDhvOUk2TmhCUnk?oc=5",
+    "d": "2026-12-22T18:32-03:00",
     "n": 2
    },
    {
@@ -258,5 +262,5 @@
   ]
  },
  "dia": "2026-12-22",
- "atualizado": "2026-12-22T19:18-03:00"
+ "atualizado": "2026-12-22T19:23-03:00"
 }
