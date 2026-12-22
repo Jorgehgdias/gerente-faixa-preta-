@@ -136,7 +136,7 @@ def monta(m,rf,fc,ac,ag,inv,emp,fin,ia,fundos):
         if al: K.append(["O que pode mudar o cenário",f"O próximo dado de peso é {al[0]['t']} ({al[0]['p']}), {quando(al[0]['d'])}. Toque nele na agenda para ver o que significa um número acima ou abaixo do esperado."])
     except Exception as e: print("  parte conexoes:",type(e).__name__,str(e)[:120]); FALHAS.append("relatorio: conexoes")
     # ---- resumo
-    if ib: R.append(f"Ibovespa {pc(ib['dia'])}, aos {br(ib['p'],0)} pontos."+(f" S&P 500 {pc(sp['dia'])}" if sp else "")+(f" e Nasdaq {pc(nq['dia'])}." if sp and nq else "." if sp else ""))
+    if ib: R.append(f"Fechamento de {dma(ib['dt'])}: Ibovespa {pc(ib['dia'])}, aos {br(ib['p'],0)} pontos."+(f" S&P 500 {pc(sp['dia'])}" if sp else "")+(f" e Nasdaq {pc(nq['dia'])}." if sp and nq else "." if sp else ""))
     if pt.get("dia") is not None or us: R.append(f"Dólar a R$ {br(pt.get('v') or us['p'],2)} ({pc(pt['dia'] if pt.get('dia') is not None else us['dia'])})"+(f". Brent a US$ {br(pe['p'])} ({pc(pe['dia'])})." if pe else "."))
     if rf: R.append(f"Selic em {br(rf['meta']['v'])}%, CDI em {br(rf['cdi']['aa'])}% e IPCA de 12 meses em {br(rf['ipca']['m12'])}%.")
     R.append("Hoje na agenda: "+lista([f"{x['t']} ({x['p']})" for x in sorted(hojeag,key=lambda x:{"alta":0,"média":1}.get(x["imp"],2))[:3]])+"." if hojeag else "Agenda econômica leve hoje.")

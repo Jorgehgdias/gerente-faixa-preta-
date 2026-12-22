@@ -84,7 +84,7 @@ def coleta():
         fin["influ"][k]=dict(nome=nome,canal=cid,n=ni.get(k,[]),v=tenta("yt "+k,lambda:videos(cid),[]) if cid else [])
     fin["agencias"]=[a for a in fin["agencias"] if re.search(r"ag[êe]nci|loja|unidade|plataforma",a["t"],re.I)]
     salva("fin",fin)
-    so=lambda L:[a for a in L if RIA.search(a["t"])]
+    so=lambda L:[a for a in L if RIA.search(a["t"]) and not re.search(r"filme|\bastro\b|atriz|\bator\b|papai noel|hollywood|presentes de natal|fortnite|casar|terror|novela|cantor",a["t"],re.I)]
     ia={k:so(v)[:12] for k,v in lote(IA,n=20).items()}; ia["ferr"]={k:so(v)[:8] for k,v in lote(FERR,n=14).items()}; salva("ia",ia)
     est=lote({k:(f"{v} economia OR empresas OR investimento"+(' -"Casas Bahia"' if k=="BA" else ""),3) for k,v in UF.items()},n=10,estrito=False); salva("est",{"uf":{k:[a for a in v if not re.search(r"casas bahia|futebol|atl[ée]tico|brasileir[ãa]o|\breforç|t[ée]cnico d|contrata[çc][ãa]o do|gols?\b|campeonat|s[ée]rie [abc]\b",a["t"],re.I)] for k,v in est.items()},"nomes":UF})
     return inv,emp,fin,est,ia

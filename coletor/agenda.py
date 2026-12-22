@@ -28,5 +28,6 @@ def agenda():
         d=HOJE+timedelta(i)
         if d.weekday()==0: o.append(dict(d=d.isoformat(),h="08:25",t="Boletim Focus",p="Brasil",imp="média",prev=None,ant=None,f="Banco Central"))
         if d.isoformat() in COPOM: o.append(dict(d=d.isoformat(),h="18:30",t="Decisão do Copom sobre a Selic",p="Brasil",imp="alta",prev=None,ant=None,f="Banco Central"))
+        if d.isoformat() in("2026-12-24","2026-12-25","2027-01-01"): o.append(dict(d=d.isoformat(),h=None,t="Feriado: B3 sem pregão",p="Brasil",imp="média",prev=None,ant=None,f="B3"))
         if d.isoformat()=="2027-03-01": o.append(dict(d=d.isoformat(),h=None,t="Início da cobrança da CBS (reforma tributária)",p="Brasil",imp="alta",prev=None,ant=None))
     vv=set(); o=[x for x in o if x["d"]>=HOJE.isoformat() and not ((k:=(x["d"],x["t"],x["p"])) in vv or vv.add(k))]; o.sort(key=lambda x:(x["d"],x["h"] or "00:00")); return o

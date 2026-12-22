@@ -331,12 +331,12 @@
 },
 {
 "re": "Feriado",
-"n": "Feriado no exterior",
-"o": "Mercados fechados ou com horário reduzido no país ou região indicada.",
+"n": "Feriado",
+"o": "Mercado fechado ou com horário reduzido no local indicado.",
 "i": "Com menos participantes, a liquidez cai e os preços podem oscilar mais.",
 "up": "",
 "dn": "",
-"q": "Quem precisa fechar câmbio ou enviar ordem para o exterior: antecipe.",
+"q": "Quem precisa fechar câmbio, aplicar ou enviar ordem: antecipe.",
 "b": "feriado bolsa funcionamento"
 },
 {
