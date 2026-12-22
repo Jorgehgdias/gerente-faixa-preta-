@@ -5,7 +5,7 @@ from pathlib import Path
 from email.utils import parsedate_to_datetime
 import xml.etree.ElementTree as ET
 TZ=ZoneInfo("America/Sao_Paulo"); AGORA=datetime.now(TZ); HOJE=AGORA.date()
-RAIZ=Path(__file__).resolve().parent.parent; DADOS=RAIZ/"site"/"dados"
+RAIZ=Path(__file__).resolve().parent.parent; DADOS=RAIZ/"dados"
 S=requests.Session(); S.headers["User-Agent"]="Mozilla/5.0 (compatible; GerenteFaixaPreta/1.0)"
 def pega(url,tent=3,**k):
     k.setdefault("timeout",40)

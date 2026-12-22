@@ -85,7 +85,7 @@ def fundos():
     v=u[~prev&(u["NR_COTST"]>=1000)]; p=u[prev&(u["VL_PATRIM_LIQ"]>=3e8)]
     return dict(data=dt,maiores=L(v.head(20)),rent=L(v[v["VL_PATRIM_LIQ"]>=1e8].nlargest(20,"m12")),prev=L(p.head(10)),prevrent=L(p.nlargest(10,"m12")))
 def contas(cdi):
-    fixo=json.loads((RAIZ/"site"/"conteudo"/"contas.json").read_text()); L=[]
+    fixo=json.loads((RAIZ/"conteudo"/"contas.json").read_text()); L=[]
     try:
         r=pega("https://www.idinheiro.com.br/investimentos/melhor-cdb-liquidez-diaria-hoje/").text
         for t in re.findall(r"<table.*?</table>",r,re.S):

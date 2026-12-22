@@ -12,7 +12,11 @@ const guarda={le(k){try{return localStorage.getItem(k)}catch{return null}},põe(
 const hojeISO=()=>new Intl.DateTimeFormat("en-CA",{timeZone:"America/Sao_Paulo"}).format(new Date());
 const nDia=()=>Math.floor(Date.parse(hojeISO()+"T12:00:00Z")/864e5);
 const mem={},em={};
-function J(n,fresco){if(fresco)delete mem[n];return mem[n]??=fetch(n+".json"+(n.startsWith("dados")?"?t="+Math.floor(Date.now()/3e5):"")).then(r=>{if(!r.ok)throw 0;return r.json()}).catch(e=>{delete mem[n];throw e})}
+const ok=r=>{if(!r.ok)throw 0;return r.json()};
+/* os dados ficam ao lado do app (ramificacao gh-pages) ou, se o site for servido pela main, sao lidos da gh-pages */
+const DONO=location.hostname.split(".")[0],REPO=location.pathname.split("/")[1],FORA=location.hostname.endsWith(".github.io")?`https://raw.githubusercontent.com/${DONO}/${REPO}/gh-pages/`:null;let remoto=null;
+const busca=n=>{const q=n+".json?t="+Math.floor(Date.now()/3e5),aqui=()=>fetch(q).then(ok),la=()=>fetch(FORA+q).then(ok);if(!FORA)return aqui();remoto??=fetch("dados/status.json?t="+Date.now()).then(r=>!r.ok).catch(()=>false);return remoto.then(x=>x?la():aqui().catch(la))};
+function J(n,fresco){if(fresco)delete mem[n];return mem[n]??=(n.startsWith("dados")?busca(n):fetch(n+".json").then(ok)).catch(e=>{delete mem[n];throw e})}
 const D=n=>J("dados/"+n),C=n=>J("conteudo/"+n);
 function quando(s){const m=(Date.now()-Date.parse(s))/6e4;return m<60?`há ${Math.max(1,Math.round(m))} min`:m<1440?`há ${Math.round(m/60)} h`:dt(s)}
 /* ---------- pecas ---------- */

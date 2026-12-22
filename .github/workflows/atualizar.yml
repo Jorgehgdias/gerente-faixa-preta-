@@ -1,13 +1,12 @@
 name: Atualizar o app
 on:
-  push: {branches: [main], paths: ["coletor/**", "site/**", ".github/workflows/atualizar.yml"]}
+  push: {branches: [main], paths-ignore: ["historico/**", "README.md"]}
   workflow_dispatch:
   schedule:
-    # horarios em UTC (Brasilia = UTC-3). As duas primeiras deixam tudo pronto antes das 06:00
-    - cron: "17 8 * * *"
-    - cron: "41 8 * * *"
-    - cron: "23 10,12,14,16,18,20,22 * * 1-5"
-    - cron: "23 13,20 * * 0,6"
+    # horarios em UTC (Brasilia = UTC-3). O GitHub atrasa ou pula horarios,
+    # por isso ha varias chances; a etapa "recente" evita trabalho repetido.
+    - cron: "7,22,37,52 6-9 * * *"
+    - cron: "11,41 10-23 * * *"
 permissions: {contents: write}
 concurrency: {group: atualizar, cancel-in-progress: false}
 jobs:
@@ -21,13 +20,22 @@ jobs:
       - run: pip install -q -r requirements.txt
       - name: Recuperar os dados da ultima publicacao
         run: |
-          mkdir -p site/dados
-          git fetch -q --depth 1 origin gh-pages && git archive FETCH_HEAD dados | tar x -C site || echo "primeira publicacao"
-      - run: python coletor/coletar.py ${{ github.event_name != 'schedule' && '--completo' || '' }}
+          mkdir -p dados
+          git fetch -q --depth 1 origin gh-pages && git archive FETCH_HEAD dados | tar x || echo "primeira publicacao"
+      - name: Ver se os dados ja sao recentes
+        id: recente
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && python -c "
+          import json,sys,datetime as d
+          t=d.datetime.fromisoformat(json.load(open('dados/status.json'))['atualizado']); n=d.datetime.now(t.tzinfo)
+          sys.exit(0 if t.date()==n.date() and (n-t).total_seconds()<3000 else 1)"; then echo "pular=1" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.recente.outputs.pular != '1'
+        run: python coletor/coletar.py ${{ github.event_name != 'schedule' && '--completo' || '' }}
       - name: Publicar
+        if: steps.recente.outputs.pular != '1'
         run: |
           git config user.name "Gerente Faixa Preta"; git config user.email "bot@users.noreply.github.com"
           if [ -n "$(git status --porcelain historico)" ]; then git add historico; git commit -qm "Guia do dia $(date +%F)"; git push -q || (git pull -q --rebase && git push -q); fi
-          cp -r site /tmp/pub; cd /tmp/pub; touch .nojekyll; git init -qb gh-pages; git add -A
+          mkdir /tmp/pub; cp -r index.html app.js estilo.css sw.js manifest.webmanifest *.png archivo.woff2 img conteudo dados /tmp/pub/; cd /tmp/pub; touch .nojekyll; git init -qb gh-pages; git add -A
           git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm "Atualizado $(date -u +%FT%H:%MZ)"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" gh-pages
