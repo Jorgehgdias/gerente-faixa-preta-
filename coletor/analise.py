@@ -1,8 +1,8 @@
 from base import *
-br=lambda v,c=2:("{:,.%df}"%c).format(v).replace(",","X").replace(".",",").replace("X",".")
-pc=lambda v,c=2:("+" if v>0 else "")+br(v,c)+"%"
-def verbo(v): return "subiu" if v>.05 else "caiu" if v<-.05 else "ficou estável"
-def mov(v): return f"{verbo(v)} {br(abs(v))}%" if abs(v)>.05 else f"ficou estável ({pc(v)})"
+br=lambda v,c=2:"–" if v is None else ("{:,.%df}"%c).format(v).replace(",","X").replace(".",",").replace("X",".")
+pc=lambda v,c=2:"–" if v is None else ("+" if v>0 else "")+br(v,c)+"%"
+def verbo(v): return "ficou estável" if v is None else "subiu" if v>.05 else "caiu" if v<-.05 else "ficou estável"
+def mov(v): return "ficou sem variação informada" if v is None else f"{verbo(v)} {br(abs(v))}%" if abs(v)>.05 else f"ficou estável ({pc(v)})"
 def acha(L,s): return next((x for x in L if x["s"]==s),None)
 DIAS=["segunda-feira","terça-feira","quarta-feira","quinta-feira","sexta-feira","sábado","domingo"]
 def dma(s): d=date.fromisoformat(s[:10]); return f"{d.day:02d}/{d.month:02d}"

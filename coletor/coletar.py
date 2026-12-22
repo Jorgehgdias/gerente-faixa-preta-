@@ -10,7 +10,10 @@ news=tenta("noticias",N.coleta);
 if not news: news=(le("inv"),le("emp"),le("fin"),le("est").get("uf",{}),le("ia"))
 inv,emp,fin,est,ia=news
 mk=le("mercado"); p=tenta("painel",M.painel)
-if p and p["indices"]: mk.update(p)
+if p and p["indices"]:
+    for k,L in p.items():  # o que faltar hoje fica com o ultimo valor conhecido
+        tem={x["s"] for x in L}; p[k]=L+[x for x in mk.get(k,[]) if x["s"] not in tem and x["dt"]>=(HOJE-timedelta(7)).isoformat()]
+    mk.update(p)
 c=tenta("cripto",M.cripto) if completo or AGORA.hour%4==0 else None
 if c: mk["cripto"]=c
 salva("mercado",mk)

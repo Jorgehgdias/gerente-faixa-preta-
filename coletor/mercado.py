@@ -29,7 +29,18 @@ def resumo(df,t,hist=True):
         h=c[c.index.date>=ult.date()-timedelta(366)]; rec=h.iloc[-30:]; ant=h.iloc[:-30].iloc[::5]
         z=pd.concat([ant,rec]); r["h"]=[[d.strftime("%y%m%d"),float(f"{x:.6g}")] for d,x in z.items()]
     return r
-def baixa(ts): return yf.download(list(ts),period="2y",interval="1d",progress=False,threads=4,auto_adjust=False)
+def baixa(ts):
+    ts=list(dict.fromkeys(ts)); g=lambda L,t:yf.download(L,period="2y",interval="1d",progress=False,threads=t,auto_adjust=False)
+    df=g(ts,4)
+    for tent in range(2):  # a origem as vezes falha em alguns codigos: busca de novo so os que faltaram
+        falta=[t for t in ts if serie(df,t).empty]
+        if not falta: break
+        print("  repetindo",falta[:12]); time.sleep(4)
+        try:
+            d2=g(falta if len(falta)>1 else falta+[next(t for t in ts if t not in falta)],False)
+            df=pd.concat([df.drop(columns=[c for c in df.columns if c[1] in falta]),d2[[c for c in d2.columns if c[1] in falta]]],axis=1).sort_index()
+        except Exception as e: print("  repeticao",str(e)[:100])
+    return df
 def painel():
     df=baixa([*IND,*COM,*FX,*FUT,*TNX]); f=lambda M,*n:[dict(resumo(df,t),**dict(zip(n,M[t]))) for t in M if resumo(df,t)]
     return dict(indices=f(IND,"n","l","g"),commodities=f(COM,"n","un"),cambio=f(FX,"n","un"),futuros=f(FUT,"n","un"),juroseua=f(TNX,"n","un"))
