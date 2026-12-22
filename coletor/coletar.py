@@ -1,21 +1,21 @@
 import sys
 import warnings; warnings.filterwarnings("ignore")
 from base import *
-import noticias as N, mercado as M, rendafixa as R, agenda as A, analise as Z
-NC={"PETR":"Petrobras","ITUB":"Itaú","VALE":"Vale","ABEV":"Ambev","BPAC":"BTG Pactual","WEGE":"WEG","BBDC":"Bradesco","ITSA":"Itaúsa","AXIA":"Axia (Eletrobras)","BBAS":"Banco do Brasil","SANB":"Santander","B3SA":"B3","SBSP":"Sabesp","VIVT":"Vivo","SUZB":"Suzano","JBSS":"JBS","RDOR":"Rede D'Or","EMBJ":"Embraer","EMBR":"Embraer","EQTL":"Equatorial","RENT":"Localiza","GGBR":"Gerdau","CPFE":"CPFL","TIMS":"TIM","BBSE":"BB Seguridade","CXSE":"Caixa Seguridade","PRIO":"Prio","RADL":"RD Saúde","ENEV":"Eneva","CMIG":"Cemig","CPLE":"Copel","RAIL":"Rumo","UGPA":"Ultrapar","VBBR":"Vibra","KLBN":"Klabin","PSSA":"Porto","TOTS":"Totvs","MOTV":"Motiva (CCR)","CSAN":"Cosan","LREN":"Renner","ENGI":"Energisa","EGIE":"Engie","ISAE":"ISA Energia","TAEE":"Taesa","CSNA":"CSN","CMIN":"CSN Mineração","BRFS":"BRF","MBRF":"MBRF","NTCO":"Natura","NATU":"Natura","HAPV":"Hapvida","ASAI":"Assaí","MULT":"Multiplan","CYRE":"Cyrela","SMFT":"Smart Fit","GOAU":"Metalúrgica Gerdau","USIM":"Usiminas","BRAP":"Bradespar","NEOE":"Neoenergia","SAPR":"Sanepar","CSMG":"Copasa","MGLU":"Magazine Luiza","STBP":"Santos Brasil","CRFB":"Carrefour Brasil","ALOS":"Allos","POMO":"Marcopolo","IGTI":"Iguatemi","BRAV":"Brava Energia","AURA":"Aura Minerals","DIRR":"Direcional","CURY":"Cury","SLCE":"SLC Agrícola","TOTVS":"Totvs","GRND":"Grendene","WIZC":"Wiz","ODPV":"Odontoprev","FLRY":"Fleury","HYPE":"Hypera","BRSR":"Banrisul","BNBR":"Banco do Nordeste","ABCB":"ABC Brasil","BRBI":"BR Partners","SAUD":"Bradsaúde","CEGR":"Naturgy (CEG)"}
+import noticias as N, mercado as M, rendafixa as R, agenda as A, analise as Z, relatorio as B
+NC={"PETR":"Petrobras","ITUB":"Itaú","VALE":"Vale","ABEV":"Ambev","BPAC":"BTG Pactual","WEGE":"WEG","BBDC":"Bradesco","ITSA":"Itaúsa","AXIA":"Axia (Eletrobras)","BBAS":"Banco do Brasil","SANB":"Santander","B3SA":"B3","SBSP":"Sabesp","VIVT":"Vivo","SUZB":"Suzano","JBSS":"JBS","RDOR":"Rede D'Or","EMBJ":"Embraer","EMBR":"Embraer","EQTL":"Equatorial","RENT":"Localiza","GGBR":"Gerdau","CPFE":"CPFL","TIMS":"TIM","BBSE":"BB Seguridade","CXSE":"Caixa Seguridade","PRIO":"Prio","RADL":"RD Saúde","ENEV":"Eneva","CMIG":"Cemig","CPLE":"Copel","RAIL":"Rumo","UGPA":"Ultrapar","VBBR":"Vibra","KLBN":"Klabin","PSSA":"Porto","TOTS":"Totvs","MOTV":"Motiva (CCR)","CSAN":"Cosan","LREN":"Renner","ENGI":"Energisa","EGIE":"Engie","ISAE":"ISA Energia","TAEE":"Taesa","CSNA":"CSN","CMIN":"CSN Mineração","BRFS":"BRF","MBRF":"MBRF","NTCO":"Natura","NATU":"Natura","HAPV":"Hapvida","ASAI":"Assaí","MULT":"Multiplan","CYRE":"Cyrela","SMFT":"Smart Fit","GOAU":"Metalúrgica Gerdau","USIM":"Usiminas","BRAP":"Bradespar","NEOE":"Neoenergia","SAPR":"Sanepar","CSMG":"Copasa","MGLU":"Magazine Luiza","STBP":"Santos Brasil","CRFB":"Carrefour Brasil","ALOS":"Allos","POMO":"Marcopolo","IGTI":"Iguatemi","BRAV":"Brava Energia","AURA":"Aura Minerals","DIRR":"Direcional","CURY":"Cury","SLCE":"SLC Agrícola","TOTVS":"Totvs","GRND":"Grendene","WIZC":"Wiz","ODPV":"Odontoprev","FLRY":"Fleury","HYPE":"Hypera","BRSR":"Banrisul","BNBR":"Banco do Nordeste","ABCB":"ABC Brasil","BRBI":"BR Partners","SAUD":"Bradsaúde","CGAS":"Comgás","PASS":"Compass","CEGR":"Naturgy (CEG)"}
 SETPT={"Energy Minerals":"Petróleo e gás","Finance":"Financeiro","Consumer Non-Durables":"Alimentos e bebidas","Non-Energy Minerals":"Mineração e siderurgia","Producer Manufacturing":"Bens industriais","Utilities":"Energia e saneamento","Communications":"Telecomunicações","Process Industries":"Papel, química e insumos","Retail Trade":"Varejo","Health Services":"Saúde","Transportation":"Transporte e infraestrutura","Electronic Technology":"Aeroespacial e tecnologia","Technology Services":"Tecnologia","Consumer Services":"Serviços ao consumidor","Health Technology":"Farmacêutico","Distribution Services":"Distribuição","Commercial Services":"Serviços comerciais","Consumer Durables":"Construção e bens duráveis","Industrial Services":"Serviços industriais"}
 completo="--completo" in sys.argv or le("acoes").get("dia")!=HOJE.isoformat()
 print("completo" if completo else "leve",AGORA)
 news=tenta("noticias",N.coleta); 
-if not news: news=(le("inv"),le("emp"),le("fin"),le("est").get("uf",{}))
-inv,emp,fin,est=news
+if not news: news=(le("inv"),le("emp"),le("fin"),le("est").get("uf",{}),le("ia"))
+inv,emp,fin,est,ia=news
 mk=le("mercado"); p=tenta("painel",M.painel)
 if p and p["indices"]: mk.update(p)
 c=tenta("cripto",M.cripto) if completo or AGORA.hour%4==0 else None
 if c: mk["cripto"]=c
 salva("mercado",mk)
 rf=le("rf")
-if completo or "cdi" not in rf or AGORA.hour in(9,10,11,17,18,19,20):
+if completo or "cdi" not in rf or AGORA.hour in(4,5,6,7,9,10,11,17,18,19,20):
     t=tenta("taxas",R.taxas); rf.update(t or {})
     x=tenta("focus",R.focus); rf["focus"]=x or rf.get("focus")
     x=tenta("tesouro",lambda:R.tesouro(rf["focus"]["ipca"][1]["v"] if rf.get("focus") else 4.5)); rf["tesouro"]=x or rf.get("tesouro",[])
@@ -49,7 +49,7 @@ if q:
     L=[]
     for b in lb:
         r=q.get(b["s"]+".SA")
-        if r: L.append({**b,**r,"s":b["s"],"nc":NC.get(b["s"][:4],b["n"].title()[:22]),"set":SETPT.get(b.get("set"),b.get("set") or "Outros")})
+        if r: L.append({**b,**r,"s":b["s"],"nc":NC.get(b["s"][:4],b["n"].title()[:22].strip(" -")),"set":SETPT.get(b.get("set"),b.get("set") or "Outros")})
     ac["br"]=L
     fx={"USD":1,"HKD":1/7.8,"CNY":1/7.1}
     try: fx["CNY"]=Z.acha(mk["cambio"],"CNYBRL=X")["p"]/Z.acha(mk["cambio"],"BRL=X")["p"]
@@ -86,12 +86,24 @@ if completo:
     b3=M.bancos_tri(); ac["tri"]={k:{**b3.get(k,{}), **{x:base.get(t,{}).get(x) for x in("roe","pl","pvp","dy")}} for k,t in {"itau":"ITUB4.SA","bradesco":"BBDC4.SA","bb":"BBAS3.SA","santander":"SANB11.SA","btg":"BPAC11.SA","nubank":"NU","inter":"INTR"}.items()}; ac["dia"]=hj
 priv={k:ac.pop(k,None) for k in("fund","prov","prox")}
 salva("acoes",ac); (DADOS/"_cache.json").write_text(json.dumps(limpo(priv),separators=(",",":")))
-ag=tenta("agenda",A.agenda) or le("agenda").get("l",[]); salva("agenda",{"l":ag})
+ag=tenta("agenda",A.agenda) or le("agenda").get("l",[])
+def ligadas():
+    KB=json.loads((RAIZ/"conteudo"/"eventos.json").read_text()); perto=[x for x in ag if (date.fromisoformat(x["d"])-HOJE).days<=8]; ks={}
+    for x in perto:
+        k=next((e for e in KB if re.search(e["re"],x["t"])),None)
+        if k: ks.setdefault(k["n"],k["b"])
+    r=N.lote({n:(b,5) for n,b in list(ks.items())[:18]},n=4)
+    for x in perto:
+        k=next((e for e in KB if re.search(e["re"],x["t"])),None)
+        if k and r.get(k["n"]): x["n"]=r[k["n"]]
+tenta("noticias dos eventos",ligadas); salva("agenda",{"l":ag})
 D={"geral":N.destaques(inv.get("brasil",[]),inv.get("bolsaBR",[]),inv.get("juros",[]),emp.get("brasil",[]),emp.get("globais",[]),fin.get("bancos",[]),*inv.get("bolsas",{}).values(),inv.get("cont",{}).get("namerica",[]),fin.get("pix",[]),fin.get("reforma",[])),
 "inv":N.destaques(inv.get("bolsaBR",[]),inv.get("juros",[]),*inv.get("bolsas",{}).values(),inv.get("commodities",[]),n=5),"emp":N.destaques(emp.get("brasil",[]),emp.get("globais",[]),emp.get("cases",[]),emp.get("b2b",[]),n=5,horas=48),"fin":N.destaques(*[fin.get(k,[]) for k in("bancos","global","adquirencia","pix","ceos","agencias")],*[v["n"] for v in fin.get("bancos_",{}).values()],n=6,horas=48)}
 g0=le("guia")
-if g0.get("dia")!=hj or completo or "--guia" in sys.argv:
+if g0.get("dia")!=hj or completo or AGORA.hour<7 or "--guia" in sys.argv:
     g=tenta("guia",lambda:Z.guia(mk,le("rf"),le("rf").get("focus"),ac,ag,D,ac["setores"],ac.get("bancos",[])))
+    rl=tenta("relatorio",lambda:B.monta(mk,le("rf"),le("rf").get("focus"),ac,ag,inv,emp,fin,ia,le("fundos")))
+    if rl: rl["dia"]=hj; salva("relatorio",rl)
     if g: g["dia"]=hj; salva("guia",g); (RAIZ/"historico").mkdir(exist_ok=True); (RAIZ/"historico"/f"{hj}.json").write_text(json.dumps(limpo(g),ensure_ascii=False,indent=1))
 else: g0["dest"]=D; salva("guia",g0)
 salva("status",{"falhas":FALHAS})

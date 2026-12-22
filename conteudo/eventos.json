@@ -1,0 +1,362 @@
+[
+{
+"re": "IPCA-15",
+"n": "IPCA-15",
+"o": "É a prévia da inflação oficial do Brasil. O IBGE usa a mesma cesta do IPCA, mas mede os preços da metade de um mês à metade do seguinte.",
+"i": "Antecipa para onde vai o IPCA e mexe com a aposta do mercado para a Selic.",
+"up": "Juros futuros e dólar tendem a subir, e a expectativa de corte da Selic perde força.",
+"dn": "Juros futuros tendem a cair, o que ajuda bolsa, prefixados e o crédito mais adiante.",
+"q": "Quem tem contrato ou aluguel reajustado por inflação, investidor de Tesouro IPCA+ e empresas que vão renegociar preço.",
+"b": "IPCA-15"
+},
+{
+"re": "IPCA \\(inflação oficial\\)",
+"n": "IPCA",
+"o": "É a inflação oficial do país, medida pelo IBGE para famílias com renda de 1 a 40 salários mínimos.",
+"i": "É a referência da meta de inflação que o Banco Central persegue ao definir a Selic.",
+"up": "Pressiona os juros para cima e corrói o rendimento real das aplicações.",
+"dn": "Abre espaço para juros menores e valoriza títulos prefixados e IPCA+ já comprados.",
+"q": "Clientes com renda fixa, crédito atrelado ao CDI e contratos corrigidos pelo índice.",
+"b": "IPCA inflação"
+},
+{
+"re": "^INPC",
+"n": "INPC",
+"o": "Mede a inflação das famílias com renda de 1 a 5 salários mínimos.",
+"i": "É a base de reajuste de muitos salários, benefícios do INSS e acordos coletivos.",
+"up": "Aumenta o custo da folha na próxima data-base.",
+"dn": "Alivia a negociação salarial.",
+"q": "Empresas com muita mão de obra, no planejamento da folha de pagamento.",
+"b": "INPC reajuste"
+},
+{
+"re": "Focus",
+"n": "Boletim Focus",
+"o": "Pesquisa semanal do Banco Central com projeções de instituições financeiras para inflação, PIB, Selic e câmbio.",
+"i": "Mostra para onde o mercado acha que a economia vai. Mudanças seguidas na mesma direção valem mais que o número de uma semana.",
+"up": "Projeção de inflação em alta sugere juros altos por mais tempo.",
+"dn": "Projeção em queda sugere espaço para cortes.",
+"q": "Todo cliente que vai decidir prazo de crédito ou de investimento.",
+"b": "Boletim Focus"
+},
+{
+"re": "Copom",
+"n": "Decisão do Copom",
+"o": "A cada 45 dias, em média, o Comitê de Política Monetária do Banco Central decide a meta da Selic. A decisão sai no início da noite, com um comunicado.",
+"i": "A Selic baliza o CDI, o custo do crédito e o rendimento da renda fixa. O comunicado costuma pesar tanto quanto a decisão, porque dá pistas da próxima reunião.",
+"up": "Crédito pós-fixado encarece e o CDI rende mais.",
+"dn": "Crédito começa a baratear e quem travou taxa prefixada antes se beneficia.",
+"q": "Empresas com dívida em CDI e investidores com vencimento próximo.",
+"b": "Copom Selic"
+},
+{
+"re": "CBS",
+"n": "Início da CBS",
+"o": "Começa a cobrança da Contribuição sobre Bens e Serviços, que substitui PIS e Cofins.",
+"i": "Muda preço, crédito tributário e fluxo de caixa das empresas.",
+"up": "",
+"dn": "",
+"q": "Toda empresa. Veja a página fixa Entenda a Reforma Tributária.",
+"b": "CBS reforma tributária"
+},
+{
+"re": "Desemprego \\(PNAD",
+"n": "Desemprego (PNAD Contínua)",
+"o": "Pesquisa do IBGE que mostra a taxa de desemprego, a renda e o número de pessoas trabalhando, em trimestres móveis.",
+"i": "Emprego e renda sustentam o consumo e a capacidade de pagar. Um mercado aquecido também pressiona os preços de serviços.",
+"up": "Desemprego maior reduz consumo e pede cuidado com a inadimplência.",
+"dn": "Desemprego menor ajuda varejo e serviços, mas pode manter os juros altos.",
+"q": "Varejo, serviços e quem analisa crédito de pessoa física.",
+"b": "desemprego PNAD IBGE"
+},
+{
+"re": "PIB do Brasil",
+"n": "PIB do Brasil",
+"o": "Soma de tudo o que o país produziu no trimestre, calculada pelo IBGE.",
+"i": "Mostra o ritmo da economia e quais setores puxam ou freiam.",
+"up": "Crescimento maior melhora receita das empresas e arrecadação.",
+"dn": "Crescimento menor pede atenção a estoque, prazo e inadimplência.",
+"q": "Empresas que planejam investimento ou expansão.",
+"b": "PIB Brasil trimestre"
+},
+{
+"re": "Física - Brasil",
+"n": "Produção industrial",
+"o": "Pesquisa mensal do IBGE com o volume produzido pela indústria brasileira.",
+"i": "Antecipa o ritmo da economia e a demanda por insumos, energia e frete.",
+"up": "Indústria aquecida pede capital de giro e máquinas.",
+"dn": "Indústria em queda pede atenção a estoque e prazo de recebimento.",
+"q": "Indústrias, fornecedores e transportadoras.",
+"b": "produção industrial IBGE"
+},
+{
+"re": "Física - Regional",
+"n": "Produção industrial por estado",
+"o": "O mesmo levantamento da indústria, aberto por estado.",
+"i": "Mostra onde a produção cresce ou recua, o que ajuda a priorizar a carteira local.",
+"up": "",
+"dn": "",
+"q": "Gerentes com clientes industriais em estados acompanhados pela pesquisa.",
+"b": "produção industrial estados"
+},
+{
+"re": "Mensal de Serviços",
+"n": "Volume de serviços",
+"o": "Pesquisa do IBGE sobre transporte, tecnologia, turismo, serviços a empresas e a famílias.",
+"i": "Serviços são a maior parte da economia e a inflação do setor preocupa o Banco Central.",
+"up": "Atividade forte e menos pressa para cortar juros.",
+"dn": "Sinal de desaceleração.",
+"q": "Transportadoras, hotéis, restaurantes e prestadores de serviço.",
+"b": "serviços IBGE volume"
+},
+{
+"re": "Mensal de Comércio",
+"n": "Vendas do comércio",
+"o": "Pesquisa do IBGE com o volume de vendas do varejo, por segmento.",
+"i": "É o retrato mais direto do consumo das famílias.",
+"up": "Varejo vende mais e precisa de estoque e de recebíveis.",
+"dn": "Loja vende menos e alonga prazo com o fornecedor.",
+"q": "Lojistas, atacadistas e clientes de adquirência.",
+"b": "vendas do varejo IBGE"
+},
+{
+"re": "Safra|Produção Agrícola",
+"n": "Safra agrícola",
+"o": "Estimativas do IBGE para a produção de grãos e outras culturas.",
+"i": "Safra grande ajuda exportação, frete e preço dos alimentos.",
+"up": "Mais oferta, frete aquecido e preço da saca pressionado.",
+"dn": "Menos oferta, preço maior e risco de renegociação no campo.",
+"q": "Produtores, revendas de insumos, transportadoras e indústria de alimentos.",
+"b": "safra IBGE estimativa"
+},
+{
+"re": "Produtor - Indústrias",
+"n": "Preços ao produtor (Brasil)",
+"o": "Mede os preços na porta da fábrica, sem impostos e frete.",
+"i": "Costuma chegar ao consumidor com alguma defasagem.",
+"up": "Margem da indústria melhora, mas o varejo recebe tabela nova.",
+"dn": "Alívio de custo na cadeia.",
+"q": "Indústria e atacado.",
+"b": "preços ao produtor IBGE"
+},
+{
+"re": "Construção Civil",
+"n": "Custo da construção",
+"o": "O Sinapi mede o custo por metro quadrado, com materiais e mão de obra.",
+"i": "É referência de obras públicas e ajuda a revisar orçamentos privados.",
+"up": "Obra mais cara. Rever contrato e cronograma.",
+"dn": "Folga no orçamento.",
+"q": "Construtoras, lojas de material e clientes com obra financiada.",
+"b": "custo construção Sinapi"
+},
+{
+"re": "Núcleo do PCE|^PCE|PCE \\(infl",
+"n": "Inflação PCE dos EUA",
+"o": "É o índice de inflação que o Federal Reserve, banco central americano, usa como referência. O núcleo exclui alimentos e energia.",
+"i": "Define a expectativa para os juros americanos, que influenciam dólar e bolsas no mundo todo.",
+"up": "Juros americanos altos por mais tempo, com tendência de dólar mais forte.",
+"dn": "Espaço para cortes nos EUA, com alívio para o dólar e apetite por países como o Brasil.",
+"q": "Importadores, exportadores e investidores com posição no exterior.",
+"b": "PCE inflação EUA Fed"
+},
+{
+"re": "CPI",
+"n": "Inflação ao consumidor",
+"o": "Mede a variação de preços pagos pelas famílias no país indicado.",
+"i": "Orienta a decisão de juros do banco central local e mexe com moedas e bolsas.",
+"up": "Aumenta a chance de juros altos por mais tempo.",
+"dn": "Aumenta a chance de corte de juros.",
+"q": "Quem opera câmbio ou investe fora.",
+"b": "inflação CPI"
+},
+{
+"re": "PPI",
+"n": "Inflação ao produtor",
+"o": "Mede os preços cobrados pelas empresas antes de chegar ao consumidor.",
+"i": "Serve de aviso antecipado para a inflação ao consumidor.",
+"up": "Custo maior nas cadeias globais.",
+"dn": "Alívio de custo.",
+"q": "Indústrias que importam insumos.",
+"b": "inflação ao produtor"
+},
+{
+"re": "Deflator",
+"n": "Deflator do PIB",
+"o": "Mede a variação média de preços de tudo o que o país produziu no trimestre.",
+"i": "Complementa a leitura da inflação dentro do dado de crescimento.",
+"up": "Parte do crescimento veio de preço, e isso preocupa o banco central.",
+"dn": "Crescimento com menos pressão de preços.",
+"q": "Leitura de contexto para investidores.",
+"b": "PIB EUA"
+},
+{
+"re": "PIB",
+"n": "PIB do país indicado",
+"o": "Mostra quanto a economia cresceu no período. Nos Estados Unidos, o número sai em três leituras e a taxa é anualizada.",
+"i": "A maior economia do mundo dita a demanda global e o humor dos mercados.",
+"up": "Economia forte favorece empresas, mas pode adiar corte de juros.",
+"dn": "Economia fraca aumenta a aposta em corte de juros e o receio de desaceleração.",
+"q": "Exportadores e investidores em ações globais.",
+"b": "PIB Estados Unidos"
+},
+{
+"re": "auxílio-desemprego",
+"n": "Pedidos de auxílio-desemprego",
+"o": "Número semanal de americanos que pediram o benefício pela primeira vez.",
+"i": "É um dos termômetros mais rápidos do emprego nos Estados Unidos.",
+"up": "Emprego perde força, o que favorece aposta em corte de juros.",
+"dn": "Emprego firme, com juros altos por mais tempo.",
+"q": "Contexto para câmbio e bolsa.",
+"b": "auxílio-desemprego EUA"
+},
+{
+"re": "Payroll|ADP|Taxa de desemprego|JOLTS|Salário médio",
+"n": "Mercado de trabalho no exterior",
+"o": "Conjunto de dados sobre criação de vagas, salários e desemprego.",
+"i": "O emprego orienta a decisão de juros. O relatório mensal dos Estados Unidos costuma mover dólar e bolsas em minutos.",
+"up": "Mercado de trabalho forte tende a fortalecer o dólar.",
+"dn": "Mercado fraco aumenta a aposta em corte de juros.",
+"q": "Clientes com câmbio a fechar no dia.",
+"b": "payroll emprego EUA"
+},
+{
+"re": "Fed$|Fed\\b.*juros|Ata do Fed|Comunicado do Fed|presidente do Fed",
+"n": "Federal Reserve",
+"o": "Decisão, comunicado, ata ou entrevista do banco central dos Estados Unidos.",
+"i": "Os juros americanos são a referência global. Quando sobem, atraem dinheiro e tendem a fortalecer o dólar.",
+"up": "Tom duro: dólar e juros globais para cima.",
+"dn": "Tom suave: alívio para países emergentes.",
+"q": "Importadores, exportadores e investidores.",
+"b": "Fed juros EUA"
+},
+{
+"re": "Reservas|juros do BCE|juros \\(Reino|Decisão de juros|política monetária|Taxa de juros de ref",
+"n": "Decisão de juros no exterior",
+"o": "O banco central do país ou região define a taxa básica ou publica a sua avaliação.",
+"i": "Mexe com a moeda local e com o fluxo de dinheiro entre países.",
+"up": "Moeda local tende a se valorizar.",
+"dn": "Moeda local tende a perder força.",
+"q": "Quem negocia com a região ou tem euro, libra, iene ou yuan.",
+"b": "juros banco central decisão"
+},
+{
+"re": "Discurso",
+"n": "Discurso de autoridade",
+"o": "Fala pública de dirigente de banco central. Não há número previsto: o que importa é o tom.",
+"i": "Uma frase sobre inflação ou juros pode mudar apostas do mercado em minutos.",
+"up": "",
+"dn": "",
+"q": "Quem tem câmbio ou investimento no exterior para decidir no dia.",
+"b": "banco central discurso juros"
+},
+{
+"re": "varejo|bens duráveis|Gastos pessoais",
+"n": "Consumo das famílias e empresas",
+"o": "Mostra quanto famílias e empresas estão comprando.",
+"i": "O consumo é o motor da atividade. Nos Estados Unidos, responde pela maior parte da economia.",
+"up": "Economia aquecida, com menos pressa para cortar juros.",
+"dn": "Sinal de freio na atividade.",
+"q": "Exportadores e investidores em empresas globais.",
+"b": "consumo EUA vendas"
+},
+{
+"re": "Renda pessoal",
+"n": "Renda pessoal nos EUA",
+"o": "Soma do que as famílias americanas receberam no mês.",
+"i": "Renda sustenta o consumo dos meses seguintes.",
+"up": "Consumo tende a seguir firme.",
+"dn": "Consumo pode esfriar.",
+"q": "Leitura de contexto.",
+"b": "renda consumo EUA"
+},
+{
+"re": "Confiança",
+"n": "Confiança do consumidor",
+"o": "Pesquisa que mede como as famílias veem emprego, renda e economia.",
+"i": "Antecipa a disposição de gastar.",
+"up": "Consumidor mais disposto a comprar.",
+"dn": "Consumidor cauteloso.",
+"q": "Varejo e investidores em consumo.",
+"b": "confiança do consumidor"
+},
+{
+"re": "PMI|Fed de Richmond|Produção industrial",
+"n": "Atividade das empresas",
+"o": "Pesquisa com empresas sobre pedidos, produção e emprego. No PMI, acima de 50 indica expansão. Nos índices regionais do Fed, a linha divisória é zero.",
+"i": "Sai antes dos dados oficiais e mostra a virada do ciclo mais cedo.",
+"up": "Atividade melhora. Bom para commodities e exportadores.",
+"dn": "Atividade perde força.",
+"q": "Indústria, exportadores e fornecedores da cadeia de metais.",
+"b": "PMI indústria serviços"
+},
+{
+"re": "casas|construção|Alvarás|Início de",
+"n": "Mercado imobiliário no exterior",
+"o": "Mostra vendas de casas ou início de obras.",
+"i": "Imóveis reagem rápido aos juros e puxam madeira, aço, móveis e crédito.",
+"up": "Setor resiste aos juros.",
+"dn": "Juros altos estão pesando.",
+"q": "Exportadores de madeira, móveis e revestimentos.",
+"b": "imóveis EUA vendas de casas"
+},
+{
+"re": "Estoques de petróleo",
+"n": "Estoques de petróleo dos EUA",
+"o": "Variação semanal dos estoques americanos, em milhões de barris (M).",
+"i": "Mexe com o preço do barril no mesmo dia.",
+"up": "Estoque maior tende a derrubar o preço.",
+"dn": "Estoque menor tende a sustentar o preço.",
+"q": "Transportadoras, postos e indústrias de plástico.",
+"b": "petróleo estoques Brent"
+},
+{
+"re": "Estoques de gás",
+"n": "Estoques de gás dos EUA",
+"o": "Variação semanal do gás armazenado, em bilhões de pés cúbicos (B).",
+"i": "Influencia o preço internacional da energia e de fertilizantes.",
+"up": "Preço tende a ceder.",
+"dn": "Preço tende a subir.",
+"q": "Indústria química e produtores que compram fertilizante.",
+"b": "gás natural preço"
+},
+{
+"re": "Balança comercial",
+"n": "Balança comercial",
+"o": "Diferença entre exportações e importações do país.",
+"i": "Mostra a demanda externa e influencia a moeda.",
+"up": "Mais saldo sustenta a moeda local.",
+"dn": "Menos saldo enfraquece a moeda local.",
+"q": "Clientes de comércio exterior.",
+"b": "balança comercial"
+},
+{
+"re": "Feriado",
+"n": "Feriado no exterior",
+"o": "Mercados fechados ou com horário reduzido no país ou região indicada.",
+"i": "Com menos participantes, a liquidez cai e os preços podem oscilar mais.",
+"up": "",
+"dn": "",
+"q": "Quem precisa fechar câmbio ou enviar ordem para o exterior: antecipe.",
+"b": "feriado bolsa funcionamento"
+},
+{
+"re": "proventos",
+"n": "Pagamento de proventos",
+"o": "Empresas da bolsa depositam dividendos ou juros sobre capital próprio na conta de quem tinha a ação na data-com.",
+"i": "É dinheiro novo na conta do investidor.",
+"up": "",
+"dn": "",
+"q": "Investidores PF e holdings: converse sobre reinvestimento.",
+"b": "dividendos pagamento"
+},
+{
+"re": "resultado",
+"n": "Divulgação de resultado",
+"o": "A empresa publica receita, lucro, dívida e perspectivas do trimestre.",
+"i": "Além do lucro, o mercado reage às projeções e ao que a direção diz na teleconferência.",
+"up": "",
+"dn": "",
+"q": "Investidores e fornecedores da empresa.",
+"b": "resultado trimestre"
+}
+]

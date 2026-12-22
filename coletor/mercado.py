@@ -9,6 +9,8 @@ FX={"BRL=X":("Dólar","R$"),"EURBRL=X":("Euro","R$"),"GBPBRL=X":("Libra","R$"),"
 EUA="NVDA AAPL MSFT GOOGL AMZN META AVGO TSLA BRK-B LLY JPM WMT V ORCL MA XOM NFLX JNJ COST PLTR ABBV BAC AMD HD PG GE".split()
 CHI="0700.HK 9988.HK 601398.SS 601288.SS 601939.SS 601988.SS 600519.SS 0941.HK 601857.SS 0883.HK 300750.SZ 1211.HK PDD 3690.HK 1810.HK 2318.HK 600036.SS 601628.SS 9999.HK 688981.SS 1088.HK 600900.SS JD".split()
 NOMES={"0700.HK":"Tencent","9988.HK":"Alibaba","601398.SS":"ICBC","601288.SS":"Agricultural Bank","601939.SS":"China Construction Bank","601988.SS":"Bank of China","600519.SS":"Kweichow Moutai","0941.HK":"China Mobile","601857.SS":"PetroChina","0883.HK":"CNOOC","300750.SZ":"CATL","1211.HK":"BYD","PDD":"PDD (Temu)","3690.HK":"Meituan","1810.HK":"Xiaomi","2318.HK":"Ping An","600036.SS":"China Merchants Bank","601628.SS":"China Life","9999.HK":"NetEase","688981.SS":"SMIC","1088.HK":"China Shenhua","600900.SS":"China Yangtze Power","JD":"JD.com"}
+FUT={"ES=F":("S&P 500 futuro","pontos"),"NQ=F":("Nasdaq futuro","pontos")}
+TNX={"^TNX":("Juro dos EUA em 10 anos","% ao ano")}
 def serie(df,t,campo="Close"):
     try: s=df[campo][t].dropna()
     except KeyError: return pd.Series(dtype=float)
@@ -29,8 +31,8 @@ def resumo(df,t,hist=True):
     return r
 def baixa(ts): return yf.download(list(ts),period="2y",interval="1d",progress=False,threads=4,auto_adjust=False)
 def painel():
-    df=baixa([*IND,*COM,*FX]); f=lambda M,*n:[dict(resumo(df,t),**dict(zip(n,M[t]))) for t in M if resumo(df,t)]
-    return dict(indices=f(IND,"n","l","g"),commodities=f(COM,"n","un"),cambio=f(FX,"n","un"))
+    df=baixa([*IND,*COM,*FX,*FUT,*TNX]); f=lambda M,*n:[dict(resumo(df,t),**dict(zip(n,M[t]))) for t in M if resumo(df,t)]
+    return dict(indices=f(IND,"n","l","g"),commodities=f(COM,"n","un"),cambio=f(FX,"n","un"),futuros=f(FUT,"n","un"),juroseua=f(TNX,"n","un"))
 def cripto():
     j=pega("https://api.coingecko.com/api/v3/coins/markets?vs_currency=brl&order=market_cap_desc&per_page=20&price_change_percentage=24h,30d,1y").json()
     est={"usdt","usdc","dai","usde","usds","busd","fdusd","steth","wbtc","wsteth","weth","wbeth","usd1","susde","pyusd","weeth","cbbtc"}; o=[]
