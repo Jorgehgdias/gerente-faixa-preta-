@@ -1,0 +1,245 @@
+{
+ "abre": "Sexta-feira, 25/12. O último pregão foi positivo no Brasil (+0,63%), com dólar a R$ 5,68 e S&P 500 em +0,71%. A agenda de hoje tem 4 eventos no radar.",
+ "ref": "2026-12-23",
+ "inv": [
+  [
+   "Bolsa brasileira",
+   "O Ibovespa subiu 0,63% e fechou em 166.987 pontos no pregão de 23/12. No ano acumula +3,64%. Entre as 30 maiores empresas, destaque de alta para Embraer (+3,42%) e Axia (Eletrobras) (+1,53%); na ponta de baixo, Cemig (-1,54%) e Banco do Brasil (-0,41%)."
+  ],
+  [
+   "Bolsas globais",
+   "Em Nova York, o S&P 500 subiu 0,71%, o Nasdaq subiu 0,63% e o Dow Jones subiu 0,86%. Na Ásia e na Europa, os números mais recentes: Xangai Composto -0,73%, Hang Seng +0,46%, Nikkei 225 -0,61%, Euro Stoxx 50 +0,25%."
+  ],
+  [
+   "Câmbio",
+   "O dólar PTAX, taxa oficial do Banco Central, subiu 0,37% em 24/12, a R$ 5,6779, e o euro está em R$ 6,020. No mês, o dólar acumula +2,30%; no ano, +3,19%."
+  ],
+  [
+   "Commodities",
+   "Petróleo Brent +0,17% (US$ 90,80); Minério de ferro -0,09% (US$ 88,81); Soja -0,45% (US¢ 1.279,00); Café arábica -0,78% (US¢ 293,15); Ouro +0,78% (US$ 3.646,70). O movimento mais forte foi o de café arábica."
+  ],
+  [
+   "Juros e inflação",
+   "A meta da Selic está em 13,75% ao ano e o CDI em 13,65%. O CDI rende 0,87% no mês e 13,75% no ano até aqui. O IPCA de 12 meses é de 4,82%, o que deixa um juro real perto de 8,4% ao ano. A próxima decisão do Copom sai em 27/01/2027, daqui a 33 dias."
+  ],
+  [
+   "O que o mercado projeta",
+   "No Focus de 18/12, a mediana para o IPCA é 5,20% em 2026 e 5,38% em 2027 (era 5,32% há uma semana). Para a Selic, 12,75% no fim de 2027. Para o PIB de 2027, 0,60%."
+  ]
+ ],
+ "fin": [
+  [
+   "Bancos na bolsa",
+   "BTG Pactual +1,18%, Bradesco +1,14%, Itaú +0,95%, Santander +0,07%, Inter -0,09%, Nubank -0,32%, Banco do Brasil -0,41%. No mês, o melhor desempenho é de Nubank (+2,05%)."
+  ]
+ ],
+ "emp": [
+  [
+   "Setores na bolsa neste mês",
+   "Melhor desempenho: Telecomunicações (-0,7%), Transporte e infraestrutura (-0,8%), Alimentos e bebidas (-4,7%). Pior desempenho: Financeiro (-9,9%), Mineração e siderurgia (-8,3%), Varejo (-7,9%). A conta é a média das 50 maiores empresas da B3 em cada setor."
+  ]
+ ],
+ "ganchos": [
+  {
+   "t": "LCI e LCA: últimos dias de isenção",
+   "fato": "Papéis emitidos e pagos até 31/12/2026 seguem isentos de IR até o vencimento. Os emitidos a partir de 01/01/2027 pagam 5% sobre o rendimento.",
+   "quem": "Clientes PF com CDB vencendo ou dinheiro em conta",
+   "p": "Você tem algum recurso que pode ficar aplicado e ainda aproveitar a isenção deste ano?",
+   "sol": "LCI e LCA dentro do perfil e do prazo do cliente"
+  },
+  {
+   "t": "Juro alto muda a conversa do caixa",
+   "fato": "O CDI está em 13,65% ao ano: R$ 100 mil parados deixam de render perto de R$ 1.072 brutos por mês.",
+   "quem": "Empresas com sobra de caixa e clientes PF com saldo em conta",
+   "p": "Quanto do seu caixa fica parado entre receber do cliente e pagar o fornecedor?",
+   "sol": "CDB de liquidez diária, aplicação automática e gestão de caixa"
+  },
+  {
+   "t": "Reforma tributária",
+   "fato": "Por acordo homologado no STF em 21/12/2026, a cobrança da CBS passou para 1º de março de 2027.",
+   "quem": "Toda empresa, com atenção a serviços e a quem vende para outras empresas",
+   "p": "O seu contador já simulou o efeito do novo imposto no seu preço e no seu capital de giro?",
+   "sol": "Capital de giro, conta de recebimento integrada e antecipação"
+  }
+ ],
+ "dest": {
+  "geral": [
+   {
+    "t": "Bolsas dos EUA fecham em alta após extensão da trégua comercial entre EUA e China",
+    "f": "InfoMoney",
+    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVDZHOXFab0FtYkxGcU1LVi1ZUTRJb3QxX01GaV9jSjZyQm02SWFhdmZKN0F3OUgzQzBsQndsQlVVd2Z6ZWQwbmwzd0RLN004MlRDVWpWUDI0TlBxLVdYNlkxLTZhcDI5STJHcmpVZ1FZZUtTRmtEUEFHZGczeUZQV3lJRWlzRERSQzF1ZkRLMHlpaDZBck1zQ21CUWNEZmZzck1kU1hrR0Izd3FmM3hTQ3ZUNVY1cVhxVmhJSdIBwgFBVV95cUxOdlU3YXJpZnl6NXZKcS1HWGIwdWxSWDR6U2E0bUNwS3lOb1RnWUJIOGhZb1J6Qy0zQTh0cnF6MktwVlE0ZjQzY1kyM0hscVRWNDFwT1pubHd0V05DaVdmeFVRUEoza296S1B4blgxUk1fc0I4aEU5RTFXTUVkRGJnTGpJZkw0dWFEMFQ1LVhRcnJ5cjhUOXJiUjRjX29PRXZXaWdWWnl4a2Fnb1lBNF9LTEpIUHdBRnRsLWp2aXB0M3Nydw?oc=5",
+    "d": "2026-12-24T15:19-03:00",
+    "n": 8
+   },
+   {
+    "t": "Com inflação em 3,8% e juros no radar, Wall Street fecha em alta e brent para nos US$ 90,80",
+    "f": "Gazeta do Povo",
+    "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPakNqTWE4b3F1cFRDYzRDdTN3ejZoSU9xdUR0U0txNHFBV2M1QXYybTFQcGxiSFhLWjhIX2tJdlJjaU85ZE02UFFfRmxGZm1XZGdSRkFCTUplMVZLbGIzV0g5Vy1hMm5CbHFmck9FTWxmUXJpbG8xSV9LcGJQbjBYQ2RhRk14anhDRjMyakhWNC16Y3VmdHFFTUJCdGhyM21WN0ctX09WZjB3MXRqMFZwUVU0eHN5R2JxUHcwdmFNN2xRalV4cWJV?oc=5",
+    "d": "2026-12-24T16:31-03:00",
+    "n": 2
+   },
+   {
+    "t": "Ibovespa abre em alta de 0,63%, aos 166.987 pontos, nesta sexta-feira (25/12)",
+    "f": "Jovem Pan",
+    "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsTjJ2aHVYc01EZFJYbEEyT0xqOUN4cEVKUkRieWZUU0toYVBSMFZyTXdsenNGNnNQcW9fWUlxdnBKeVBla2g3M0VWckhmRF9BOXlRYi1fczE0cDdDT1FRUTlGS2NXLTlEeWc?oc=5",
+    "d": "2026-12-25T10:17-03:00",
+    "n": 1
+   },
+   {
+    "t": "Brasil recebe US$ 87,5 bilhões em investimentos estrangeiros diretos",
+    "f": "Tribuna do Paraná",
+    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV250OGp4bHFGOGZrYXR2Sl8ySi1wMTgya1BaaXZkQjdSamZJU1FxMW5sdWM2bUNfTWMtX2ZmaExOS3FZWXpubjgwdmxMOTVQeGxOME1fQkFLbElEOHJYVnM4aFZld2tsdkxYQ3VpRVVZbUY5LXdETlJXZzgzcmRXVTctd3poN2R0c2k1eGM4UHRIVldpSng4RWQ5TGxSbWJOWWZuS1VraWQ4N3RjdUljRU15TU7SAboBQVVfeXFMTkY0Y3B4RTFubFhnWUNjYS0yZER0ZXZUX000Vnh1azJZU2tybWJRSDM1d0Y4X3NqNXdwYU5wdzhzbV9BX1NveHViSTFqdVcwVkNCaWhOQXpiemxLa0dBR3N3SGZqbWpzRXRaN1FQVGxxVWp2Q0M3bHF1V0FXN3FoYk56cWtsd1BhNXk4TUZSb2ppUVdvLUp4SkduNzN1UGQ4Q0xnZEZ6QnlnT05wbzJLWVhvdmVWeGk5cnVn?oc=5",
+    "d": "2026-12-25T10:07-03:00",
+    "n": 1
+   },
+   {
+    "t": "Farmacêutica mineira Hipolabor vai investir R$ 180 milhões em 2027",
+    "f": "O Tempo",
+    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYjAxY09jRWc3R2tJbkVqdWZaMlpoQW50dnpSVk9VR216enZvQ3ZWSWFRdnlBR2V6Q0VEZmlkMGdWdTdJb24zSEtxTnRVU1FEaEdVbU9NSWRCdHNrVE5vWmpYR3EwODZ3R3I1SGlFcEJocnRJMXVmc1AzSGRvbGtFaFF5Smp0aGxYSGdDWF9hS2cwV0NURmo4LW9ZVFZNQXRzd0R1b3lrdWF0cXVmTG5tNw?oc=5",
+    "d": "2026-12-25T10:00-03:00",
+    "n": 1
+   },
+   {
+    "t": "Trabuco herdará R$ 2,8 trilhões em gastos primários, com apenas 10,6% passíveis de remanejamento",
+    "f": "Times Brasil | CNBC",
+    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM0xId1VLOU9zRm5iLTY3eVE0MVJ6TFZyaEd3c0x2RG9zVVVjb0FPM3NWbWNyZk1zaGhHbmxuY1M0bkd1LWdOVDNsR29MTkt6NDNBM1pZRUZpS0s2ZmdDMmZCTjgxblN6dG5jbkd5c0lRYWdIVzktRUZTeDZJclByYVJwaFRhM0VGQnRvWjFYM2VJZU4wcnU1bGo3VDM0czRk?oc=5",
+    "d": "2026-12-25T09:59-03:00",
+    "n": 1
+   },
+   {
+    "t": "Brasil é o 5º país que mais recebeu capital do exterior",
+    "f": "Gazeta do Povo",
+    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTlZwdFZmMFhUTXZLTjJ6ZEhfc2hSLWdTbVZxazRGczdsLUl0dU52aC1TUy1tRUZQTnZfVUdVdHRLeDJSUEhBMjV6b2xGSHZEWFFXYUxBSlRLajM4TnBfOEQ3ZHFRWjdvc3dubE16Y3pJaVVqcmE4QVhBRmliblVENGFITUtucTV5R1o3MDZ2VmtaRXBieUZUcldieEd0RnhmMUUw?oc=5",
+    "d": "2026-12-25T09:26-03:00",
+    "n": 1
+   },
+   {
+    "t": "Dólar hoje: siga ao vivo o valor da cotação",
+    "f": "GZH",
+    "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbUZ3czg5dUpfQkh3di1kVWtUNzNBY0hDalBDLVpWWFZUUThlRTlXTUpia1VVRDhERVphSFJYUVVkMHdhUGJwZ0FQVUNueHpJNFF4MzIybHI0aTh4a0NOemRLWkJGZDZqN3ZzZk9RcHlzd2NRUE1tTFJQME1wTHo3c0huMEpnSTI4TUg3Q1R4cEpzWkZLLUdCakllbEN6dE5Xa2hKWnV0VjVTRXhkVV9sS0VwSWQ4UWpxWGxyRmhIdHJvQ0RtMnc?oc=5",
+    "d": "2026-12-25T09:02-03:00",
+    "n": 1
+   }
+  ],
+  "inv": [
+   {
+    "t": "Bolsas dos EUA fecham em alta após extensão da trégua comercial entre EUA e China",
+    "f": "InfoMoney",
+    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVDZHOXFab0FtYkxGcU1LVi1ZUTRJb3QxX01GaV9jSjZyQm02SWFhdmZKN0F3OUgzQzBsQndsQlVVd2Z6ZWQwbmwzd0RLN004MlRDVWpWUDI0TlBxLVdYNlkxLTZhcDI5STJHcmpVZ1FZZUtTRmtEUEFHZGczeUZQV3lJRWlzRERSQzF1ZkRLMHlpaDZBck1zQ21CUWNEZmZzck1kU1hrR0Izd3FmM3hTQ3ZUNVY1cVhxVmhJSdIBwgFBVV95cUxOdlU3YXJpZnl6NXZKcS1HWGIwdWxSWDR6U2E0bUNwS3lOb1RnWUJIOGhZb1J6Qy0zQTh0cnF6MktwVlE0ZjQzY1kyM0hscVRWNDFwT1pubHd0V05DaVdmeFVRUEoza296S1B4blgxUk1fc0I4aEU5RTFXTUVkRGJnTGpJZkw0dWFEMFQ1LVhRcnJ5cjhUOXJiUjRjX29PRXZXaWdWWnl4a2Fnb1lBNF9LTEpIUHdBRnRsLWp2aXB0M3Nydw?oc=5",
+    "d": "2026-12-24T15:19-03:00",
+    "n": 4
+   },
+   {
+    "t": "Com inflação em 3,8% e juros no radar, Wall Street fecha em alta e brent para nos US$ 90,80",
+    "f": "Gazeta do Povo",
+    "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPakNqTWE4b3F1cFRDYzRDdTN3ejZoSU9xdUR0U0txNHFBV2M1QXYybTFQcGxiSFhLWjhIX2tJdlJjaU85ZE02UFFfRmxGZm1XZGdSRkFCTUplMVZLbGIzV0g5Vy1hMm5CbHFmck9FTWxmUXJpbG8xSV9LcGJQbjBYQ2RhRk14anhDRjMyakhWNC16Y3VmdHFFTUJCdGhyM21WN0ctX09WZjB3MXRqMFZwUVU0eHN5R2JxUHcwdmFNN2xRalV4cWJV?oc=5",
+    "d": "2026-12-24T16:31-03:00",
+    "n": 2
+   },
+   {
+    "t": "Ibovespa abre em alta de 0,63%, aos 166.987 pontos, nesta sexta-feira (25/12)",
+    "f": "Jovem Pan",
+    "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsTjJ2aHVYc01EZFJYbEEyT0xqOUN4cEVKUkRieWZUU0toYVBSMFZyTXdsenNGNnNQcW9fWUlxdnBKeVBla2g3M0VWckhmRF9BOXlRYi1fczE0cDdDT1FRUTlGS2NXLTlEeWc?oc=5",
+    "d": "2026-12-25T10:17-03:00",
+    "n": 1
+   },
+   {
+    "t": "Ibovespa paga R$ 130,2 bi em proventos; Petrobras lidera com R$ 50,4 bi",
+    "f": "www.ativovirtual.com.br",
+    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOXNlckxuVE9fLVdnMEUxeVFCT3dCX09fb3lOQl9waElya0NhUkNUY2pQWUdZX3BuMmQ5cVBZNzJ6UjRpbUdtZ1Zzb1Q1bmFXa2lQckE2aV9kTVFuckNCUFE2eHkwZ1dmeXQzYVRDUkZNOGpnUHI4Nmg5VmZQc1lpYm9QelRlU1p5RXhxVG02Z2t0SldCSHpsY2xZdWQ4RFN2bUJBU0taR3ltYjlPcjY4dEtDOA?oc=5",
+    "d": "2026-12-25T08:17-03:00",
+    "n": 1
+   },
+   {
+    "t": "Empresas do Ibovespa pagaram R$ 130 bilhões em dividendos em 2026; veja ranking",
+    "f": "Money Times",
+    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb2VFSjhCQ2hacHpWVHpwMFBzTXI0Y01vd1ZZazEyTWJKbzl0Y05xLUNaVGtPLVFFUlJfa2Q3WnRaMENLRHlhNWdtOWpkcVA0QmJxVkxOQkxFQk9TUi0wSllCci14aG1lMGRTNnN5R3AydV8wMXlDTndSQVk5UVRBUlU5R1RwOVRKOEJjOXZvdXk1NmpOZTRNbUlfNUhEZktQU01wSFA4Qmp4dFdE?oc=5",
+    "d": "2026-12-25T08:00-03:00",
+    "n": 1
+   }
+  ],
+  "emp": [
+   {
+    "t": "Farmacêutica mineira Hipolabor vai investir R$ 180 milhões em 2027",
+    "f": "O Tempo",
+    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYjAxY09jRWc3R2tJbkVqdWZaMlpoQW50dnpSVk9VR216enZvQ3ZWSWFRdnlBR2V6Q0VEZmlkMGdWdTdJb24zSEtxTnRVU1FEaEdVbU9NSWRCdHNrVE5vWmpYR3EwODZ3R3I1SGlFcEJocnRJMXVmc1AzSGRvbGtFaFF5Smp0aGxYSGdDWF9hS2cwV0NURmo4LW9ZVFZNQXRzd0R1b3lrdWF0cXVmTG5tNw?oc=5",
+    "d": "2026-12-25T10:00-03:00",
+    "n": 1
+   },
+   {
+    "t": "Robô humanoide doméstico de US$ 50 mil da Amazon é desajeitado, mas carismático",
+    "f": "Bloomberg Línea Brasil",
+    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMWpQY0dmelUtSkZLUGltcThhdVdLd3ljZkJWZXJtbGEzcTZnQ3ktc1pEWnN1b0tsRUdDMkJtaDliMXVoRE84aE9uNmUtZ0VBUkY5d3A5amM0bjZ5dTJHSnNVNUZwUHR0cG9TRnB2MExnRFctaGNfWVRmUHYzWUlmTE1hOWRKMFBjUzNvdmNhcEdpcmpEOXNwWGFSUmFNcUNGb04tU2tZOEhRUm9zeWRkak9tVnRaVGZp0gHMAUFVX3lxTFA1N05Dd2NGWTB1enp6aFRJRngtTnB2QmItSi01LVBxeDJEZWNUV21GdXBKbnNNUm40SXdrdGY5TUhPellkYjUyZl9FYk13aVoyZHF3QUJONmo5bTR6bUljSnkwRHRfMUZabkU0ald3WkhhdE5fRDFqSDRZVk5xc205THVXME1EWWRfVUlnSEFzdmQ2OWVwMnR3MW9BbkJtTWtGbFdITkZiYTVnX2hlYkxQODFfYm5UMmRjM3Q2UXVKRUxaYTNCRkFyNlhzSQ?oc=5",
+    "d": "2026-12-25T07:58-03:00",
+    "n": 1
+   },
+   {
+    "t": "Parque que superou Disney no interior de SP fatura R$ 260 milhões e fará maior expansão da história",
+    "f": "Exame",
+    "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQXVuMGhWVGpOckF5SDRHZy1lYkplMlpLQUNSenZNYU8taHo4YVFLVEM5YnJoMWVadEV5VXNkMHc1Z05lYS1EOFdDSm94WnVOekJCaG5yRGxxbklfa0FnT0FXVWtSQVVXbVpldVRVMTV4dk1IcFpxNjItNEY2UkFBcG5PdWJoS2pyU3ZjSEhvUnZlMmNDOWM3OVlkd1VBbmhRczlNMWVwd1JRR293R0NiX2ozMlg4YWk1ZUdxcWMtX1U2bHZjbWJF?oc=5",
+    "d": "2026-12-25T06:07-03:00",
+    "n": 1
+   },
+   {
+    "t": "De receita de boteco a negócio de R$ 14 milhões, licor de SC conquista o Brasil com 470 mil garrafas vendidas",
+    "f": "NSC Total",
+    "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLVpSSWVOSkZuZV9UTGJQOHY3SlBCejFta1lqZEZpQkRnNmRkVl9zdkZGd1JBSlFsN1hOYV9VSlU3dFRaclJiLU1rRno5SHBZdGVLY1RjaEhRd3JpTTN1ZlBDUVo5OURGbk10UjYtOTN5VmN3aUE2S3ZiOGZudjJXOUlkbXJPd0pFQktHX3p2Y0xINHhlazdOVzU5Ulh6ZzlSbGx6cXlVUVFwUEprZXdBSGpkVUZXWDBQT2RQMnRXVWxid0hnUVVpNU5oM2VlN2VZQzdXTUx2dEdMQW9z?oc=5",
+    "d": "2026-12-24T17:10-03:00",
+    "n": 1
+   },
+   {
+    "t": "SESI inaugura seu primeiro clube em Belo Horizonte",
+    "f": "FIEMG",
+    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSDY0SVNYXzE3c3VQQ251UC0xSlBCSkx3TW9Udmd5VnhoSTI2SXplTm1LdkJtSG81cDhPLUVDZHV5TnE0VlFXT1ItMkxnMjMtRXU0RTJZY2NJRTlmbjM5dk5fdHExMHRWeXdtSkVKVmQzTlpXYUM2OVowT2xMakN2ZTMzdG9hYi1ac2lIUWlDY0d1cWNz?oc=5",
+    "d": "2026-12-24T13:57-03:00",
+    "n": 1
+   }
+  ],
+  "fin": [
+   {
+    "t": "Neon Pagamentos tem dados de 471,8 mil chaves Pix expostos, informa Banco Central",
+    "f": "Paraíba Total",
+    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYlRSd2F4SHRSMlFsMjJtRk5JWUtBS2hsRlFjSGpyc1RfcTNLVm5NMzVjZkF6b0F4T3Rkc1d6M3BpMlNiMDlGSzdJVlBzeVpMV0JES1RmQjBCQzRuLXA3YURFdV9PenkzWXZRbHRiOXloOGlJcW03NGRBZE42dFhUd2FMbHlyZGFRQTBaVTVlSFB4QTl4bDVSODRFOWpCX3ppRldVbEdESEdkNkVFQ1NnQlA4RVdTbnBfTlB3?oc=5",
+    "d": "2026-12-24T10:45-03:00",
+    "n": 3
+   },
+   {
+    "t": "Santander lança oferta de permuta por ações do Santander Brasil",
+    "f": "Valor Econômico",
+    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNkpMY2g3YXNnV2JjYzE0aTRBcUlpcnVwZFc1aXVaYkJCZFBIUTFBS2hGcVY2NFA1MjlGTEtpR0QwUUU3S21QXzd1V3QzVnNDd1R1TXZmNE9vejNtanZEeDNDMjNxdEQ0NmdmdWduZ3Z1SnQ5WEt2YnB6NWFXa1hmc2w5eTY1SEVYRXpROWtaRXpNZGxIdWFmX1ZGWjZqN0FXYmRfZzlZWmJ0bHZXeTN6U0VlZkMtdXZuemfSAcgBQVVfeXFMT3lkUmtyUGNlNjJBZjlWaFlER0tZV3FxQWc3S0pYWnZNVDg1NlhxQVA0dm5qWHc0ckgwSjFoS1Q0S3ZWS1ZFQzBfYUdNX3ZvVGdGY0ZWRnZVQ0c1Zm5TMDZQOVRTYWp6eWhWTkEyLWVwV2MwbGNiQnhXd0RDTjY2NXJKcHN5MjFKYVVCLTZEYnI1eDY0U01vendjUkttS1FoVGRwbGtEcTE5SlhnajkyMUIwNVNjV29kaVFoWWRBT0QxV0FlSHkxRGc?oc=5",
+    "d": "2026-12-23T14:28-03:00",
+    "n": 2
+   },
+   {
+    "t": "Emma Stone explica motivo de mudança no nome artístico: \"Pequeno exagero\"",
+    "f": "O Tempo",
+    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMXo5TjJGa2hrWllrS0lBeGRyd2NSZmJyVTNuRlo3VXh5NGw0al9ITXRLeEN6SXFRQjh4VDJnTWJBQmtXLVlHM0N2MERPN1NySm92SjRMMXMyaFRJUU9vbGdFOUgwM20wUjgzY29GSVREY2c1cXVjTnNYZ0FZdENVRHFyN0RLV3FEeF9BSGtNRjNwRDJZaVlyM2tuN21WUUlORFVhdUF0SlZrZ3lTVHlZZGpGdjh3ZDI5azFjWVcwVQ?oc=5",
+    "d": "2026-12-23T11:11-03:00",
+    "n": 2
+   },
+   {
+    "t": "Equatorial aprova investimento de R$ 3,2 bi do Itaú em distribuição",
+    "f": "Poder360",
+    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRThWeFloM0t6VTlRcnNRbjlKaXUya3NLM3pQSDhSYm5kTzJPaEdvZFh4Vmx4NnVvaTJDWlQ3SEEzYTFrbFJvQldwSkptdkJSOXdCLXc5a05welBjdVlrLVFMeFNuMXk5LWU2OENnek83RFJaR2ZnTnJGNzJtLU52RmZsdzdMNkNlU3E2OG5fVGFyQnhCWFZXdHJaY0xRRVBjeTlpRy04enNfWU9DM0E?oc=5",
+    "d": "2026-12-25T09:48-03:00",
+    "n": 1
+   },
+   {
+    "t": "Bolsa brasileira deve depender mais do capital estrangeiro em 2027; entenda os riscos",
+    "f": "InfoMoney",
+    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZmdBZVMzZS1TdEljMU9kemNxWVlqT3VCNUhoN0dBbVJjRUZEWHU1bUJtSHVRRGpWck1NTk54c3pQci1vQzJhWDNaZ2pTM0hmMTJoNkh6SmdzNE9tVlZMNDM2Y2ZnUVFsOG1xTExRTUhRc2R6dTJqM256U2h6WjBncU8zNS1fQ2d0UTI1UmRlVm5nN0hrY0JlTzJNblF3RWFsakJjZE1KUzhsMUlGN1ZJZnlKS3BVaWUzRTZDa2ZrbHPSAcYBQVVfeXFMT1FCUGl2QktNeFhsNUNrdWYzNXZVdlZyekRtYnlJNlJWYmgtUzMtczNjNE84NzlYSkFBTGk3anhfdHB0eGJmWG5UVy01cnplVjJ0MzlFeTEzTThCSlVLREtiUmc5RzlQdGpoOVlmdVBnWmcwTktIQW9zOXJYQ2p1TEFsMHV4aGllYW82QUZFUnB2cmVSZkZUWHVrZ2N5X1FGVnlObXZEQXBJY3V6SHh6S2Y4aUFDYlF5Q1RGTG1zT1NGYXhmcW5R?oc=5",
+    "d": "2026-12-25T07:00-03:00",
+    "n": 1
+   },
+   {
+    "t": "Pix fora do ar? Usuários relatam instabilidade nas transferências pelo PicPay",
+    "f": "GZH",
+    "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQ3lPUDlUVVRIa0RNcGo0dVdZR0xRRm9NRWxtVkc2Vll2MDdMeE5fY1Zud21tcmp6Tk91OU9oS1ZvbUhJNzRCdkI0U2wxeThDaXQyMUNvZGtlTC1JZ2t5cWxER29rZnplbzBTRTZiY1JsRm1HOTdZTzFIaFB6RGVwQ2dtc18zYjJxSEl4dkR2VllJd3lhVVVSX3BVbnc0b0Zmd19nVE52NElzd1YwWHVHaEFtaTBLbk5oSG14TUg0REMxdUpuVXI3Wm01bzhMOEhmaG80REdGN1lJWDNaQUtpNEVOYmMzNThMc1o0M2NYVzJRNW8?oc=5",
+    "d": "2026-12-25T03:08-03:00",
+    "n": 1
+   }
+  ]
+ },
+ "dia": "2026-12-25",
+ "atualizado": "2026-12-25T10:32-03:00"
+}
