@@ -1,0 +1,182 @@
+[
+{
+"c": "Visita",
+"t": "Prepare uma visita em 5 minutos",
+"p": "Peça um roteiro com contexto do setor e perguntas, em vez de um discurso pronto.",
+"x": "Sou gerente de contas PJ. Vou visitar uma empresa do setor [setor], de porte [pequeno/médio], na região [estado]. Liste 5 desafios comuns desse setor hoje, 6 perguntas abertas sobre caixa, crescimento e risco, e 3 sinais de oportunidade para eu observar."
+},
+{
+"c": "Visita",
+"t": "Treine a conversa antes de ir",
+"p": "A IA pode fazer o papel do cliente e depois dar retorno.",
+"x": "Faça o papel de um dono de [tipo de empresa] cético com bancos. Eu serei o gerente. Responda uma fala por vez, com objeções realistas. Depois de 8 trocas, pare e avalie minha escuta, minhas perguntas e meu fechamento."
+},
+{
+"c": "Visita",
+"t": "Transforme anotações em ata",
+"p": "Escreva os tópicos soltos, sem nomes nem valores, e receba um resumo limpo.",
+"x": "Organize estas anotações de reunião em: contexto, necessidades, combinados, responsáveis e próximos passos com data. Não invente nada que não esteja no texto: [cole as anotações sem dados pessoais]"
+},
+{
+"c": "Visita",
+"t": "Estude o setor do cliente",
+"p": "Peça a lógica do negócio antes dos números.",
+"x": "Explique como ganha dinheiro uma empresa de [setor]: principais custos, prazo médio para receber e pagar, sazonalidade e o que costuma levar à falta de caixa. Termine com 3 perguntas que mostrem que eu entendo do assunto."
+},
+{
+"c": "Carteira",
+"t": "Defina para quem ligar primeiro",
+"p": "Descreva os critérios e deixe a IA montar a régua. Os nomes ficam no sistema do banco.",
+"x": "Crie uma régua de prioridade de contatos para carteira PJ usando: dias sem contato, vencimento de limite, uso do limite, queda de faturamento e potencial de cruzamento. Dê pesos, explique o motivo e mostre um exemplo fictício."
+},
+{
+"c": "Carteira",
+"t": "Monte uma cadência de contato",
+"p": "Cadência evita o sumiço depois da primeira visita.",
+"x": "Monte uma cadência de 30 dias para reaproximar clientes PJ sem contato há 6 meses. Inclua canal, objetivo e um modelo curto de mensagem para cada toque, sem pressão de venda."
+},
+{
+"c": "Carteira",
+"t": "Prospecte pela cadeia",
+"p": "Fornecedores e compradores dos seus clientes são indicação natural.",
+"x": "Para uma empresa de [setor], desenhe a cadeia de fornecedores e compradores típicos. Indique 8 perfis de empresa para prospectar e o gancho de abordagem de cada um."
+},
+{
+"c": "Crédito",
+"t": "Explique crédito sem jargão",
+"p": "Boa explicação reduz objeção e reclamação.",
+"x": "Explique para um pequeno empresário a diferença entre capital de giro, antecipação de recebíveis e financiamento de máquina. Use linguagem simples, um exemplo de cada e quando não usar."
+},
+{
+"c": "Crédito",
+"t": "Leia um balanço público com método",
+"p": "Use só demonstrações publicadas por empresas abertas.",
+"x": "Com base neste demonstrativo publicado, calcule liquidez corrente, dívida líquida sobre EBITDA e margem líquida. Mostre a conta, diga o que falta e escreva 3 perguntas para a empresa: [cole o texto público]"
+},
+{
+"c": "Crédito",
+"t": "Simule o ciclo de caixa",
+"p": "Peça a fórmula e confira o resultado na calculadora.",
+"x": "Uma empresa fictícia recebe em 45 dias, paga em 30 e mantém 20 dias de estoque, com custo mensal de R$ 300 mil. Calcule o ciclo financeiro e a necessidade de caixa, passo a passo, e mostre o efeito de receber 10 dias antes."
+},
+{
+"c": "Investimentos",
+"t": "Compare produtos pelo líquido",
+"p": "Peça a conta aberta e confira as alíquotas vigentes.",
+"x": "Monte uma tabela comparando um CDB a [x]% do CDI e uma LCI a [y]% do CDI, por [n] meses, com o imposto de cada um que eu informar: [alíquotas]. Mostre a fórmula e o rendimento líquido."
+},
+{
+"c": "Investimentos",
+"t": "Explique risco com analogia",
+"p": "Analogias ajudam o cliente a lembrar.",
+"x": "Explique marcação a mercado para uma pessoa de 60 anos que nunca investiu, com uma analogia do dia a dia, em até 6 frases, sem prometer ganho."
+},
+{
+"c": "Investimentos",
+"t": "Antecipe perguntas difíceis",
+"p": "Chegue com a resposta pensada.",
+"x": "Liste as 10 perguntas mais difíceis que um investidor conservador faria num dia de queda da bolsa e um roteiro de resposta honesta para cada uma, sem recomendar produto."
+},
+{
+"c": "Comunicação",
+"t": "Escreva mensagens que são respondidas",
+"p": "Peça três versões e escolha a que soa como você.",
+"x": "Escreva 3 versões de uma mensagem de WhatsApp para um cliente PJ sobre [assunto do dia]. Até 50 palavras, tom próximo e profissional, com uma pergunta no fim e sem parecer propaganda."
+},
+{
+"c": "Comunicação",
+"t": "Encurte e-mails longos",
+"p": "Menos texto, mais resposta.",
+"x": "Reescreva este e-mail com metade do tamanho. Comece pelo pedido, dê o motivo em uma frase e termine com prazo claro. Mantenha a cordialidade: [texto sem dados pessoais]"
+},
+{
+"c": "Comunicação",
+"t": "Dê uma notícia difícil",
+"p": "Clareza e respeito cabem na mesma mensagem.",
+"x": "Ajude-me a comunicar a um cliente que a proposta não foi aprovada. Seja direto e respeitoso, não prometa revisão, explique que posso orientar os próximos passos e sugira uma conversa."
+},
+{
+"c": "Comunicação",
+"t": "Adapte a mesma ideia a três públicos",
+"p": "Sócio, financeiro e contador escutam coisas diferentes.",
+"x": "Explique a vantagem de [solução] para três pessoas: o dono da empresa, o gerente financeiro e o contador. Duas frases para cada, com o que mais importa para cada um."
+},
+{
+"c": "Estudo",
+"t": "Aprenda um tema em 15 minutos",
+"p": "Peça para ser testado, não só para ler.",
+"x": "Ensine-me [tema, por exemplo hedge cambial] em 3 níveis: básico, intermediário e aplicado ao gerente PJ. Depois faça 5 perguntas, uma por vez, e corrija minhas respostas."
+},
+{
+"c": "Estudo",
+"t": "Estude para certificações",
+"p": "Use como tutor e confira no material oficial.",
+"x": "Seja meu tutor para a certificação [nome]. Faça uma questão por vez no estilo da prova sobre [tema], espere minha resposta e explique o erro. Se não tiver certeza da regra atual, avise."
+},
+{
+"c": "Estudo",
+"t": "Resuma um relatório público",
+"p": "Peça a página de cada afirmação.",
+"x": "Resuma este relatório em 7 pontos para um gerente de contas. Para cada ponto indique a página e diga o que muda para empresas. Separe fato de opinião."
+},
+{
+"c": "Estudo",
+"t": "Questione a própria IA",
+"p": "Uma segunda pergunta revela erros da primeira resposta.",
+"x": "Revise a sua resposta anterior como um auditor. O que pode estar errado, desatualizado ou sem fonte? Diga o que eu devo confirmar e onde."
+},
+{
+"c": "Organização",
+"t": "Planeje o dia por energia",
+"p": "Tarefa difícil no melhor horário.",
+"x": "Tenho estas tarefas hoje: [lista]. Trabalho das 9h às 18h, com reunião às [horários]. Monte uma agenda com blocos, deixe prospecção de manhã, 30 minutos de folga e diga o que adiar."
+},
+{
+"c": "Organização",
+"t": "Quebre a meta em ações",
+"p": "Meta vira rotina quando tem número diário.",
+"x": "Minha meta do mês é [quantidade] de [produto]. Converto cerca de [x] em cada 10 conversas. Calcule quantas conversas por dia útil preciso, com margem de 20%, e sugira de onde elas podem vir."
+},
+{
+"c": "Organização",
+"t": "Crie modelos que você reaproveita",
+"p": "Uma hora hoje economiza várias no mês.",
+"x": "Crie um modelo de proposta de uma página com: situação atual, objetivo, solução, custo, prazo e próximos passos. Use campos entre colchetes para eu preencher."
+},
+{
+"c": "Organização",
+"t": "Limpe uma planilha",
+"p": "Peça a fórmula, não o preenchimento.",
+"x": "No Excel, tenho data na coluna A, segmento na B e valor na C. Escreva fórmulas para somar por segmento e por mês e explique onde colar cada uma. Use nomes de função em português."
+},
+{
+"c": "Liderança",
+"t": "Prepare a reunião da manhã",
+"p": "Dez minutos com foco valem mais que uma hora.",
+"x": "Monte uma reunião de 10 minutos para uma equipe de gerentes: 1 fato do mercado, 1 aprendizado de ontem, 1 foco de hoje e 1 compromisso por pessoa. Escreva minha fala de abertura em 4 frases."
+},
+{
+"c": "Liderança",
+"t": "Dê retorno que ajuda",
+"p": "Fato, efeito e combinado.",
+"x": "Ajude-me a dar retorno a um colega que atrasou entregas. Use a ordem fato, impacto, escuta e combinado. Escreva o roteiro com perguntas e sem rótulos."
+},
+{
+"c": "Liderança",
+"t": "Reconheça de forma específica",
+"p": "Elogio genérico passa. O específico fica.",
+"x": "Escreva 3 mensagens curtas de reconhecimento para alguém que [comportamento]. Diga o que a pessoa fez e qual foi o efeito, sem exagero."
+},
+{
+"c": "Visita",
+"t": "Prepare a conversa sobre reforma tributária",
+"p": "Leve perguntas, não respostas fiscais.",
+"x": "Sou gerente de banco, não contador. Monte um roteiro de 6 perguntas para uma empresa de [setor] sobre o efeito da reforma tributária no caixa, com o motivo de cada pergunta e quando sugerir falar com o contador."
+},
+{
+"c": "Investimentos",
+"t": "Traduza a notícia do dia",
+"p": "Peça os dois lados antes de formar opinião.",
+"x": "Leia esta notícia e explique: o que aconteceu, quem ganha, quem perde, o que ainda é incerto e uma pergunta que eu posso fazer a um cliente: [cole o texto ou o resumo]"
+}
+]
