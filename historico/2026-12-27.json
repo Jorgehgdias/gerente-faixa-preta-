@@ -1,0 +1,259 @@
+{
+ "abre": "Domingo, 27/12. O último pregão foi positivo no Brasil (+0,63%), com dólar a R$ 5,68 e S&P 500 em +0,71%. A agenda de hoje está leve: bom dia para carteira e prospecção.",
+ "ref": "2026-12-23",
+ "inv": [
+  [
+   "Bolsa brasileira",
+   "O Ibovespa subiu 0,63% e fechou em 166.987 pontos no pregão de 23/12. No ano acumula +3,64%. Entre as 30 maiores empresas, destaque de alta para Embraer (+3,42%) e Axia (Eletrobras) (+1,53%); na ponta de baixo, Cemig (-1,54%) e Banco do Brasil (-0,41%)."
+  ],
+  [
+   "Bolsas globais",
+   "Em Nova York, o S&P 500 subiu 0,71%, o Nasdaq subiu 0,63% e o Dow Jones subiu 0,86%. Na Ásia e na Europa, os números mais recentes: Xangai Composto -0,73%, Hang Seng +0,46%, Nikkei 225 -0,61%, Euro Stoxx 50 +0,25%."
+  ],
+  [
+   "Câmbio",
+   "O dólar PTAX, taxa oficial do Banco Central, subiu 0,37% em 24/12, a R$ 5,6779, e o euro está em R$ 6,020. No mês, o dólar acumula +2,30%; no ano, +3,19%."
+  ],
+  [
+   "Commodities",
+   "Petróleo Brent -2,99% (US$ 87,94); Minério de ferro -0,09% (US$ 88,81); Soja -0,68% (US¢ 1.276,00); Café arábica -3,54% (US¢ 285,00); Ouro +0,91% (US$ 3.651,50). O movimento mais forte foi o de café arábica."
+  ],
+  [
+   "Juros e inflação",
+   "A meta da Selic está em 13,75% ao ano e o CDI em 13,65%. O CDI rende 0,87% no mês e 13,75% no ano até aqui. O IPCA de 12 meses é de 4,82%, o que deixa um juro real perto de 8,4% ao ano. A próxima decisão do Copom sai em 27/01/2027, daqui a 31 dias."
+  ],
+  [
+   "O que o mercado projeta",
+   "No Focus de 18/12, a mediana para o IPCA é 5,20% em 2026 e 5,38% em 2027 (era 5,32% há uma semana). Para a Selic, 12,75% no fim de 2027. Para o PIB de 2027, 0,60%."
+  ]
+ ],
+ "fin": [
+  [
+   "Bancos na bolsa",
+   "BTG Pactual +1,18%, Bradesco +1,14%, Itaú +0,95%, Santander +0,07%, Inter -0,09%, Nubank -0,32%, Banco do Brasil -0,41%. No mês, o melhor desempenho é de Nubank (+2,05%)."
+  ]
+ ],
+ "emp": [
+  [
+   "Setores na bolsa neste mês",
+   "Melhor desempenho: Telecomunicações (-0,7%), Transporte e infraestrutura (-0,8%), Alimentos e bebidas (-4,7%). Pior desempenho: Financeiro (-9,9%), Mineração e siderurgia (-8,3%), Varejo (-7,9%). A conta é a média das 50 maiores empresas da B3 em cada setor."
+  ]
+ ],
+ "ganchos": [
+  {
+   "t": "LCI e LCA: últimos dias de isenção",
+   "fato": "Papéis emitidos e pagos até 31/12/2026 seguem isentos de IR até o vencimento. Os emitidos a partir de 01/01/2027 pagam 5% sobre o rendimento.",
+   "quem": "Clientes PF com CDB vencendo ou dinheiro em conta",
+   "p": "Você tem algum recurso que pode ficar aplicado e ainda aproveitar a isenção deste ano?",
+   "sol": "LCI e LCA dentro do perfil e do prazo do cliente"
+  },
+  {
+   "t": "Petróleo em queda",
+   "fato": "O Brent caiu 2,99%, a US$ 87,94.",
+   "quem": "Transportadoras, postos, distribuidoras e indústrias de plástico",
+   "p": "O combustível pesa quanto no seu custo, e o seu contrato de frete repassa esse aumento?",
+   "sol": "Capital de giro sazonal, cartão frota e antecipação de recebíveis"
+  },
+  {
+   "t": "Café arábica em queda",
+   "fato": "Café arábica caiu 3,54%.",
+   "quem": "Cafeicultores, torrefadoras e exportadores",
+   "p": "Você já fixou preço de parte da produção ou está exposto ao mercado?",
+   "sol": "Custeio, CPR, trava de preço e seguro"
+  },
+  {
+   "t": "Juro alto muda a conversa do caixa",
+   "fato": "O CDI está em 13,65% ao ano: R$ 100 mil parados deixam de render perto de R$ 1.072 brutos por mês.",
+   "quem": "Empresas com sobra de caixa e clientes PF com saldo em conta",
+   "p": "Quanto do seu caixa fica parado entre receber do cliente e pagar o fornecedor?",
+   "sol": "CDB de liquidez diária, aplicação automática e gestão de caixa"
+  },
+  {
+   "t": "Reforma tributária",
+   "fato": "Por acordo homologado no STF em 21/12/2026, a cobrança da CBS passou para 1º de março de 2027.",
+   "quem": "Toda empresa, com atenção a serviços e a quem vende para outras empresas",
+   "p": "O seu contador já simulou o efeito do novo imposto no seu preço e no seu capital de giro?",
+   "sol": "Capital de giro, conta de recebimento integrada e antecipação"
+  }
+ ],
+ "dest": {
+  "geral": [
+   {
+    "t": "Pix do Banestes: não conseguiu pagar contas? Veja quem deve arcar com juros e multas",
+    "f": "Folha Vitória",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOXzBtMW1WaEdTaXpHaVNBbmc3N3U4UEE5T0gzSDZsd1RSc2gzRWNWZ0NuLUlCYS1UNGktQ2VRTEhheDZGTi1FX3YwdlhjN1RrS2lWMm1rYkc5b1lTX0l3UUpiOXJVQWJ2WlJxUGI2MXpQYkxUM09faFpFYlhUNi1RU3JMdzJkb0VzbVN0WXNYYlFSMXlJdE1EZU5mTUpjUGV3NnhaeTJZV21uVGZNZmVpWF9WUWVkN0ROeEt3ZVZkc0JoZw?oc=5",
+    "d": "2026-12-26T13:40-03:00",
+    "n": 2
+   },
+   {
+    "t": "Trabalho dos ministros do STF é avaliado como ruim ou péssimo por 40% dos brasileiros, aponta Datafolha",
+    "f": "Times Brasil | CNBC",
+    "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01TlEtUkRzNkE5a0tDbWV3Y09Pc0k3MGt1WmQwQ2xCck5temhRX0dkS3A0blZmQkxoSHc5bmJ2czZLQ0lkd2tUVGJ2ZkpEMlI1SEtzaU11a0lkQm5QV1NFSlgtSnJPUWwySHdZTHVtWURoVnNIWnZpS3dsRQ?oc=5",
+    "d": "2026-12-26T12:27-03:00",
+    "n": 2
+   },
+   {
+    "t": "Banestes segue instável e mantém limites reduzidos no Pix",
+    "f": "Folha Vitória",
+    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbUN5ZWRaTUV4OUtzeXc3eXUzaFZJQXB5UjRacFg5WTRYWFBzV2I0em5wa2kyNUdJSE5qY0hIXzVLN1Izdy0xNnhKOC1ZaWZua2xLVGlKOFlqNkFpRnlVYVVUb0R0Z0pwOTJEb1M3RWtXMDBZWmZOdmZkXzN0OHZHMUN2MkdpUWYybmx5TDJtMHM3cVBIUXRzVU4tZGhuM3Zp?oc=5",
+    "d": "2026-12-27T08:45-03:00",
+    "n": 1
+   },
+   {
+    "t": "Além da economia, o ministro Trabuco terá que administrar o “fogo amigo”",
+    "f": "Correio Braziliense",
+    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ292MTgybEdkMnlvVWF6VXVBRHNITGVkREFwUHJoeWtrNjFwZXRxQU9SZXpSREFXT2ZqdEdoVkFyd1dPY0Y0RWNrSE1RQmthcWkzUE5IdXUwNDRGT0VnMmdWdEdwQzlBaEdXUnhISWNTQTZSRk5qeGt1ak5WYU40eDlnbzhvRjZCMTZhMXVnTzBMVFp0WmowTFFuem1nWFFiNlFFU2JwbURNX2NmdzB2RldJUXh2bzg?oc=5",
+    "d": "2026-12-27T08:37-03:00",
+    "n": 1
+   },
+   {
+    "t": "Intelbras investe R$ 200 milhões em nova fábrica em Manaus de olho no boom das câmeras com IA",
+    "f": "ND Mais",
+    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX0gwOHhESG1xQkl4Q05Xdl9kZTI4aHJxZVZsMU1KMjdFSWlsVG14a1dZWnk1aFRnaEczcXhNNDRubWF3SHZzMmFZRjRsc2J3NUF0TFNqQ2xnOUJyTlFfQTVpTVFjTEVsT28wMXNrdUt6OFpxMFBuZ3d6WnN5akpSY29YSnBWNm91NHpHZlN2TUlJcTA?oc=5",
+    "d": "2026-12-27T08:24-03:00",
+    "n": 1
+   },
+   {
+    "t": "Aos 91 anos, primeira churrascaria do Brasil quer abrir franquias e ultrapassar R$ 20 milhões",
+    "f": "Exame",
+    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbEh5UEgtZndPczZuWTlZQXZMMy14cHdGMEt1UXBrb2I3aUVOaDNtQVQ5eHJtZ05kQmpiU2pfNnRFOElhaGdQbVhROUZVWE41TWxoRWlCaEZWenJQRndTRHdOMjg0RHhvRHFkQjBlVlNreFRVd3FFaGcxbnB4YjQxRXN3YzIxYkdvRDhmc2R2eEctSDlDa3FaWlRzbnlWNjQyZW9mcU1oWXlDVmFranB0cXhja1JmZXpwcHpB?oc=5",
+    "d": "2026-12-27T08:03-03:00",
+    "n": 1
+   },
+   {
+    "t": "Retrospectiva 2026: o ano que começou sem dúvidas e terminou sem certezas",
+    "f": "Money Times",
+    "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNejJyUEM4c1hSZTVDMlpfcEdEQWNNTTN2T1lCMnliUl9GUXdUd0JRTHVHLVZyQWFBbWdncmpVSkNuWF9ydFJtSVdWSEpUSVZQU0hHU2tIMVVpVzdqU05LeWhkZzRvU05kME5WRHpmUzlXdW5mUVpNUzdDakNramlDRlVsSktELXI5RUlKQWR1Rk5DanFyMVpr?oc=5",
+    "d": "2026-12-27T08:00-03:00",
+    "n": 1
+   },
+   {
+    "t": "A economia de comer em pé: como o Standing Sushi tirou cadeiras e mira faturar R$ 1 mi por mês",
+    "f": "Bloomberg Línea Brasil",
+    "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPT1Y4TEJiZllrQkdVd1hPYXAxOGw2OWxiVm16elNBMkdrQk13ai15eFg4dVNtTGJBOUlZb21nMEhBbDV0WlVtQUR3YXVldXdBTDZwenozQnlKNU1nSG9rUS1kQko5aVJyM2NfdmswQk9iVlFyS1g5enBqUXZYaUlaT24taTM0cnQzTTRUaFROcmxaZnV5SW42dVJPVFI0RU9XQUNyMF83RVBKMmxGdGVUWVpiRFp2RUU4NDNBREJvM2Z3YWduRV9HaGctUUZYSGR6LW1hNERzeVQxd9IB7gFBVV95cUxPbU9qV3dYeFBNY3FodHJpcGhJVUhDcDVYSk1HRFZyMVlOdXlUVFFOUHJycW5RNjNiNWFacnl3UHkzVEdOb3IwNWdvc3RUWXZIbnBxUHQtNjdrSWs2TkpiNEJoUmF2TDRnXzR1NW93YjBpc29hb0Nhend2TnI3VE95ZjFGcE9WRXZOTEwzZTloSWt4VGZKbWpUWDNPS0x4N0RRVlBha3JDVGRKVWR6YmZ2c2NVdHYwQ0NOTHdVdXBUdGZ4YUdFeHV6OTFsVW1VMldnRnhudjR0M19sY1g0V3l2d1FPWjNSeHRoOGM3RzJ3?oc=5",
+    "d": "2026-12-27T07:31-03:00",
+    "n": 1
+   }
+  ],
+  "inv": [
+   {
+    "t": "Retrospectiva 2026: o ano que começou sem dúvidas e terminou sem certezas",
+    "f": "Money Times",
+    "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNejJyUEM4c1hSZTVDMlpfcEdEQWNNTTN2T1lCMnliUl9GUXdUd0JRTHVHLVZyQWFBbWdncmpVSkNuWF9ydFJtSVdWSEpUSVZQU0hHU2tIMVVpVzdqU05LeWhkZzRvU05kME5WRHpmUzlXdW5mUVpNUzdDakNramlDRlVsSktELXI5RUlKQWR1Rk5DanFyMVpr?oc=5",
+    "d": "2026-12-27T08:00-03:00",
+    "n": 1
+   },
+   {
+    "t": "Ibovespa atinge patamar que antecedeu fortes altas no passado, aponta Itaú BBA",
+    "f": "Estadão",
+    "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOd2lGQnFCSkdXNU42Zl9NdjhaZVVBa3FtMzRYR2YwdXlfNUV5OWhqekd6a3h3ckhwTGRDckQyLXNiOHdKWFk1X0ZfUG56QzZKcDZXa2lxOGVmanh4Uk41TkFidlVnSlZkOFlySXNkVVZhal9Ed3FtVTZaRk9jZm02emFkVk9SaU83UmxaZjNvV3lyYm5sWnZLcFFZS1ZCWnZBTmpZSDJmRUlVbXZrTUFIeFhJQXRld3EyV1lzS0lNczhDZnFtaEhmQ1lmRUFzblZKSGI1UGU0WVVOM0hm?oc=5",
+    "d": "2026-12-26T12:47-03:00",
+    "n": 1
+   },
+   {
+    "t": "Ibovespa sobe 1% na semana do Natal e encerra série de perdas em dezembro; Vamos (VAMO3) e Assaí (ASAI3) se destacam",
+    "f": "Seu Dinheiro",
+    "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNeWJjNXQtNHlydkktZmdyR3R5ZkFGZG5ndVR5V1V6VmdxVzNNM3gtc3dEeWoxU1hFam15OHBTU21oUk9hcFJxajAzNWxfRV9LQm1SLXRGZ1pYc1Y4MmRDLTNSUUhFUDJmY1NKQ2F4UkhFSnJ0NDNPRDVSeEFFMGR1ZUF5bldjMEZKNzdwSkdVT09TR0o3TUlnX2JFTUpjT0R3R3E4UWFfTWQzNzZGZDBkUmxZNVpFRlgtSlhBenlMN21qcURzbjU1bW1zVEhfMEpJeHZzNGdUek4zdGNjc0hVVjBodEszdmlwNmdpWi1Bd1I4ZmQwZll2ZA?oc=5",
+    "d": "2026-12-26T09:48-03:00",
+    "n": 1
+   },
+   {
+    "t": "As 10 ações que mais subiram no ano ainda valem a pena em 2027?",
+    "f": "Valor Investe",
+    "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSU5SNFFNT0I2czNOcm9UbDFqNnNwM05sVU4zcXBqak5KSWNiNFhLbkhUMHlDeDUxLWNLWTZlaXYxTlduTFkxWTdLNnpFV2VFR1o5ZFJTUEp4aWNfS2JnWnB0WHZVY0VtVG1oZ3V4azRTLXRFOGQzV3UzLTlUSENVVmdMV1FzNTYzcUVUcGxVaDVGUmdSYUZhNVNZdHNBZFBqRGF1UTNsc2h4NlBDeldZMHcwWklSZGp1ZFBWa284Y0EzNGprV3d4aFVoSm9fQnJMa2NhUUJfLW4xd9IB6AFBVV95cUxOY2NBdzR4ajQ1M1lta0oxODg2dU9mQnlqZlBLcm9uNTVLbERTQl91UTVLQlFQdG9TT3FIb1otYXR0ZjJUdmF0UDlqWUt6N2xDTGpXQzFsZlM5bWh0eUt4MVc3cjVSbW1sQ3ozdGxiLTNTS0hZRnptZXBPaVI0c2hIUnN6alVGcmFUeUVzMGpWalpuTXNwMTZneHhLYVd0andnRFBzUVVZWU1BV1ZORU9qSkNIancyN1l4RTB2N3I4U2lCV2x0WUtBY2dnTDhqZlM4SDVPb0xYbGdfMVZaZEZGczV4V2RXOTkw?oc=5",
+    "d": "2026-12-26T09:47-03:00",
+    "n": 1
+   },
+   {
+    "t": "De Casas Bahia a Raízen: as gigantes que entraram em recuperação judicial ou extrajudicial em 2026",
+    "f": "Money Times",
+    "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNmU1Q0dRemVOdjFvMWpBclhBNHhEMVJKNnJ5R2t1akY5bFhWOFdZQ3dDMk1IYVBSZk9hc0FvTWNrU1Y4QzdCNm9vTkItTjdBZ0pQeEhWVndoclBFSUJQcUF3bXowVlZ1Z0lMMlktSXBvLW85X2ljSVZPZE9LMXRhb3Q5Wk1UbTBCaWhsRzdYOWVaWEFXNTRDZmc0T1RFWkNySWVGUEFaUjRwWWZZM2t5V2czTTJqNmU1RWpzVnBwVENET01NZkM0d2xVektvQQ?oc=5",
+    "d": "2026-12-26T08:00-03:00",
+    "n": 1
+   }
+  ],
+  "emp": [
+   {
+    "t": "Intelbras investe R$ 200 milhões em nova fábrica em Manaus de olho no boom das câmeras com IA",
+    "f": "ND Mais",
+    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX0gwOHhESG1xQkl4Q05Xdl9kZTI4aHJxZVZsMU1KMjdFSWlsVG14a1dZWnk1aFRnaEczcXhNNDRubWF3SHZzMmFZRjRsc2J3NUF0TFNqQ2xnOUJyTlFfQTVpTVFjTEVsT28wMXNrdUt6OFpxMFBuZ3d6WnN5akpSY29YSnBWNm91NHpHZlN2TUlJcTA?oc=5",
+    "d": "2026-12-27T08:24-03:00",
+    "n": 1
+   },
+   {
+    "t": "Aos 91 anos, primeira churrascaria do Brasil quer abrir franquias e ultrapassar R$ 20 milhões",
+    "f": "Exame",
+    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbEh5UEgtZndPczZuWTlZQXZMMy14cHdGMEt1UXBrb2I3aUVOaDNtQVQ5eHJtZ05kQmpiU2pfNnRFOElhaGdQbVhROUZVWE41TWxoRWlCaEZWenJQRndTRHdOMjg0RHhvRHFkQjBlVlNreFRVd3FFaGcxbnB4YjQxRXN3YzIxYkdvRDhmc2R2eEctSDlDa3FaWlRzbnlWNjQyZW9mcU1oWXlDVmFranB0cXhja1JmZXpwcHpB?oc=5",
+    "d": "2026-12-27T08:03-03:00",
+    "n": 1
+   },
+   {
+    "t": "Gemini Helium, do Google, é voltado para tarefas complexas; conheça a IA",
+    "f": "Times Brasil | CNBC",
+    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTUlScTRxbEFrTEdKQm40dmdyT1lRVzZjcmY1VUVWc0lNN0dJMVNXNXhndzlfOWtXLVdya2QzUXM0SzB3SVFZeWh3SDdvUWVGNENCMTBnQ3lEOXFXdXI3blFNZkpZS2E4cTNuejQ0bkNSZ2xjekY2elBYUTdaRnBYd3VoSjc2eGJGV2tDc0tiQTVud0tJWTdzeHpKUG1WREpSdThadkpPalIzUTl6aGxz?oc=5",
+    "d": "2026-12-27T06:15-03:00",
+    "n": 1
+   },
+   {
+    "t": "Ele cobrava metade do preço dos rivais e fez deles seus fornecedores",
+    "f": "InfoMoney",
+    "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9NNnl6T2JWeG1GbGRoSXJlRTBjT0NPWldKNlkxb014LWZRSW1mRXY1Z0k2MVBWWXJ3dWx4aVhrelJINzRlajYtZlVwZldlMktTc01KTE1lTmpzZ01GdF82YUlsRUQ2bnFiN2VqNzU2M2xxM2NPVFVGVGdRa9IBgAFBVV95cUxNNFJpRUU3WTQ4SUl2Q042VWIxZWktQ0lCQy1RLTFhMXMyQlpsdnF4RkJTeVdpVDh1OXBZSElLMlQ3X1o2bWpIQlBZTWxoRnFNTDQwQVNmdW45SU9EVUlXNDFUdlJJTFpzQVlQSjlWb0xqQXVBTkxHcVdpekRYaHp3Uw?oc=5",
+    "d": "2026-12-27T05:00-03:00",
+    "n": 1
+   },
+   {
+    "t": "Empresário que vendia doces na praia para bancar férias criou empresa, perdeu tudo na enchente e hoje fatura R$ 40 milhões",
+    "f": "G1",
+    "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbjdneXlla0FqblU4Rjc1UFdPZXRiSU9STUdFMDRtRS1SRjhuWl9vQlA1YWd6QnkyTzIzdWlPdGpxQ21NMjd4V0g1c1FDdVpCVmotTEdkd2NuU0RabnVjMXlpaHJVbFVQY05KRUxZZ3ljZTJyVDNFLTRtYllfaFg4b3NIRVNTMDZkTFZ5QlNQMjd1cWNPRGQ3M2xuenVzVjRfWFcwQU1HQVhfd9IBuAFBVV95cUxQX0ZaTXN5UVdTNkYwZzktMWlTNzU2dWxZaTk4ZC1mZkdPTUI3ZURBcHQ0QU9DdXZzaXFfdGp0SC0ySkV3QU9FNHZpRzh4dzNRSXk3Y0VZVXltbG9uRnBQN1VvTU83WmhIZlIzRzVJQ0NCcHJNbkR2UXNzVWdrSHF6OEpxWV9TdXRyNlhWeVJCOExlbWlmX2dJaEtFUHlGeXRlTGlpRVdfblpjSGJqTXJkazB3V0xfaXdq?oc=5",
+    "d": "2026-12-27T02:00-03:00",
+    "n": 1
+   }
+  ],
+  "fin": [
+   {
+    "t": "Golpe da maquininha: Turista perde R$ 79 mil ao comprar amendoim em Copacabana",
+    "f": "O Tempo",
+    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZEFwUDJlaUdIZWkweHhlRVJmUXAzUDZIZC1rdFdvWk5mNnoybFJFMFFQeW9DTlFrM3F4aDRWNVR6VTA4QlJ6N3Z5Y0Y0N05uMHBtSlAwbWdPMXlXNUhFTXBHdmg5OXZtckp2NVB0WVVoSmFoUTN6MEt6d0VfNXRCeVdRRDNYV0pvZ0xfWUh1aEx3RFFyb0JMak1tbGpHQmV0Y3ZUV0tUcjNwNkNzX2h1Q3hVT21ZUWJjTXpCNA?oc=5",
+    "d": "2026-12-26T17:52-03:00",
+    "n": 3
+   },
+   {
+    "t": "Banco do Brasil passa a vender, por app, linha de celular sem chip físico",
+    "f": "SBT News",
+    "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOc05McFlNTkhNVEgxd1loOFVJQm5jS3RlY2dFSXJHUHNWSTJWU0sxVUhGWG1WVjI4UkM3MXhqbWZ6d2k3UFRwRFZGVVJaNE5JZVhxdWV3cDdsUEJhLVpxYlB1RkhmOU5FZW9aZnVhRWRIQlcxOGJ1aEZoaUxLWGkySG1RTk45dlV0Q3ExQWFpVVVMR2xsU2F4ZXRiQjlVSWtqRGxuM2ZqOEYwX1pWcXdBWkJOUWlOdw?oc=5",
+    "d": "2026-12-26T19:31-03:00",
+    "n": 2
+   },
+   {
+    "t": "Banco do Brasil (BBAS3): Barsi descarta quebra e vê 50% ou 60% aptos a pagar",
+    "f": "ativovirtual.com.br",
+    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMWJkM0lyZ05kZ1ZvaEVIelVoQzBWYmtROVkxVEZScFlRWDc2QXdDanU0WjV1QWJ2anlZVUwwc1RnQklIeHZVR0huTFgxcURqUHdoc0FPQk1hNWxkOXpUdkNfWjU5LUtlNENrUWdtMzk0TkdOSjFveG51WlpCVjJoTGkyZUc2d21YeWFrM3dZbGxnVzBfVDkzYlMydkdOV20tSS1hMXJlTDNDdndoVzdLUnM3RDZ5dExVaUE?oc=5",
+    "d": "2026-12-26T15:33-03:00",
+    "n": 2
+   },
+   {
+    "t": "Pix do Banestes: não conseguiu pagar contas? Veja quem deve arcar com juros e multas",
+    "f": "Folha Vitória",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOXzBtMW1WaEdTaXpHaVNBbmc3N3U4UEE5T0gzSDZsd1RSc2gzRWNWZ0NuLUlCYS1UNGktQ2VRTEhheDZGTi1FX3YwdlhjN1RrS2lWMm1rYkc5b1lTX0l3UUpiOXJVQWJ2WlJxUGI2MXpQYkxUM09faFpFYlhUNi1RU3JMdzJkb0VzbVN0WXNYYlFSMXlJdE1EZU5mTUpjUGV3NnhaeTJZV21uVGZNZmVpWF9WUWVkN0ROeEt3ZVZkc0JoZw?oc=5",
+    "d": "2026-12-26T13:40-03:00",
+    "n": 2
+   },
+   {
+    "t": "Trabalho dos ministros do STF é avaliado como ruim ou péssimo por 40% dos brasileiros, aponta Datafolha",
+    "f": "Times Brasil | CNBC",
+    "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01TlEtUkRzNkE5a0tDbWV3Y09Pc0k3MGt1WmQwQ2xCck5temhRX0dkS3A0blZmQkxoSHc5bmJ2czZLQ0lkd2tUVGJ2ZkpEMlI1SEtzaU11a0lkQm5QV1NFSlgtSnJPUWwySHdZTHVtWURoVnNIWnZpS3dsRQ?oc=5",
+    "d": "2026-12-26T12:27-03:00",
+    "n": 2
+   },
+   {
+    "t": "O combinado entre Lula e o novo presidente do Banco do Brasil",
+    "f": "O GLOBO",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOTBDaE4wWDBmU3k0VEtYRWtrYzFCemJIVGMydmR2Q3NBM2xEajRhT3M1QWw0dkN1NzhWT1JPcHN5SzNfaEhJcEwzUS15cG91VGxIT3BDMV83QmxIajJRTjJGZ3JYbDl2ZGQwcm1Ba2U5azg2cUVhUzFLOHNzRFlYczZnbFM4RmtUSXhpRTJ0NURIa29la2I1SjNmWVpTblVLUUx0YzBvWWJ2THhkUjVZMS1nTzJEUTd5SGVYeTduZ0hpZw?oc=5",
+    "d": "2026-12-27T09:40-03:00",
+    "n": 1
+   }
+  ]
+ },
+ "dia": "2026-12-27",
+ "atualizado": "2026-12-27T10:00-03:00"
+}
