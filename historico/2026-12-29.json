@@ -1,0 +1,266 @@
+{
+ "abre": "Terça-feira, 29/12. O último pregão foi sem direção clara no Brasil (+0,01%), com dólar a R$ 5,67 e S&P 500 em -0,16%. Hoje, o ponto de atenção é Desemprego (PNAD Contínua), às 09:00.",
+ "ref": "2026-12-28",
+ "inv": [
+  [
+   "Bolsa brasileira",
+   "O Ibovespa ficou estável (+0,01%) e fechou em 166.997 pontos no pregão de 28/12. No ano acumula +3,64%. Entre as 30 maiores empresas, destaque de alta para Embraer (+3,42%) e Axia (Eletrobras) (+1,53%); na ponta de baixo, Cemig (-1,54%) e Banco do Brasil (-0,41%)."
+  ],
+  [
+   "Bolsas globais",
+   "Em Nova York, o S&P 500 caiu 0,16%, o Nasdaq caiu 0,38% e o Dow Jones caiu 0,11%. Na Ásia e na Europa, os números mais recentes: Xangai Composto +0,29%, Hang Seng +1,09%, Nikkei 225 +1,03%, Euro Stoxx 50 +0,79%."
+  ],
+  [
+   "Câmbio",
+   "O dólar PTAX, taxa oficial do Banco Central, caiu 0,15% em 28/12, a R$ 5,6691, e o euro está em R$ 6,042. No mês, o dólar acumula +2,14%; no ano, +3,03%."
+  ],
+  [
+   "Commodities",
+   "Petróleo Brent -2,05% (US$ 88,94); Minério de ferro -0,12% (US$ 88,70); Soja -1,68% (US¢ 1.257,50); Café arábica -1,89% (US¢ 287,60); Ouro -0,76% (US$ 3.619,00). O movimento mais forte foi o de petróleo brent."
+  ],
+  [
+   "Juros e inflação",
+   "A meta da Selic está em 13,75% ao ano e o CDI em 13,65%. O CDI rende 0,92% no mês e 13,81% no ano até aqui. O IPCA de 12 meses é de 4,82%, o que deixa um juro real perto de 8,4% ao ano. A próxima decisão do Copom sai em 27/01/2027, daqui a 29 dias."
+  ],
+  [
+   "O que o mercado projeta",
+   "No Focus de 24/12, a mediana para o IPCA é 5,21% em 2026 (era 5,20% há uma semana) e 5,38% em 2027 (era 5,35% há uma semana). Para a Selic, 12,75% no fim de 2027. Para o PIB de 2027, 0,60%."
+  ]
+ ],
+ "fin": [
+  [
+   "Bancos na bolsa",
+   "BTG Pactual +1,18%, Bradesco +1,14%, Itaú +0,95%, Santander +0,07%, Inter -0,09%, Nubank -0,32%, Banco do Brasil -0,41%. No mês, o melhor desempenho é de Nubank (+2,05%)."
+  ]
+ ],
+ "emp": [
+  [
+   "Setores na bolsa neste mês",
+   "Melhor desempenho: Telecomunicações (-0,7%), Alimentos e bebidas (-4,7%), Petróleo e gás (-6,1%). Pior desempenho: Financeiro (-9,9%), Mineração e siderurgia (-8,3%), Varejo (-7,9%). A conta é a média das 50 maiores empresas da B3 em cada setor."
+  ]
+ ],
+ "ganchos": [
+  {
+   "t": "LCI e LCA: últimos dias de isenção",
+   "fato": "Papéis emitidos e pagos até 31/12/2026 seguem isentos de IR até o vencimento. Os emitidos a partir de 01/01/2027 pagam 5% sobre o rendimento.",
+   "quem": "Clientes PF com CDB vencendo ou dinheiro em conta",
+   "p": "Você tem algum recurso que pode ficar aplicado e ainda aproveitar a isenção deste ano?",
+   "sol": "LCI e LCA dentro do perfil e do prazo do cliente"
+  },
+  {
+   "t": "Petróleo em queda",
+   "fato": "O Brent caiu 2,05%, a US$ 88,94.",
+   "quem": "Transportadoras, postos, distribuidoras e indústrias de plástico",
+   "p": "O combustível pesa quanto no seu custo, e o seu contrato de frete repassa esse aumento?",
+   "sol": "Capital de giro sazonal, cartão frota e antecipação de recebíveis"
+  },
+  {
+   "t": "Soja em queda",
+   "fato": "Soja caiu 1,68%.",
+   "quem": "Produtores, revendas de insumos e cooperativas",
+   "p": "Você já fixou preço de parte da produção ou está exposto ao mercado?",
+   "sol": "Custeio, CPR, trava de preço e seguro"
+  },
+  {
+   "t": "Café arábica em queda",
+   "fato": "Café arábica caiu 1,89%.",
+   "quem": "Cafeicultores, torrefadoras e exportadores",
+   "p": "Você já fixou preço de parte da produção ou está exposto ao mercado?",
+   "sol": "Custeio, CPR, trava de preço e seguro"
+  },
+  {
+   "t": "Juro alto muda a conversa do caixa",
+   "fato": "O CDI está em 13,65% ao ano: R$ 100 mil parados deixam de render perto de R$ 1.072 brutos por mês.",
+   "quem": "Empresas com sobra de caixa e clientes PF com saldo em conta",
+   "p": "Quanto do seu caixa fica parado entre receber do cliente e pagar o fornecedor?",
+   "sol": "CDB de liquidez diária, aplicação automática e gestão de caixa"
+  },
+  {
+   "t": "Reforma tributária",
+   "fato": "Por acordo homologado no STF em 21/12/2026, a cobrança da CBS passou para 1º de março de 2027.",
+   "quem": "Toda empresa, com atenção a serviços e a quem vende para outras empresas",
+   "p": "O seu contador já simulou o efeito do novo imposto no seu preço e no seu capital de giro?",
+   "sol": "Capital de giro, conta de recebimento integrada e antecipação"
+  }
+ ],
+ "dest": {
+  "geral": [
+   {
+    "t": "Ibovespa B3 fecha estável, em dia de cautela com ataque à Cuba; dólar vai a R$ 5,68",
+    "f": "Bora Investir",
+    "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeDRGcU5KV3JRS0l2QUlRZ2hKTWxkQXJ1N1o1NWltb01vbEpXSFR0M1lld2VmaDByM2dCWlNUNEM1a01qSlc4blZJS3BDb1VqX3VHMzJTMm50TFZGQUxyeXlscEk4T0lkRHJjb3gyNFV2REViZEZHVXFCRHY2MzlpbEpaMmxudHpsZWw1VklneVZFb0lmSnQzNXA1YzRlUTcwckV2dVZBNXpURDk3U2ZjTzd4X1c0bHB2aXhkRTFXS1pXTjBybHhv?oc=5",
+    "d": "2026-12-28T18:53-03:00",
+    "n": 5
+   },
+   {
+    "t": "Banco Central cria trava contra empréstimo empurrado no Pix, e ela vale até quando falta saldo na conta",
+    "f": "O Tempo",
+    "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPR2pVTUQyVTZ1bTJzWkF2dXU5Ry02R0RuRUQxNGl6dmdhQjRHYzEwR0NDMi1JZkxBaHhCZ3JOSUNwTmMwNDlNZWc4bUVHaENNNHBxMXlxWXBxYzlYREU5bDd2U1dsLWlxcS1SOXcwRzRQbnhVQlNPcXhLY1lpTmU0dFBwNUY3c1ZUZFVTNnEwTkZxVmM3NkNLQUd6dEpRQWpvQm1lLWtnVzdIWEV0VElrd1UyMFFISXlzY1A3RWp6RFRacFMtVldiYnQxZFdvdw?oc=5",
+    "d": "2026-12-28T20:19-03:00",
+    "n": 3
+   },
+   {
+    "t": "Dólar sobe a R$ 5,68 em meio à tensão entre Estados Unidos e Cuba",
+    "f": "Campo Grande News",
+    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVXJmZ05FUlJyTDJVcFlvMk5DQkxzUmN2RG9jcllXVTJWUWNpOUJYSGNMVXpFbVNtZHdwcE9nc2xqdGhmU09kSkJtMDI4U3VDSmUyNGVWNjBNOG5JX19vVXdvUHhuM1NhaFNVbjZwMzJ0YWtFY0VENjlPLUVkY1lpUFlETWNwTHg2UVEtbmxnbU1JU3dpbDRCYm9QN05Mdnhhd3hHV2xvWXM1ekRy?oc=5",
+    "d": "2026-12-28T20:10-03:00",
+    "n": 3
+   },
+   {
+    "t": "Bolsas de Nova York fecham em queda na esteira do ataque dos EUA a Cuba",
+    "f": "Money Times",
+    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQclpvNWo1QnlIeld6M2hONzJndVZnOUNCRXY1SU9SbE90Wk4wb3NtcGJTaUZWUHNwQVlIaTBlcUxjZEQ3emk0YXdXdERVZXpaMHEyV2FLNERCQUJDYUw5Y0txZWJoM0ZCNlFEd2xNWWVQWEJ2a3dEN2gxWTVvMnJrb0JTUGdKT3RJNF9STGt4dVBaSnlYZ25WTGZQcUZxdnlpU0l4RVlR?oc=5",
+    "d": "2026-12-28T19:03-03:00",
+    "n": 3
+   },
+   {
+    "t": "Wall Street fecha em baixa com tensão entre EUA e Cuba e incerteza sobre chips",
+    "f": "InfoMoney",
+    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa0c5WUYyTHlNTXhLaHpGcUdHVVd2X1AyVmpWNC1FNEJONXlkY1N4Ti1xOFVSR0R3NERNcWJDSFV5UHFwaWk0LTZhV0tzZzhpMUdGUWppbnNMU1pnQUEzajAwYnkySTNIdzlmX1BVaFNLN2YzUUdkOGtmUFNsNkdxRmo5ZFROeFVmal9CRWFlQ2VhUzNnb0xWZk1lZWRhcEg3T1JFYXRNNE1JdWE0VDJlTUJzWWVZT21D0gG-AUFVX3lxTE0yUmh5UTBFUDh2U1dLdmhCWVpsZzVWLUxVa1NhYjNZUkZ1TGExQXZUVWhwTnhqU09pdTQxc2ZWcU1xUEYxOERhOUYtaHYzS3pHWFF5VkkzTGVzb1JfU2ZMWC1NRGg4Vno3aGp2dDlrOFlWU2diZWlXZGxfT29OWkp4ZExUYWhDa3hIZWVKbnNzc3RudzRZdjVqd0xJaDZNSGRUV29zYkxtd0VNVUV6cWs2UmhjTllpcENKdU4zTUE?oc=5",
+    "d": "2026-12-28T18:53-03:00",
+    "n": 3
+   },
+   {
+    "t": "Febraban reduz projeção de alta do crédito a 6,9% em 2027; bancos veem Selic cair só em agosto",
+    "f": "Times Brasil | CNBC",
+    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcUNpVFRpNlpfVXpTRzNWbFdWLVVfVmg3bWpJNzFhUXFhTUh4d1RaNXhnSUpRNHBreUVFY2pna1VPN2xEcDBCczZIY3R3ako2aWlJZF94UDhicVNBcC1rRjRTNVZNQ2NxMlNMcWFXLXdFanZQZGxxclJwM2g0T3J4NUZiY2NsTm9zS2d1YVZzOU1kQkQtdzRuY2tIN2NPWU9LVHhmVTlTdXI2ZnZ0bG9r?oc=5",
+    "d": "2026-12-28T14:43-03:00",
+    "n": 3
+   },
+   {
+    "t": "BC atualiza regras do Pix para crédito, cobrança híbrida e conta-salário",
+    "f": "SBT News",
+    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY3ZZVm5WbEt1QkgybWgyeHVodWh4b2pGR2hPSTV2M29HNjBRMl9BR2c3UjlfRnBfa3NtZjV1cUkzM3ItVWQ3dXo2LXk2SjQxVWl3TlVZYVJrOEZHYXI2bUhyUG53RHRpeEFHUFRydTVqM1RlTUFpNVlGWkRDekNna0dMenY1MmtVUWhUcHNyT24xejRCY3VjWEM5cHdiclk2dFVQSjMtUDM1QmpzT3BsV05yUQ?oc=5",
+    "d": "2026-12-28T17:10-03:00",
+    "n": 2
+   },
+   {
+    "t": "Bancos reduzem projeções de crescimento do crédito e elevam as de inadimplência",
+    "f": "Gazeta Digital",
+    "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMGlXbjlQZ2ltUjBKQnBXR0NZLXNkM1ZZenYyR1VnX2NXcHQ0UGdTckFSR1BMWmVTaUdveTEwMlZUelVOb1hOU29Kb2ljRVRnZXlDVWl6Z0FEYnRrZENsUzZjSWY3ckdRcTdYZ2FQZjlZUW93TTl2ZjFTVDlQRldHSmR5RWsyVkhXaEtEUjk0d3k0Nk1QajBWYnhFNzNZTG5tcEJQUk96QncyejRiN01tTmx4ZEFDT1BnS3p3ZjZ2dUpSZXAwc3MyVk1hSEQ3THBrSkhyUg?oc=5",
+    "d": "2026-12-28T14:14-03:00",
+    "n": 2
+   }
+  ],
+  "inv": [
+   {
+    "t": "Ibovespa B3 fecha estável, em dia de cautela com ataque à Cuba; dólar vai a R$ 5,68",
+    "f": "Bora Investir",
+    "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeDRGcU5KV3JRS0l2QUlRZ2hKTWxkQXJ1N1o1NWltb01vbEpXSFR0M1lld2VmaDByM2dCWlNUNEM1a01qSlc4blZJS3BDb1VqX3VHMzJTMm50TFZGQUxyeXlscEk4T0lkRHJjb3gyNFV2REViZEZHVXFCRHY2MzlpbEpaMmxudHpsZWw1VklneVZFb0lmSnQzNXA1YzRlUTcwckV2dVZBNXpURDk3U2ZjTzd4X1c0bHB2aXhkRTFXS1pXTjBybHhv?oc=5",
+    "d": "2026-12-28T18:53-03:00",
+    "n": 5
+   },
+   {
+    "t": "Dólar sobe a R$ 5,68 em meio à tensão entre Estados Unidos e Cuba",
+    "f": "Campo Grande News",
+    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVXJmZ05FUlJyTDJVcFlvMk5DQkxzUmN2RG9jcllXVTJWUWNpOUJYSGNMVXpFbVNtZHdwcE9nc2xqdGhmU09kSkJtMDI4U3VDSmUyNGVWNjBNOG5JX19vVXdvUHhuM1NhaFNVbjZwMzJ0YWtFY0VENjlPLUVkY1lpUFlETWNwTHg2UVEtbmxnbU1JU3dpbDRCYm9QN05Mdnhhd3hHV2xvWXM1ekRy?oc=5",
+    "d": "2026-12-28T20:10-03:00",
+    "n": 3
+   },
+   {
+    "t": "Bolsas de Nova York fecham em queda na esteira do ataque dos EUA a Cuba",
+    "f": "Money Times",
+    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQclpvNWo1QnlIeld6M2hONzJndVZnOUNCRXY1SU9SbE90Wk4wb3NtcGJTaUZWUHNwQVlIaTBlcUxjZEQ3emk0YXdXdERVZXpaMHEyV2FLNERCQUJDYUw5Y0txZWJoM0ZCNlFEd2xNWWVQWEJ2a3dEN2gxWTVvMnJrb0JTUGdKT3RJNF9STGt4dVBaSnlYZ25WTGZQcUZxdnlpU0l4RVlR?oc=5",
+    "d": "2026-12-28T19:03-03:00",
+    "n": 3
+   },
+   {
+    "t": "Wall Street fecha em baixa com tensão entre EUA e Cuba e incerteza sobre chips",
+    "f": "InfoMoney",
+    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa0c5WUYyTHlNTXhLaHpGcUdHVVd2X1AyVmpWNC1FNEJONXlkY1N4Ti1xOFVSR0R3NERNcWJDSFV5UHFwaWk0LTZhV0tzZzhpMUdGUWppbnNMU1pnQUEzajAwYnkySTNIdzlmX1BVaFNLN2YzUUdkOGtmUFNsNkdxRmo5ZFROeFVmal9CRWFlQ2VhUzNnb0xWZk1lZWRhcEg3T1JFYXRNNE1JdWE0VDJlTUJzWWVZT21D0gG-AUFVX3lxTE0yUmh5UTBFUDh2U1dLdmhCWVpsZzVWLUxVa1NhYjNZUkZ1TGExQXZUVWhwTnhqU09pdTQxc2ZWcU1xUEYxOERhOUYtaHYzS3pHWFF5VkkzTGVzb1JfU2ZMWC1NRGg4Vno3aGp2dDlrOFlWU2diZWlXZGxfT29OWkp4ZExUYWhDa3hIZWVKbnNzc3RudzRZdjVqd0xJaDZNSGRUV29zYkxtd0VNVUV6cWs2UmhjTllpcENKdU4zTUE?oc=5",
+    "d": "2026-12-28T18:53-03:00",
+    "n": 3
+   },
+   {
+    "t": "Bolsas europeias hoje | Petróleo sobe e tecnologia cai",
+    "f": "ISTOÉ DINHEIRO",
+    "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVHAwNWJGQ2c2WUJtbUNfdVhROHJwRTFnLUtzSGVqcGtoZlo1YWFpUzJqM3FkYmxpejZadGMxUGdyWnNUOURnT0hpT0dfbVpmdXJPZDlaaFc5MkhKZE5GUUxlYmtzSy1TX1hwajhsQmdydWp3TElCNURwUndjMWtrd1o5NU5icno1alhUaEdCaw?oc=5",
+    "d": "2026-12-28T09:03-03:00",
+    "n": 2
+   }
+  ],
+  "emp": [
+   {
+    "t": "Microsoft anuncia integração de agentes de IA da OpenAI e Anthropic",
+    "f": "Times Brasil | CNBC",
+    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUHJ5OXYtY1E5Qkt6Z1I1VHdqUXlYbElPUjZkX1diV2xIcEpvQjMyYVlPN1U0M2l5R3BiblYybzdtVk9IWjVNNFRaYnJZS3Q2N2ZRSU1MZTZxMWFqaF9XVDU5c0ducFBRNHFYRXdnR0tnRm1UWHM2alM0cFpXei0zUWhOclZRM3EzTzJWa05xMW9Dc1cwMVVDSlFQMDVaekNCd1JyajhuZFIyV0lDdGxUSGU2Skd5WkE?oc=5",
+    "d": "2026-12-28T22:30-03:00",
+    "n": 1
+   },
+   {
+    "t": "BNDES aprovou R$ 1,39 bilhão em crédito para a indústria da Paraíba desde 2023",
+    "f": "Jornal da Paraíba",
+    "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNFhQLUJmcVVENnpaX1NRV2N6V205ZG5ad3lxdUUzWUplRVB3cGNoaV95Q1hUbXNwcWhJMm1VcG9WTEVLeHE5WUhfRHBXcjZjczhrYXh3WHV0bnJCc01wa2NXV01TZUM0ZGN4SzBrTmZIOEh2NlFSWGhYRUFtWmdYX3NVY0ppTlBxUUswNE95Z3dLTkt6eC1lT3J0eXNIbGJtQXp4Mm9tMlNfQkZoMWFlV1lKSUE4azdOX0xwNEpyVXppM3Z3ci1nV2xKY0xsczZGUmdzSDNMQjdtaE1O0gHkAUFVX3lxTE5oZ2VGYVJaajk4aHlDeFdRc1Rzdkw5Ukp0ZVladnllQnA0b1JfYXNnclVhWGw3NVU0WVFrTGl2WmM1VnluVVlkMmtWTkZ6dkdqT2VrODJNa3ZwUk5COTRpWVhKR1g3LVRJTmxMbUl4Q0wxb24tSlBlWG5FLUUyaXZpUm80WTh0X09mdUF3UmNPMEZ2MmI5ckJRYnlfZDV3TG1QX3prdEo2dWdrbDRYcEk1a2UzOFExVmFlZS05QndTYS1oVERJYWQ3dXZFM1FUR0dYQzVXSlRMdUtPZVRka1pBYmlxYQ?oc=5",
+    "d": "2026-12-28T19:41-03:00",
+    "n": 1
+   },
+   {
+    "t": "Negócio arriscado: Amazon pode tomar empréstimo de US$ 80 bi da Nvidia para chips",
+    "f": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+    "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcmpmd0hHNWlwajVkRmh4UTRIcGZITDdmZEdOczRkLUtrQi1pWkdUcGVlR1dIQld3NzFxbGJGVmFoQVQ1ZWxGaE9ZQXdZSV9uSVJhV0JxYW9xRWJjdUE2aUV6WGUyLThLODI3R1o4TEpmWk9TVUdnbm1OTlJneGFjYk9nbUNXWFRrZlYxUGUyMV8xQlpxMnI0VWtjZHZiWnZlN2lCY19UVkhDTTRwWE03UnBYcy1HbVBnMU95N1N3d2RqbEVNazRmMEkyNWRRdXJ4?oc=5",
+    "d": "2026-12-28T19:12-03:00",
+    "n": 1
+   },
+   {
+    "t": "Montante soma ações executadas pela SES-DF e pelo IgesDF entre abril e novembro de 2026 com reformas, novas unidades e seis tomógrafos",
+    "f": "PDNews",
+    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeFlVd2ZBOXo4NEpDMzVIMEhhRGdkcUlxWEpYcFdjV01SMmJnYWpXR0VyMm11RkpqODNyaDBCd3J3eS1PTlIydjZzN09iN2d2Zm9hMm5ZY1BKUFV1Tkh3b2gtbU92ZFJDYlJHRm5HS3dUSng3M0k1TVpwMlY4NHY0ZEpnQkRxSzhuajVqYy10a2FPZGtUUXA4ZGxlMHFWcThORE1CWXM0WHdYX2xk0gGyAUFVX3lxTFBkRFRDN2RHelY2UF8tMy1GTHkzeWxOZEpIcGZPb2xtRXNaWXQwcHFfdVFYZnVPMm9mU09oRDlEZW91VTJCQWFlc1J1ZGYxZHBlTDJRSWdCZjVSaVN0SGNhaldVX1RTR2RGSFV2YWx2dVcyeU91V0J5ZjN4SFdjMDJhNTdXWlg1YWlXeVppTTRiSU96UUJ4NExNalkxRjZsTVg5dWpnX3c5cWNPMWlRcGc4SWc?oc=5",
+    "d": "2026-12-28T18:58-03:00",
+    "n": 1
+   },
+   {
+    "t": "Ipea: quase metade das empresas relata redução de custos após modernização",
+    "f": "Times Brasil | CNBC",
+    "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQT0Uyb1BUbGdBTEhaNHB5NlpVc25KcXpvdXVwbEFVUU9vREtkRzJIWVZ2U2lKMEU4NkM3UDBOdlVXZFpXVHBlTkR6YXdMSEhvcDkyX29KYnhGeE5USkpyMTlYbFFQaC1EdGtpR1FnMUxUUVBPZVZndWJiVEEzUlZmVWdTLWNNNTBqQUxGblJNQTQ?oc=5",
+    "d": "2026-12-28T18:56-03:00",
+    "n": 1
+   }
+  ],
+  "fin": [
+   {
+    "t": "Banco Central cria trava contra empréstimo empurrado no Pix, e ela vale até quando falta saldo na conta",
+    "f": "O Tempo",
+    "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPR2pVTUQyVTZ1bTJzWkF2dXU5Ry02R0RuRUQxNGl6dmdhQjRHYzEwR0NDMi1JZkxBaHhCZ3JOSUNwTmMwNDlNZWc4bUVHaENNNHBxMXlxWXBxYzlYREU5bDd2U1dsLWlxcS1SOXcwRzRQbnhVQlNPcXhLY1lpTmU0dFBwNUY3c1ZUZFVTNnEwTkZxVmM3NkNLQUd6dEpRQWpvQm1lLWtnVzdIWEV0VElrd1UyMFFISXlzY1A3RWp6RFRacFMtVldiYnQxZFdvdw?oc=5",
+    "d": "2026-12-28T20:19-03:00",
+    "n": 3
+   },
+   {
+    "t": "Febraban reduz projeção de alta do crédito a 6,9% em 2027; bancos veem Selic cair só em agosto",
+    "f": "Times Brasil | CNBC",
+    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcUNpVFRpNlpfVXpTRzNWbFdWLVVfVmg3bWpJNzFhUXFhTUh4d1RaNXhnSUpRNHBreUVFY2pna1VPN2xEcDBCczZIY3R3ako2aWlJZF94UDhicVNBcC1rRjRTNVZNQ2NxMlNMcWFXLXdFanZQZGxxclJwM2g0T3J4NUZiY2NsTm9zS2d1YVZzOU1kQkQtdzRuY2tIN2NPWU9LVHhmVTlTdXI2ZnZ0bG9r?oc=5",
+    "d": "2026-12-28T14:43-03:00",
+    "n": 3
+   },
+   {
+    "t": "Concurso do Banco do Nordeste: certame deve sair no 1º semestre de 2027 com 744 oportunidades; remuneração inicial passa de R$ 7,5 mil em alguns cargos",
+    "f": "ND Mais",
+    "u": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPSXZoMXJacUw5S2ViaURYenl4NVFDNUhtMkgyMEVRZHZtb01FUmNTRFE5RnJ1WEp5UHYzdloxYi1ZYjA0Skdpc2N0SDVGaWRCTENUZjktakM0MlZUM1lXb2NKYW1kRUVvWUVONEowSkFOTDdPdFEtWGZaTDduYXBIUnAzMU1QSFJOYWdzdjJ5UnY5VElWQVdJWHNoMDR2MWJXOUhIdkhjUUpERUl3NGhiZWQwT3VUMFlwWmVjVGZnUGk5RjlVNkJnUzgwVlJMLS1mMWFIc2FCOUN2OXZPMFdETTIyRnJjUmNMVkV5SjNZTWZGWW9nRTlyQzdtYlVaZXhFeFU1TlZTbEJGcElTY0UtV1Vkd3RXYk44QmE4?oc=5",
+    "d": "2026-12-28T10:57-03:00",
+    "n": 3
+   },
+   {
+    "t": "BC atualiza regras do Pix para crédito, cobrança híbrida e conta-salário",
+    "f": "SBT News",
+    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY3ZZVm5WbEt1QkgybWgyeHVodWh4b2pGR2hPSTV2M29HNjBRMl9BR2c3UjlfRnBfa3NtZjV1cUkzM3ItVWQ3dXo2LXk2SjQxVWl3TlVZYVJrOEZHYXI2bUhyUG53RHRpeEFHUFRydTVqM1RlTUFpNVlGWkRDekNna0dMenY1MmtVUWhUcHNyT24xejRCY3VjWEM5cHdiclk2dFVQSjMtUDM1QmpzT3BsV05yUQ?oc=5",
+    "d": "2026-12-28T17:10-03:00",
+    "n": 2
+   },
+   {
+    "t": "Bancos reduzem projeções de crescimento do crédito e elevam as de inadimplência",
+    "f": "Gazeta Digital",
+    "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMGlXbjlQZ2ltUjBKQnBXR0NZLXNkM1ZZenYyR1VnX2NXcHQ0UGdTckFSR1BMWmVTaUdveTEwMlZUelVOb1hOU29Kb2ljRVRnZXlDVWl6Z0FEYnRrZENsUzZjSWY3ckdRcTdYZ2FQZjlZUW93TTl2ZjFTVDlQRldHSmR5RWsyVkhXaEtEUjk0d3k0Nk1QajBWYnhFNzNZTG5tcEJQUk96QncyejRiN01tTmx4ZEFDT1BnS3p3ZjZ2dUpSZXAwc3MyVk1hSEQ3THBrSkhyUg?oc=5",
+    "d": "2026-12-28T14:14-03:00",
+    "n": 2
+   },
+   {
+    "t": "SafraPay obtém aval do Banco Central para atuar como instituição de pagamento",
+    "f": "Brasil 247",
+    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT3g1dWhNZkFaYzA3ZGxMNmNfU1lvM2N4UklqV01uQlNyQ1MtcjNBRXlKMTlhT1ZsTVgzMW9PV0Q0b0dIZmY1OXQwUUMwMWdiclhrMUZ3UTZ2Smc3TWczdTJsWDZWMjY3cVNzTVc1dFloUFlCS0hFbzNIeEtHYVVFX1A2QUxTVVAwM01RUGpUcTVfb2lxZnkzNlB1NDU2a2ZzclZpUTVOeWxTRlhGeDdJWkJoUQ?oc=5",
+    "d": "2026-12-28T13:42-03:00",
+    "n": 2
+   }
+  ]
+ },
+ "dia": "2026-12-29",
+ "atualizado": "2026-12-29T00:39-03:00"
+}
