@@ -1,0 +1,252 @@
+{
+ "abre": "Sábado, 02/01. O último pregão foi sem direção clara no Brasil (-0,07%), com dólar a R$ 5,68 e S&P 500 em -0,90%. A agenda de hoje tem 1 evento no radar.",
+ "ref": "2026-12-30",
+ "inv": [
+  [
+   "Bolsa brasileira",
+   "O Ibovespa caiu 0,07% e fechou em 168.104 pontos no pregão de 30/12. No ano acumula +4,33%. Entre as 30 maiores empresas, destaque de alta para Eneva (+1,43%) e Rede D'Or (+1,14%); na ponta de baixo, Vale (-1,42%) e Petrobras (-0,74%)."
+  ],
+  [
+   "Bolsas globais",
+   "Em Nova York, o S&P 500 caiu 0,90%, o Nasdaq caiu 0,96% e o Dow Jones caiu 0,88%. Na Ásia e na Europa, os números mais recentes: Xangai Composto +0,76%, Hang Seng +0,22%, Nikkei 225 +0,50%, Euro Stoxx 50 -0,17%."
+  ],
+  [
+   "Câmbio",
+   "O dólar PTAX, taxa oficial do Banco Central, ficou estável (0,00%) em 31/12, a R$ 5,6768, e o euro está em R$ 6,053. No mês, o dólar acumula +2,28%; no ano, +3,17%."
+  ],
+  [
+   "Commodities",
+   "Petróleo Brent +3,79% (US$ 90,33); Minério de ferro -0,22% (US$ 88,11); Soja +0,97% (US¢ 1.278,50); Café arábica -0,62% (US¢ 282,00); Ouro +1,79% (US$ 3.596,70). O movimento mais forte foi o de petróleo brent."
+  ],
+  [
+   "Juros e inflação",
+   "A meta da Selic está em 13,75% ao ano e o CDI em 13,65%. O CDI rende 1,07% no mês e 13,98% no ano até aqui. O IPCA de 12 meses é de 4,82%, o que deixa um juro real perto de 8,4% ao ano. A próxima decisão do Copom sai em 27/01/2027, daqui a 25 dias."
+  ],
+  [
+   "O que o mercado projeta",
+   "No Focus de 24/12, a mediana para o IPCA é 5,38% em 2027 (era 5,35% há uma semana) e 4,10% em 2028 (era 4,02% há uma semana). Para a Selic, 11,00% no fim de 2028. Para o PIB de 2028, 1,60%."
+  ]
+ ],
+ "fin": [
+  [
+   "Bancos na bolsa",
+   "Itaú +0,38%, Santander +0,37%, Inter +0,22%, Bradesco -0,07%, BTG Pactual -0,65%, Banco do Brasil -0,67%, Nubank -1,45%. No mês, o melhor desempenho é de Nubank (+0,57%)."
+  ]
+ ],
+ "emp": [
+  [
+   "Setores na bolsa neste mês",
+   "Melhor desempenho: Alimentos e bebidas (-0,6%), Telecomunicações (-1,2%), Transporte e infraestrutura (-2,3%). Pior desempenho: Financeiro (-9,2%), Saúde (-8,4%), Mineração e siderurgia (-7,3%). A conta é a média das 50 maiores empresas da B3 em cada setor."
+  ]
+ ],
+ "ganchos": [
+  {
+   "t": "Petróleo em alta",
+   "fato": "O Brent subiu 3,79%, a US$ 90,33.",
+   "quem": "Transportadoras, postos, distribuidoras e indústrias de plástico",
+   "p": "O combustível pesa quanto no seu custo, e o seu contrato de frete repassa esse aumento?",
+   "sol": "Capital de giro sazonal, cartão frota e antecipação de recebíveis"
+  },
+  {
+   "t": "Juro alto muda a conversa do caixa",
+   "fato": "O CDI está em 13,65% ao ano: R$ 100 mil parados deixam de render perto de R$ 1.072 brutos por mês.",
+   "quem": "Empresas com sobra de caixa e clientes PF com saldo em conta",
+   "p": "Quanto do seu caixa fica parado entre receber do cliente e pagar o fornecedor?",
+   "sol": "CDB de liquidez diária, aplicação automática e gestão de caixa"
+  },
+  {
+   "t": "LCI e LCA agora pagam 5%",
+   "fato": "As emissões feitas desde 01/01/2027 têm 5% de IR sobre o rendimento. As anteriores seguem isentas até o vencimento.",
+   "quem": "Clientes PF que comparam LCI com CDB",
+   "p": "Você já comparou o rendimento líquido da LCI nova com o do CDB no mesmo prazo?",
+   "sol": "Comparação líquida entre LCI, LCA, CDB e Tesouro"
+  },
+  {
+   "t": "Reforma tributária",
+   "fato": "Por acordo homologado no STF em 21/12/2026, a cobrança da CBS passou para 1º de março de 2027.",
+   "quem": "Toda empresa, com atenção a serviços e a quem vende para outras empresas",
+   "p": "O seu contador já simulou o efeito do novo imposto no seu preço e no seu capital de giro?",
+   "sol": "Capital de giro, conta de recebimento integrada e antecipação"
+  }
+ ],
+ "dest": {
+  "geral": [
+   {
+    "t": "EUA elevam tarifa sobre carros canadenses e intensificam guerra comercial",
+    "f": "Folha de S.Paulo",
+    "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU1hkVkFjZDA5cXRNVzJobHd1Vk42Z19PODFEOWQxQzJtVkhWNmk2UnpncHhvZC1UdkJ6bFI4dElFWmRuNTJvN1NjbnFiOEVLVENNcV9tV3RiYjNGS3ZMeC12UFRjTmlBUi1IM0ZRQllIVDQzbExRVW13a3h1eWdYc0N6UDhOZ3h4SkVxbWR4bnh4ZmtNUU5idUVvWW00SVJIaE9weVFIaFlSUDlnMnJvT1NzUWJqcEpJLTZwMk5nOHZtalk?oc=5",
+    "d": "2027-01-01T09:14-03:00",
+    "n": 2
+   },
+   {
+    "t": "Índices de ações em Wall Street encerram ano com menores ganhos desde 2022",
+    "f": "Money Times",
+    "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPajl4UWJkVmlhemZBU0t0UE0zeHM0Z0N0eFJKZDh4NnJZdHIxNWJpUjBKb1NHbDdCRHVQb1lFaThLV3h1OVdPT2RxMHRYM3VCRm1oaG9EZjJRdDh0NG1zN0JIN3ZsM2MzOXFzQWR1bkZ6dHUtOVJxd190Vy05R3RMaXJzLVpnMWdUTDVOa3Z2enB1Z3lBNFZQVW1yZ3pLUnA2amVrR2RzSFY4RUhzcXpsQjA2X19JUzhBQ0NrWjhuc1NmZnc3Ykl1QVF0RWFYUQ?oc=5",
+    "d": "2027-01-01T08:49-03:00",
+    "n": 2
+   },
+   {
+    "t": "Ibovespa em 2027: até onde a Bolsa pode chegar e quais ações estão no radar dos analistas?",
+    "f": "Estadão",
+    "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORmtjaVphSEFnZHVMYnFtbUJNRmV3bGs1QWhIS2ZXME5FTnRZQVJyQTEyRFdTN19IOHE5NlVCZmRCRF90dzVJakRSWFZvOGs1dDR0MjFzYThtZjFMU2NmaUxwQXJIajJ2M1JtamhkWV9GRVdMRWlhbURaOHMzeEdsZGxjemctUjVYa3AxWmlGdF9ya3c1cFNEcVpVWUNiOUxINncxV1pPaXB1ZWhqTWpfSmE5X1UzTWIxNUw2akxLQXFqWmtrd1VjVXRXVkd3b0FuWHFjSDlxNU5GUdIB3wFBVV95cUxPcmVxaXRBRlAzRVNoUlZGWDBnaVVVNkpEek52UVdZT2dNMHRfU1FTWElGb3dmNHBFWFVqaGdtQUswZ3NlU191bWZzQmltWDU0NUdNOWs4eDRvei05T1QycEZMdHVOLXZrQm1IcUV1QW5oUUxBcUNPLUl6YzFEeWpNZDMzWTcxWk5UcWs5THRjLXcxV1JfOVJQbDhSVncyalpGVGwzd2ktckh2dk9qY1BHTVhkQ1VMa2lkNmhELWpGT1BoZkFqa0gtSUhWSzRYWDEtejFBX2d0eFBBNzJOTmpr?oc=5",
+    "d": "2027-01-01T05:30-03:00",
+    "n": 2
+   },
+   {
+    "t": "Economia brasileira repete desafios de 2026 em 2027",
+    "f": "Tribuna do Paraná",
+    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb3VkMVkxUDh3Y1VIaW5VeGZMYk1vZmxWZGRUSGFsZGRodWlpbHNNdTVCMVBmX3d5YjFNdUpFbEtIaFlRLThoMmN0MUxieHBKbDRjWjl2d29INk9OT3lqU19LdGV3TEFfZ2pXcV9oSlgwcS05V1g4bDZ6SjIyeE5tX0o4YTZBcWhLc3Z0S1FrZmllUnlPUEhRNW5SNUE1MDhR0gGmAUFVX3lxTE56T0VuRTRYa09Wa2xNb2l5Z19veWhGYlZNMDhsNjRUQjNnWHpDSk9jT0NjVjlWQXNrd3VpWmxxNFRDU29MTXZld0hsemNhS3ZCQU5rVlNpTlBTUXpycE5Bc01DZHpOUjg5NElnX21UN21DaE0wRm84aV9zcGpQZVZiYXpwMnh2eU9uUzlDMWJyTUNrcngxdkhCTTVhRUhieGNKNlB5Umc?oc=5",
+    "d": "2027-01-02T00:07-03:00",
+    "n": 1
+   },
+   {
+    "t": "Ibovespa contraria rali de Natal e cai 5,74% em dezembro; o que esperar de janeiro?",
+    "f": "Estadão",
+    "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbXQ4R3JSRFVhOXNZZmFWcFpYcnRobm1VeHhMcHRyRHEzY25xRXc4NmhBSnBNVTl0U0k1cmozejVRdEp3aEpoWVVIOFI3ZDBDQ0xTNFZDRlhHdzE2VXRBX1h5WlYyVkpIWVAtbXV6TGVsWU9DdkhVeGdJR3RyaXFmRHlhMThMNEY4Qnh4Q01RS2kzaE5fMUpTUWliOWdZMG9vSVprbjNMVUZEamFuNzFoZXNTR3lwbUtYbXVCUFVsSFJ1Q1RwZkNrRGVxdktkTlRCNEh6WnFIZFA5TzNq?oc=5",
+    "d": "2027-01-01T22:50-03:00",
+    "n": 1
+   },
+   {
+    "t": "YouTube supera marcas globais e se torna a marca mais forte do mundo em 2026",
+    "f": "Times Brasil | CNBC",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRlQ5ZVk5QWtiNHZsSjdJeVFxXzFoZEUwNE54LTBCOEV3TDE5OWx5MlotcXFYNU00TXFnZ3RsTDBuLWxiNklQcXk0Nk8wbk5FTk1rSHlIUjAwbm5QQ2Y1OFppam14REdrUHgyNEVMX1pRVURQS0ptWGx3ZDZ0TUJSc2xxMnFUWWdmR0kyU0ZWSjZhOVluS3pXbS1PTUFJMmh3RXFLZjNJNEVzQUp1WVdsNWt5bGk0dVo0OGRYX2lmTnN3Zw?oc=5",
+    "d": "2027-01-01T22:30-03:00",
+    "n": 1
+   },
+   {
+    "t": "Ibovespa escapa da queda puxado pela Petrobras após ataque dos EUA a Cuba; dólar sobe",
+    "f": "Estadão",
+    "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQaUNyOHJIVzA2bU4tc0ZOTXowRlFqZ0stVFloeGV2NzQxcWVOclhROElQcTh6VXdUby01WmE0Q3gtdzNXVWdlNlhCQ2dwUjl4Y0FhUVdObVE2T1JLV3pqUXdEbUNEcklHcW9ubjJxdU5IcG1CcGZIeldfa2F1MzZib0Zva09mS3R4THpBTFN0dFI5UTV0UlpCVmpFX3FRWTlQX3B2eWV6M0E4OHlQcUpjNGNrcURnX1JtWlYxQTRwQ1hFSy0zZkZERm5SU01ZQmdMaDU1WkhwZkVLXzJzcnVpS2h0UWZCSDUt?oc=5",
+    "d": "2027-01-01T22:28-03:00",
+    "n": 1
+   },
+   {
+    "t": "BRB mantém envio de Pix suspenso no 3º dia após incidente de segurança; recebimento funciona",
+    "f": "Espaço do Povo",
+    "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiWW9yRjVxR3Nya3djaHdlbFJSc1FscWxFRTlpM2ROOU13MzNzeHZJNjF5Z19aUFJTY3lUaHZhZmMzeXpQbmNGc18ySVFMbEp0SnV2d0dscF9SWWpZaWJMRDhJMTNRc1E?oc=5",
+    "d": "2027-01-01T22:12-03:00",
+    "n": 1
+   }
+  ],
+  "inv": [
+   {
+    "t": "Índices de ações em Wall Street encerram ano com menores ganhos desde 2022",
+    "f": "Money Times",
+    "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPajl4UWJkVmlhemZBU0t0UE0zeHM0Z0N0eFJKZDh4NnJZdHIxNWJpUjBKb1NHbDdCRHVQb1lFaThLV3h1OVdPT2RxMHRYM3VCRm1oaG9EZjJRdDh0NG1zN0JIN3ZsM2MzOXFzQWR1bkZ6dHUtOVJxd190Vy05R3RMaXJzLVpnMWdUTDVOa3Z2enB1Z3lBNFZQVW1yZ3pLUnA2amVrR2RzSFY4RUhzcXpsQjA2X19JUzhBQ0NrWjhuc1NmZnc3Ykl1QVF0RWFYUQ?oc=5",
+    "d": "2027-01-01T08:49-03:00",
+    "n": 2
+   },
+   {
+    "t": "Ibovespa contraria rali de Natal e cai 5,74% em dezembro; o que esperar de janeiro?",
+    "f": "Estadão",
+    "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbXQ4R3JSRFVhOXNZZmFWcFpYcnRobm1VeHhMcHRyRHEzY25xRXc4NmhBSnBNVTl0U0k1cmozejVRdEp3aEpoWVVIOFI3ZDBDQ0xTNFZDRlhHdzE2VXRBX1h5WlYyVkpIWVAtbXV6TGVsWU9DdkhVeGdJR3RyaXFmRHlhMThMNEY4Qnh4Q01RS2kzaE5fMUpTUWliOWdZMG9vSVprbjNMVUZEamFuNzFoZXNTR3lwbUtYbXVCUFVsSFJ1Q1RwZkNrRGVxdktkTlRCNEh6WnFIZFA5TzNq?oc=5",
+    "d": "2027-01-01T22:50-03:00",
+    "n": 1
+   },
+   {
+    "t": "Ibovespa escapa da queda puxado pela Petrobras após ataque dos EUA a Cuba; dólar sobe",
+    "f": "Estadão",
+    "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQaUNyOHJIVzA2bU4tc0ZOTXowRlFqZ0stVFloeGV2NzQxcWVOclhROElQcTh6VXdUby01WmE0Q3gtdzNXVWdlNlhCQ2dwUjl4Y0FhUVdObVE2T1JLV3pqUXdEbUNEcklHcW9ubjJxdU5IcG1CcGZIeldfa2F1MzZib0Zva09mS3R4THpBTFN0dFI5UTV0UlpCVmpFX3FRWTlQX3B2eWV6M0E4OHlQcUpjNGNrcURnX1JtWlYxQTRwQ1hFSy0zZkZERm5SU01ZQmdMaDU1WkhwZkVLXzJzcnVpS2h0UWZCSDUt?oc=5",
+    "d": "2027-01-01T22:28-03:00",
+    "n": 1
+   },
+   {
+    "t": "Ibovespa sobe na contramão de Wall Street; Magalu despenca quase 20% e dólar cai a R$ 5,68",
+    "f": "Estadão",
+    "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNU2VUV1hxblFpSUo5T3Z5WFJ1VVJUVFk1S08wLUZZNHZIVVRTLVFlSUtNYUF4d3RnNFNxckpUY3RyRjhmbFFjR0p3aFpGb19PSGdwWW5UcC04dFBpSEtYUE4xM1pkWVAyRXlpVEZ5bC1oeE9mdE5xdDllQ3NyUk10ZjcyY3ZaV05GbkdySXBTN0JkTTRwR19ZY2xBTFhfWThqUkcwZmM5VndxcVJjSkRja3VSVjYweXAxWF9MTTVCb05BbTU4eXRvejNLQkhTUnFJamdxdzNWZWhLUkxXOGN3TlIyQUthdDkxbDNZ?oc=5",
+    "d": "2027-01-01T21:26-03:00",
+    "n": 1
+   },
+   {
+    "t": "Bolsas da Europa hoje: tensão entre EUA e Cuba limita ganhos na reta final de 2026",
+    "f": "Estadão",
+    "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcEZCYlVLZnBWRkxTcDRTcEMzMkJBTVp3b1RsTnIya2kyMkdxSTdmWWtqQUFpUzhzMm41YmtiMzR6MGREUDJFZzhoT2FzTEh3UC10ekNINEY1MUo0XzVuOVEwcmJ6STlCdlRnTTRPSG1MWU5iRGtKdnlZSTBDWTlsX09laWk4SGhxZmluODFvTml5WkJBcmFnbUhQX3IwT1RybFVMT2xka1RfMWM0LWtjN1dsNkJaY0xqSUZpZ0pSMDJmNGRIU2NwbG9ER3JQYkJvc3ZLZmlFOExyMk5JSGEyS2xn?oc=5",
+    "d": "2027-01-01T18:27-03:00",
+    "n": 1
+   }
+  ],
+  "emp": [
+   {
+    "t": "YouTube supera marcas globais e se torna a marca mais forte do mundo em 2026",
+    "f": "Times Brasil | CNBC",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRlQ5ZVk5QWtiNHZsSjdJeVFxXzFoZEUwNE54LTBCOEV3TDE5OWx5MlotcXFYNU00TXFnZ3RsTDBuLWxiNklQcXk0Nk8wbk5FTk1rSHlIUjAwbm5QQ2Y1OFppam14REdrUHgyNEVMX1pRVURQS0ptWGx3ZDZ0TUJSc2xxMnFUWWdmR0kyU0ZWSjZhOVluS3pXbS1PTUFJMmh3RXFLZjNJNEVzQUp1WVdsNWt5bGk0dVo0OGRYX2lmTnN3Zw?oc=5",
+    "d": "2027-01-01T22:30-03:00",
+    "n": 1
+   },
+   {
+    "t": "Google cria barreiras para impedir que Gemini seja usado para quebrar sistemas de criptografia",
+    "f": "Times Brasil | CNBC",
+    "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQQlhXZktveE5ZNmVOdlhXVkp6Q1dGWXZlUWtRZTNJemxVOGVoTmpDRWpqd2ZSVVZwLV9hUExuaHdNbDJoa0ZEamZLYUpOaUVmazhRTTdUYk1ZN1U0M2R6Tm5NR2ZXNlFPS0VnNG1qTXlIUU14N3Y4bXRQV19TTlpfLUFUY3FXVGRtblBfc3YxSUZoODVsSDdCTXJHcFljbW9rZElmREFJSGctY0tTNUt4WDBmZmdEb3NoOEJRd2JkM1E0TzMtQU03dmJIdzBOUV9LYklLT3d6aU5FMVFjUEREdGVKYU8xODlmTnNvWmdlejhVTGJKd2tn?oc=5",
+    "d": "2027-01-01T19:00-03:00",
+    "n": 1
+   },
+   {
+    "t": "Minas atrai R$ 56,3 bilhões em investimentos e reduz burocracia para empresas em 616 municípios",
+    "f": "Times Brasil | CNBC",
+    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTkdQUDdEdmt1QS1zOWNJYU5FcUlSTHhsWUpXR1RzcThLQmJBVGFpQUQtRkl1bTFCTW1vUFF2NUJzVHpKdlp2QkFEQXdUa25fVTRwUTVodmRFTm92Z0JtM0ZQOWF4VFdyZDFMUUZsMXV4Wko3TnF1OExCdEd0LWthRHpYWFFuaElLTUpFSXZOMjFmc0NRRWJFb3V1UW9KSHBMazYyajg4TFZUMXBJZmdnb0FNQQ?oc=5",
+    "d": "2027-01-01T16:34-03:00",
+    "n": 1
+   },
+   {
+    "t": "Da WEG à Petrobras: as empresas da América Latina no radar de analistas para 2027",
+    "f": "Bloomberg Línea Brasil",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR1NiU0NtT2dYV0Mxbl82dzEwckRTQS1IV2k0MXg5WnVkTkEwMnRIUkljV2NkbGdyaFYzVXN1TEo0TVY3VzgwNTdudHJpeEkxNjFKMUxQaXZfazFmZ0VPWVhnZE9BRHRBRHlqMlF3ZjBJR0MzSndZbTdQQl9IUEp4RHlJWEhpcFpTVlFYT0xxdnFTSjdfRXprelVKTTg3c3ZaQ3Yxd09Jamoya1lOcUV3WnZPaXVhWF9BTnk5Z0U4MXVDUdIB1gFBVV95cUxPZjhaNFBYNDBHVmU2ZTJxdDFDT0VxSVdmRUlwcEppV0pJaERlYW9idkJzRTRoTW5TbVRSaUc5ajB2NmFCdUZqU1RxUWY0QlJJYlNHQWwxLWpuaDE5bXIzY2hobl9PX1R5RnllWVk4U3NyNjZhY2NzTzFMY084Z2hVN0pQaEtsR1lwcm9nWHUxcEhUT09yaDN5eFdZYjhidnVOMXJCU1h2bWxRc1JDYnRsWE1TMzhRTEwwX041RkVPQ0QwbUhhNE9aMHdubFJJY0lSUGhWbUZ3?oc=5",
+    "d": "2027-01-01T16:24-03:00",
+    "n": 1
+   },
+   {
+    "t": "OpenAI, Anthropic, Google, Meta e outras empresas de IA serão regulamentadas pela Lei RAISE",
+    "f": "Times Brasil | CNBC",
+    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY2N3Y3VtRDE3UVNYc0FQTk1ia0x0am5hS2R1MFowOVdWdnBMaEUycDVWS3dDUkM5RG1HMGlHNkVEWGQwblh3ZEhiWk1mS0Q2emN4eFZPM1k1QlBaX2FpOTFOckNlS3dGdlhSemVQSDJLdXpubU5Xc0VBN3ZOb2N4YTR3ZGtBdHhLT2hZNWItZDM4TWZJNDlRUG5aWTNNWjNWZk15cXRzV2hDZjJRSGNNTVhtbEg0ZU51aFhESl9nNk0?oc=5",
+    "d": "2027-01-01T15:32-03:00",
+    "n": 1
+   }
+  ],
+  "fin": [
+   {
+    "t": "Pix 2027: veja as novas regras e mudanças previstas",
+    "f": "Seu Crédito Digital",
+    "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93MHpDMGY3TzBoSVRiOXBJeEI0aFdialVGZDdJYUFvcmo2cmtaWmg2OEtzQ09sdFBRdzhoTXlXeXRzVG8yVHdsMVNabkYyUGNmZVVURVRwZkVnSUhBZWpieEhMOGRIdVVkX3VlVlNQYmxVUHU1T0I3aW1R?oc=5",
+    "d": "2027-01-01T06:00-03:00",
+    "n": 2
+   },
+   {
+    "t": "Site e app da Caixa têm instabilidade nas apostas da Mega da Virada",
+    "f": "Poder360",
+    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdXVoTjJaa2R0QUxUcFZXS0JCYzhfMnFRWk9xV0RRM2FkZ0NoOEdJVHl3aTZMQjFhTmczSmZqNTc5ZGhSTjlySWE2UElUWnZIMkVSLVd0VFFrVkc1MmlkRmwtWEpLSmY2VGpLU2xuM29YbWdFcnBMZ2JKQVVVY1hPUklpTUNXdm05WTlnaC1qbGNHanA3NThtVmFkZTVoN09pNFlqTUg5RVF0Unp0RHc?oc=5",
+    "d": "2026-12-31T20:27-03:00",
+    "n": 2
+   },
+   {
+    "t": "Bancos fecham no Ano-Novo? Veja como ficam Pix, boletos e transferências",
+    "f": "D24AM",
+    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd3BvTFRQTnhRSHU0S2lLYUdiUUNZWnVJZDJMNFcta1RNLVM3OUEtZkZFOW9fZUxkR3ZBWVFZNXRlZXd1ME5SbXdRV2ZOU0hVdTI2WmlienpMWE4wMUhJcWtkWUIzRUkyNTBtcTdzZ25FUG5iZmotYU1sYnIwRmhndlRmUmFnN2NUdnlMMktYaFdFUjBmbHoxb3RjallCbDg?oc=5",
+    "d": "2026-12-31T15:00-03:00",
+    "n": 2
+   },
+   {
+    "t": "Falece Maurício Schulmann ex-presidente da Febraban",
+    "f": "Paraná Portal",
+    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZGpWbVZ1OS1zZ0dheldlLS1wVWt6TEFrdFoyZ0pqdVVITVVyNVVERWtIUnhnRkhxNjNUdFEzc0FQcG1YNkZfekw5dDBCVVlZdlRpNUVIRFUyV3pLXzFuT1RkZjFqZDRZVG1Bc21uU3NLdk1Fay10dlprN2dQR3ktQm5QMWNER01HREhaUk5Id2l5YUFLM0laelh1WQ?oc=5",
+    "d": "2026-12-31T11:30-03:00",
+    "n": 2
+   },
+   {
+    "t": "BRB mantém envio de Pix suspenso no 3º dia após incidente de segurança; recebimento funciona",
+    "f": "Espaço do Povo",
+    "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiWW9yRjVxR3Nya3djaHdlbFJSc1FscWxFRTlpM2ROOU13MzNzeHZJNjF5Z19aUFJTY3lUaHZhZmMzeXpQbmNGc18ySVFMbEp0SnV2d0dscF9SWWpZaWJMRDhJMTNRc1E?oc=5",
+    "d": "2027-01-01T22:12-03:00",
+    "n": 1
+   },
+   {
+    "t": "Itaú deve ter banco completo nos EUA em 2027",
+    "f": "Estadão",
+    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONlNVWjZTWEl2N2liVVlSU2M4Q2o4ZXRpSm5PczJHN3FNMlp5RjdVVjNpdWlPRXQyZG5zRFJnNktmbHg4dlJPZWxHVURSU3dhOWlWZEdOaU4yZXRnWjZXcDdRRjQyTGFqY3RMUTI4YTdNdF9vQkdlMk5PcDVEY2JTLWlWSnFBcWx0UFBjZThrS2VWRVJ5LU10R3N2d2dxNllkTXVXMHhneG4?oc=5",
+    "d": "2027-01-01T21:38-03:00",
+    "n": 1
+   }
+  ]
+ },
+ "dia": "2027-01-02",
+ "atualizado": "2027-01-02T00:41-03:00"
+}
